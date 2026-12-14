@@ -18,7 +18,7 @@ I started this project out of curiosity about where AI will actually take normal
 
 Most long-term AI forecasts either extrapolate benchmark curves straight into overnight human obsolescence, or assume AI stalls out into minor office software. Both skip the physical and institutional limits that set the actual pace.
 
-To map those limits year by year, I ran an 8-hour autonomous multi-agent research and simulation workflow from my computer at Purdue University. Subagents derived closed-form device-physics bounds (Landauer floors, 3D Cu-Cu hybrid bonding, silicon microchannel cooling, co-packaged optics, and cryogenic photonics), modeled robotics bill-of-materials (`BOM`) and transformer grid queues, pulled dated primary labor studies, ran 21 verification checks, and evaluated a **50,000-trial Hulten-calibrated Monte Carlo simulation**.
+To map those limits year by year, I ran an autonomous multi-agent research and simulation workflow from my computer at Purdue University. Subagents derived closed-form device-physics and multiphysics bounds (Landauer floors, 3D Cu-Cu hybrid bonding, Suhir CTE shear stress, frequency-domain backside PDN impedance, silicon microchannel cooling, co-packaged optics, and cryogenic photonics), modeled 6-bloc global demographics, robotics bill-of-materials (`BOM`), and transformer grid queues, pulled `256` dated primary sources (`222` unique works), ran `33` adversarial verification checks (`V1-V33`), proved `18` core domain bounds (`33` theorems) in **Lean 4** (`formal/FiftyYearsOutBounds.lean`, zero `sorry`), and evaluated **50,000-trial macro and 500,000-trial Sobol/game-theoretic tail-risk simulations**.
 
 ---
 
@@ -36,9 +36,9 @@ To map those limits year by year, I ran an 8-hour autonomous multi-agent researc
 
 ### 1. Physical, energy, and verification limits slow the curve (with a real tail risk)
 
-Late-2026 GPU racks spend `85-94%` of their inference energy moving weights and KV state across 2D memory links rather than switching transistors, North American grid transformer queues sit past `34 months`, and multi-step unverified agents compound errors quickly (`0.91^20 = 15%`). Those bottlenecks make the central forecast much less sudden and catastrophic than typical doom or hype timelines (`+0.77 pp/yr` median 10-year US AI TFP boost; 80% CI `[+0.15, +1.60 pp/yr]`).
+Late-2026 GPU racks spend `85-94%` of their inference energy moving weights and KV state across 2D memory links rather than switching transistors, North American grid transformer queues sit past `34 months` (driving marginal firm shadow power prices from `$58/MWh` to `$111/MWh` around `2029` and trimming 10-year US AI TFP by `-7.5 bps/yr`), and multi-step unverified agents compound errors quickly (`0.91^20 = 15%`). Those bottlenecks make the central path much more gradual than standard doom or hype timelines (`+0.77 pp/yr` median 10-year US AI TFP boost; 80% CI `[+0.15, +1.60 pp/yr]`), while compressing cross-border routine BPO wage arbitrage (`$18/hr` to `$8/hr` crossed between `2027` and `2030`) before domestic physical infrastructure absorbs growing youth cohorts in South Asia and Sub-Saharan Africa.
 
-Slower diffusion still leaves serious worst-case risks. Across extended draws through `2100`, the model puts a **`~10-18%` probability on two-stage governance and infrastructure failures**, where organizations hollow out human fallback skills during routine automation and get caught unprepared when high-autonomy cyber, bio, or state-control systems mature.
+Slower diffusion still leaves serious worst-case risks. Across `500,000` competing-risks draws through `2100` (audited with Duane-AMSAA reliability growth, an $N$-player treaty-inspection game, and exact Saltelli-Sobol / Shapley variance attribution), permanent AI-caused human extinction sits at **`2.77%` in our calibrated base (`4.84%` meta-Bayesian mean; `[0.58%, 24.37%]` credal bounds)**, while two-stage governance and civilizational catastrophe sits **`~5x` higher at `15.43%` (`18.04%` meta-mean)**. Hardware-attested compute verification (`pi_verify = 0.85`) cuts multipolar race risk by `64-71%`.
 
 ### 2. Cognitive offloading and the 2032-2038 senior-expert shortage
 
@@ -90,6 +90,7 @@ fifty-years-out/
 ├── LICENSE                   # MIT License
 ├── HARVEST-MANIFEST.json     # File inventory and SHA-256 provenance manifest
 ├── research/                 # Deep-dive markdown reports (physics, NCMs, labor, daily life)
+├── formal/                   # Self-contained Lean 4 formal bounds proofs (zero sorry)
 ├── simulations/              # Standard-library Python 3 physics & Monte Carlo scripts
 └── data/                     # Year-by-year 2027-2076 series and simulation outputs
 ```
@@ -106,10 +107,13 @@ cd fifty-years-out
 python simulations/hardware_model_sim.py
 python simulations/first_principles_bounds_audit.py
 
-# 2. 50,000-trial labor/TFP Monte Carlo and coupled macro checks
+# 2. 50,000-trial labor/TFP Monte Carlo, 6-bloc GE, and Sobol/game tail-risk checks
 python simulations/part2_montecarlo_and_regional_eq.py
-python simulations/phase2_calibrated_proofs.py
-python simulations/phase3_coupled_closure_audit.py
+python simulations/part2_global6bloc_grid_and_echelon_sim.py
+python simulations/pdoom_sobol_and_game_audit.py
+
+# 3. Full repository verification suite (all 21 domain/audit scripts + Lean 4 formal proofs + SHA-256 manifest)
+python simulations/verify_100x_audit_suite.py
 ```
 
 ---

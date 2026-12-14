@@ -5,13 +5,12 @@ type: software
 authors:
   - family-names: Flowers
     given-names: Lucas Daniel
-    email: flower58@purdue.edu
     affiliation: Purdue University
 repository-code: "https://github.com/lflowers01/fifty-years-out"
 url: "https://www.lucasflowers.com/notes/fifty-years-out"
 license: MIT
-version: "2026.4.0"
-date-released: "2026-12-11"
+version: "2026.4.1"
+date-released: "2026-12-14"
 keywords:
   - artificial-intelligence
   - forecasting

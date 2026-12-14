@@ -1,7 +1,7 @@
 # Post-Transformer & Next-Concept Modeling (NCM) Architectures and Hardware-Model Co-Design (2022-2026)
 
 > [!NOTE]
-> **Subagent Technical Dossier (Track 2):** Post-Transformer & Next-Concept Modeling (`NCM`) literature synthesis and Shannon-Fano dual-memory optimality proof for Part I of [`physics-limit-ai-machine-and-human-futures.md`](physics-limit-ai-machine-and-human-futures.md).
+> **Subagent Technical Dossier (Track 2):** Post-Transformer & Next-Concept Modeling (`NCM`) literature synthesis, multi-hop associative contraction (`V26`), and machine-checked Shannon-Fano / pigeonhole dual-memory optimality proofs (`V33`) for Part I of [`physics-limit-ai-machine-and-human-futures.md`](physics-limit-ai-machine-and-human-futures.md). Coupled code and formal proofs: [`../simulations/part1_multiphysics_and_commercial_parity.py`](../simulations/part1_multiphysics_and_commercial_parity.py), [`../data/part1_multiphysics_parity.json`](../data/part1_multiphysics_parity.json), [`../formal/FiftyYearsOutBounds.lean`](../formal/FiftyYearsOutBounds.lean), and [`../data/lean4_verified_theorems.json`](../data/lean4_verified_theorems.json).
 
 ## What do primary papers show about Next-Concept Modeling and continuous/hierarchical latent architectures?
 
@@ -139,3 +139,33 @@ Defining concepts as **entropy-gated variable spans coupled to a persistent late
 
 ### Gaps
 - Integrated wafer-scale 3D-SRAM + vertical 3D-DRAM + CPO (`H2`) and 55 K photonic-cryo (`H3`) rely on device-physics projections rather than off-the-shelf rack SKUs; exact break-even thresholds ($\text{COP}^*$, $\text{ENOB}^*$, $k^*$, $\Delta p_{\text{fail}}^*$, SRAM cliff) are solved analytically in [`hardware_model_sim.py`](../simulations/hardware_model_sim.py) and reported in [`03-hardware-ncm-simulation-results.md`](03-hardware-ncm-simulation-results.md).
+
+## Multi-Hop Latent Associative Contraction ($H = 1..8$ Hops) & Machine-Checked Pigeonhole Bounds
+
+### Takeaway
+Chaining $H = 1..8$ sequential pointer/citation lookups in continuous latent space without episodic anchor orthogonalization causes `unanchored_1probe_recall_pct` to collapse from **`95.5%` ($H = 1$) to `30.0%` at $H = 4$ and `0.59%` at $H = 8$ hops**, whereas `M9`'s per-hop episodic anchor projection paired with parallel `beam-3` content-addressable probing (`anchored_beam3_recall_pct`) contracts per-hop error to $(1 - 0.955)^3 = 9.11 \times 10^{-5}$ and sustains **`99.927%` (`99.9271%`) end-to-end exact recall at $H = 8$ hops** ([`../data/part1_multiphysics_parity.json`](../data/part1_multiphysics_parity.json), [`../simulations/part1_multiphysics_and_commercial_parity.py`](../simulations/part1_multiphysics_and_commercial_parity.py)). In parallel, Lean 4 formal verification ([`../formal/FiftyYearsOutBounds.lean`](../formal/FiftyYearsOutBounds.lean), [`../data/lean4_verified_theorems.json`](../data/lean4_verified_theorems.json)) machine-checks with zero `sorry` and zero custom axioms both the exact-recall impossibility of any $B$-bit fixed-state bottleneck when identifier cardinality $M > 2^B$ (`fin_pigeonhole`, `lossy_state_collision_exists`, `lossy_bittuple_collision_exists`) and zero-error recovery under `M9`'s hybrid summary-plus-episodic dictionary (`episodic_lookup_exact_recovery`).
+
+### Multi-Hop Associative Contraction Curve ($H = 1..8$ Hops, `V26`)
+
+Without periodic anchor orthogonalization onto discrete episodic keys, continuous latent query drift accumulates across recurrent reasoning steps ($p_1(H) = 0.955 \exp(-0.085(H-1))$), eroding single-probe cosine margin so chain-level recall (`unanchored_1probe_recall_pct`) compounds downward to **`0.593%` (`0.59%`) at $H = 8$ hops**. By projecting each hop's query state back onto the `8`-layer indexed `MLA` episodic dictionary ($M_{\text{ep}}$ in vertical `3D-DRAM`) and issuing `3` parallel candidate probes (`beam-3`, hardware-overlapped across independent `3D-DRAM` sub-arrays in `38 ns` on `H2`), single-hop miss probability contracts cubically from $1 - p_1 = 0.045$ to $(0.045)^3 = 9.1125 \times 10^{-5}$ ($p_{\text{hop,beam3}} = 1 - (1 - 0.955)^3 = 0.999908875$):
+
+| Hop Depth $H$ | Per-Hop Anchored Miss $(1 - p_1)^3$ | `anchored_beam3_recall_pct` (%) | Cumulative Chain Miss (%) | `unanchored_1probe_recall_pct` (%) |
+|---:|---:|---:|---:|---:|
+| **1** | `9.11e-5` | **`99.9909%`** | `0.0091%` | **`95.500%`** |
+| **2** | `9.11e-5` | **`99.9818%`** | `0.0182%` | `76.944%` |
+| **3** | `9.11e-5` | **`99.9727%`** | `0.0273%` | `52.302%` |
+| **4** | `9.11e-5` | **`99.9636%`** | `0.0364%` | `29.994%` |
+| **5** | `9.11e-5` | **`99.9544%`** | `0.0456%` | `14.512%` |
+| **6** | `9.11e-5` | **`99.9453%`** | `0.0547%` | `5.923%` |
+| **7** | `9.11e-5` | **`99.9362%`** | `0.0638%` | `2.040%` |
+| **8** | `9.11e-5` | **`99.9271%` (`99.927%`)** | **`0.0729%`** | **`0.593%`** |
+
+### Machine-Checked Lean 4 Pigeonhole & Dual-Memory Optimality Theorems (`V33`)
+
+To eliminate any gap between asymptotic Shannon-Fano arguments and finite-bit digital implementations, the core discrete bounds are proved from first principles in Lean `4.36.0` ([`../formal/FiftyYearsOutBounds.lean`](../formal/FiftyYearsOutBounds.lean), verified with `zero_sorry = true` and `standard_axioms_only = ["propext", "Classical.choice", "Quot.sound"]` in [`../data/lean4_verified_theorems.json`](../data/lean4_verified_theorems.json)) -- [Fano (1961)](https://doi.org/10.1121/1.1909109); [de Moura & Ullrich, CADE-28 (July 2021)](https://doi.org/10.1007/978-3-030-79876-5_37):
+
+| Lean 4 Theorem (`FiftyYearsOutBounds.lean`) | Formal Statement & Type Signature | Co-Design Consequence (`M3`/`M7` vs. `M9`) |
+|---|---|---|
+| **`lossy_state_collision_exists`** | For $2^B < M$, every `enc : Fin M -> Fin (2^B)` and `dec : Fin (2^B) -> Fin M` satisfies $(\exists x \neq y,\; \text{enc}(x) = \text{enc}(y)) \land (\exists x,\; \text{dec}(\text{enc}(x)) \neq x)$ (derived constructively from `fin_pigeonhole`). | Any fixed-size recurrent state (`M3`) or pure continuous sentence vector (`M7`) of $B$ addressable bits provably collides and errs once exact context identifier cardinality $M > 2^B$ (`W2`: `800,000` bits). |
+| **`lossy_bittuple_collision_exists`** | For $2^B < M$, every bitvector codec `enc : Fin M -> BitTuple B`, `dec : BitTuple B -> Fin M` suffers distinct-input state collision and at least one exact-recall decoding failure (proved via `bitTupleToFin_injective`). | Rules out exact verbatim UUID/citation retention across hardware-quantized (`FP8`/`BF16`) fixed-width latent bottlenecks regardless of training objective or nonlinear decoder capacity. |
+| **`episodic_lookup_exact_recovery`** | Over `HybridEpisodicMemory M B alpha` (`compressedSummary : BitTuple B` + `episodicDict : Fin M -> alpha`), `hybridDecode (hybridEncode summary records) x = records x` holds identically for all `x : Fin M` and any summary width $B$. | Certifies `M9` (`Dual-Memory NCM`): keeping a compact $O(1)$ `3D-SRAM` summary `BitTuple B` for fast latent reasoning while indexing an exact `3D-DRAM` episodic store achieves zero-error identifier recovery at $O(m)$ read bandwidth. |

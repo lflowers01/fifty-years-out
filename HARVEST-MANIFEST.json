@@ -1,16 +1,23 @@
 {
   "repository": "lflowers01/fifty-years-out",
-  "release_version": "2026.4.0",
+  "release_version": "2026.4.1",
   "harvest_date": "2026-12-14",
   "source_forecast_date": "2026-12-11",
   "summary": {
-    "total_files_harvested": 40,
+    "total_files_harvested": 51,
     "research_files": 11,
-    "simulation_files": 19,
-    "simulation_python_scripts": 17,
-    "data_files": 10,
-    "total_bytes": 956067,
+    "formal_files": 2,
+    "simulation_files": 24,
+    "simulation_python_scripts": 22,
+    "data_files": 14,
+    "adversarial_checks_count": 33,
+    "lean4_domain_theorems_verified": 18,
+    "lean4_total_theorems_verified": 33,
+    "primary_sources_total": 256,
+    "primary_sources_unique_canonical": 222,
+    "total_bytes": 1459518,
     "all_simulations_exit_zero": true,
+    "lean4_zero_sorry": true,
     "privacy_scan_hits": 0,
     "prompt_injection_or_trap_hits": 0,
     "excluded_private_or_out_of_scope_items": [
@@ -21,37 +28,149 @@
   },
   "files": [
     {
+      "path": "data/README.md",
+      "bytes": 7646,
+      "sha256": "b1cf5ab500ddbcb50af83ff01e374432b21cc43b82d9b9a10c3ca13ccec6f7c4",
+      "origin": "Structured dataset inventory and variable dictionary for fifty-years-out/data/",
+      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/global_6bloc_and_grid_ge.json",
+      "bytes": 51455,
+      "sha256": "e929193b3e8b70c36a21d3ec8f2126027ca90c3de0402aebbf43666742cfc7fd",
+      "origin": "Structured JSON outputs for 6-bloc global demographic/BPO/robotics GE, nested grid-CES, and 4-echelon skill pipeline (V27-V29)",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/hardware_benchmarks_summary.csv",
+      "bytes": 14501,
+      "sha256": "4774ca636a3140635d40e086462c1d6662a1cf2167b150c8c291cafce0551931",
+      "origin": "123-row flat CSV summary of Stage A (including H0_VR) and Stage B hardware-model metrics",
+      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/hardware_sim_payload.json",
+      "bytes": 108377,
+      "sha256": "e323c329a6cb802932b502e84ebac5072d6c1d94487e0bafe0043cf214eabe52",
+      "origin": "Complete Stage A, Stage B, and crossover sensitivity JSON output from simulations/hardware_model_sim.py",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/lean4_verified_theorems.json",
+      "bytes": 4119,
+      "sha256": "c3095d7350655fa9660ac3000ecd94347610aaaa4dfb63bdc91a91a1b0140b73",
+      "origin": "Machine-readable inventory of all 18 domain bounds (33 total theorems) verified in formal/FiftyYearsOutBounds.lean (V33)",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/macro_montecarlo_and_regional_summary.json",
+      "bytes": 3279,
+      "sha256": "204fc43fbe2e4d225bb987b4fd9f3a9cb8deea4da9aee971f608b511f2bca64b",
+      "origin": "Hulten-calibrated 50,000-trial Monte Carlo quantiles, 3-bloc demographic equilibrium, and Kaleckian closure JSON",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/part1_multiphysics_parity.json",
+      "bytes": 14855,
+      "sha256": "4d6f89eb10abed7f3b98d4ea9c4f741d5c5d64105ac92609c5a676d95fc13f79",
+      "origin": "Structured JSON outputs for Part I multiphysics and 2025-2026 commercial accelerator parity (V22-V26)",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/pdoom_audit_results.json",
+      "bytes": 11835,
+      "sha256": "5473895a2b97c79d2958e1a8580956fc31c42045427b51090a465ca9faa704a4",
+      "origin": "500,000-trial competing-risks AI extinction and catastrophe distributions from simulations/pdoom_calibrated_audit.py",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/pdoom_bounds_proof.json",
+      "bytes": 1384,
+      "sha256": "1b8004794630c076dddfa4394db9f9a3965ce364a45d5062b2730d4e18239208",
+      "origin": "Observational unidentifiability and industrial-autarky bounds output from simulations/pdoom_certainty_bounds_proof.py",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/pdoom_sobol_game_results.json",
+      "bytes": 15807,
+      "sha256": "9eb61ddc82f1bfc16c8eb406d0a6b20ee6278567f2003503d0fe49698b2f99a2",
+      "origin": "Structured JSON outputs for Duane-AMSAA hazard calibration, N-player inspection game, and Saltelli-Sobol/Shapley sensitivity indices (V30-V32)",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/primary_sources_catalog.json",
+      "bytes": 126275,
+      "sha256": "c55652784f588dda3a8004c4e367f0e78553d864d66b44c6c54550dcb55927cb",
+      "origin": "Machine-readable URL-normalized primary-source catalog (256 entries, 222 unique canonical works, zero null URLs)",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/timeline_2027_2076.json",
+      "bytes": 80444,
+      "sha256": "c1514c11520001c0e60d8c9744d6d04123fc25c445066d635d230abab18558ed",
+      "origin": "Canonical 50-year (2027-2076) annual forecast cards and 3-scenario quantitative series extracted from fifty-years-out-data.js",
+      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/timeline_2027_2076_scenarios_long.csv",
+      "bytes": 6630,
+      "sha256": "d67bafc88efb1564ed4d1059cc01e915242f9ca9417392e4b98c3b8c2070788a",
+      "origin": "Tidy 150-row scenario x year panel CSV with 20-step unverified survival rates",
+      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
+    },
+    {
+      "path": "data/timeline_2027_2076_years.csv",
+      "bytes": 48689,
+      "sha256": "da45dc40a9d1bcde4f392811d2facfc259aa3017fff22e80944b127c3cbec6fd",
+      "origin": "Wide 50-row annual CSV joining qualitative domain cards and all scenario series",
+      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
+    },
+    {
+      "path": "formal/FiftyYearsOutBounds.lean",
+      "bytes": 30608,
+      "sha256": "0cfd5fc7e86c9e18cda2faf9f1edba20be9be7cb9bdff2245556cfa03a687045",
+      "origin": "Self-contained Lean 4.36.0 machine-checked formalization of 18 domain bounds / 33 total theorems (zero sorry, zero custom axioms)",
+      "verification_status": "verified: lean 4.36.0 exit_code=0, zero sorryAx, zero custom axioms, privacy_scan=0_hits"
+    },
+    {
+      "path": "formal/README.md",
+      "bytes": 4022,
+      "sha256": "1714efa63e82308f1beffa7fa4b03a6ef7500c490cd635e4261288559db5d17e",
+      "origin": "Theorem inventory and CLI verification guide for Lean 4 formal bounds",
+      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
+    },
+    {
       "path": "research/01-hardware-physics-and-substrates.md",
-      "bytes": 20228,
-      "sha256": "574ed1fad4ba490acf87f167e3edbd659a00592ddd9e2ca3e6312fcea483ae3c",
+      "bytes": 31522,
+      "sha256": "5ecc713401ca360ffeb8b8bcb4aa8c46216e87a095469dd56f58fd39c77623fb",
       "origin": "Subagent Track 1 dossier on 2024-2026 accelerators, device/interconnect/thermal bounds, and 11-substrate elimination",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/02-architectures-and-ncm-codesign.md",
-      "bytes": 27746,
-      "sha256": "b9f3c84d736b58fe65b834913998119d3da059adad9ae6f65b7afc374ab356e5",
+      "bytes": 33507,
+      "sha256": "2aed12421f8296a08dbe95271534699ff226b253a921b307a5907a86ef2675f6",
       "origin": "Subagent Track 2 dossier on post-Transformer sequence models, Next-Concept Modeling (M7-M9), and Shannon-Fano dual-memory proof",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/03-hardware-ncm-simulation-results.md",
-      "bytes": 27580,
-      "sha256": "d4303e4354c12cf4509ca68b3b89063d671282deb3efa49510155867919fb5f1",
+      "bytes": 38917,
+      "sha256": "5d145f137a284386c1f45b33922bc4e4be82c85b5a442a46f49511eab690fc64",
       "origin": "Subagent Track 2 Stage A/B simulation tables, lifecycle attribution, and parameter crossover sweeps (with V1 revision header)",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/04-labor-economics-reliability-and-institutions.md",
-      "bytes": 95583,
-      "sha256": "c786055a7c5ff948805547bf7c2e38ce006a59019e2e4da0e42c9938a7335b2d",
+      "bytes": 105245,
+      "sha256": "93fbd5cafc116b9b3fcbb25838632fe65a4090dd676e6ade1781b18926a25818",
       "origin": "Subagent Track 3 dossier on 2023-2026 RCTs/payrolls, Hulten/Baumol macroeconomics, Kremer O-Ring reliability, and skill pipelines",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/05-robotics-bom-energy-and-global-bottlenecks.md",
-      "bytes": 12234,
-      "sha256": "8ec910df7a4c91fdbffa21810444fd16dca12565a5d1b483af760221c34811f9",
+      "bytes": 17854,
+      "sha256": "c6beb96248996b62ecf68c354a3459ea75defe970c22957dc62a226d06c85219",
       "origin": "Topical synthesis on <$25k tactile robotics BOM gates, transformer/baseload energy queues, mineral loops, and global shock vectors",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
@@ -64,37 +183,44 @@
     },
     {
       "path": "research/07-calibrated-pdoom-and-governance-failure-modes.md",
-      "bytes": 14909,
-      "sha256": "7ca71736d052f9ce2fe8f34e051a96c4cd3253e9ab33b79df4f9ca48e2060f20",
+      "bytes": 26037,
+      "sha256": "d70470c01ba94901cddf98ef20c011e92703f03fedf9d30e49e05a0068e69c6c",
       "origin": "Topical synthesis of 500,000-trial Bayesian P(doom) audit, observational unidentifiability proof, and two-stage governance failure modes",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/08-fifty-year-forecast-overview.md",
-      "bytes": 6306,
-      "sha256": "dfb6221f8ce9ed6b0c823d765749529fa241072d8a7ae27bb4159ac47cb3ef39",
+      "bytes": 9131,
+      "sha256": "9eaac00359e67aadb36e7bf87bfbac0d36af0a81cc530d22342a4eed0a3258c4",
       "origin": "Executive overview of the 50-year (2027-2076) probability-weighted forecast eras and enduring scarcities",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/09-primary-literature-bibliography.md",
-      "bytes": 35149,
-      "sha256": "24e1b65144a68e314a0e5fd11d0aa60b8968dcf1de27afcd63b0ae0f77f8729c",
-      "origin": "Categorized dated primary-source bibliography (104 core + supplementary subagent dossier citations)",
-      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
-    },
-    {
-      "path": "research/physics-limit-ai-machine-and-human-futures.md",
-      "bytes": 147248,
-      "sha256": "f36bc1390a97eb58347fecb9ebe8f7e4a5088c6ba923aa82ccd8e9eb93cd6f1d",
-      "origin": "Flagship synthesis report (Parts I-III: Chronos-3D, Boreas-55K, 2027-2045+ forecast, V1-V21 audits, 104 references)",
+      "bytes": 62133,
+      "sha256": "efdbc12f7867791c12ee13428720ba6667498ee5926272346b97a97868b8c949",
+      "origin": "Categorized dated primary-source bibliography (256 total entries, 222 unique canonical works, 254 distinct https:// URLs/DOIs)",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "research/README.md",
-      "bytes": 7276,
-      "sha256": "ef1ef130dee8d8e4b0f4709c0a6fe75e7bf36a41cad45d4595cb3d68747cec37",
+      "bytes": 7509,
+      "sha256": "87a8e0659037f947c465d79f09a52633f48ea35fc8ae6a500286439282d886b4",
       "origin": "Directory index and cross-reference guide for fifty-years-out/research/",
+      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
+    },
+    {
+      "path": "research/physics-limit-ai-machine-and-human-futures.md",
+      "bytes": 184226,
+      "sha256": "cc0e43ded4631cc15d6cac477cbf9a73555c10b24d4ace24948364c991fa6ea8",
+      "origin": "Flagship synthesis report (Parts I-III: Chronos-3D, Boreas-55K, 6-bloc 2027-2076+ forecast, calibrated Sobol/game P(doom), V1-V33 audits, 18 Lean 4 domain theorems, 125 flagship / 256 catalog references)",
+      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
+    },
+    {
+      "path": "simulations/README.md",
+      "bytes": 10828,
+      "sha256": "b36d9d8d7843dc6fde35895394f036e0be2d89bc8b5d343589f57451a7fd41ca",
+      "origin": "Simulation index and standalone CLI reproducibility guide",
       "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
@@ -102,6 +228,13 @@
       "bytes": 4424,
       "sha256": "8d7338b241239da17ab7d64736772148106d6d22611356e4a7fc5b754b692d94",
       "origin": "Adversarial Check V1 (300 K laser vs. 55 K cryostat boundary split) and 4.2 K superconducting wafer-area elimination",
+      "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
+    },
+    {
+      "path": "simulations/audit_primary_sources.py",
+      "bytes": 57566,
+      "sha256": "d5453ab0f5b7bff2d3acbf28e9743f58f207e67cddd1233dba7b4136b8fd6954",
+      "origin": "URL-keyed primary-source schema normalizer, EUR-Lex/DOI canonicalizer, and bibliography/JSON synchronization validator",
       "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     },
     {
@@ -154,6 +287,20 @@
       "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     },
     {
+      "path": "simulations/part1_multiphysics_and_commercial_parity.py",
+      "bytes": 27033,
+      "sha256": "bfc95f99a35826b7070328f4429c17824d2cc893b5fd2e00dbc83e6f5d36c0a5",
+      "origin": "Adversarial Checks V22-V26 (frequency-domain BSPDN eDTC impedance, Suhir 3D CTE shear, microring dn/dT vs athermal MZI, 55K TI-SAR jitter/heat-leak, TPU7x/MI355X/Rubin+EAGLE3 parity, 8-hop recall)",
+      "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
+    },
+    {
+      "path": "simulations/part2_global6bloc_grid_and_echelon_sim.py",
+      "bytes": 45009,
+      "sha256": "30cc22e46634ec97dacc60fbe857ee53dc09876dd78a2d08361e12fa02a1849b",
+      "origin": "Adversarial Checks V27-V29 (6-bloc Global South demographic/BPO/robotics GE, nested 3-factor grid-queue CES + drifting sigma_t, and 4-echelon L1-L4 human skill Markov chain)",
+      "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
+    },
+    {
       "path": "simulations/part2_montecarlo_and_regional_eq.py",
       "bytes": 9495,
       "sha256": "0036d6f171e20e6194f831b81e310c40a686f2cb29628b5e1b64a521d4fea9e0",
@@ -175,6 +322,13 @@
       "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     },
     {
+      "path": "simulations/pdoom_sobol_and_game_audit.py",
+      "bytes": 54937,
+      "sha256": "eba4776d72d472e853cb3f5ec5aab59476362569bfb33eae5de88ea493c9976a",
+      "origin": "Adversarial Checks V30-V32 (Duane/Crow-AMSAA empirical hazard fit, N-player multipolar contest & hardware-attested treaty Nash game, Saltelli-Sobol & Cholesky Shapley attribution)",
+      "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
+    },
+    {
       "path": "simulations/phase2_calibrated_proofs.py",
       "bytes": 10717,
       "sha256": "f7c0bcbc13c982e1d1c452b0d81cc6ff4077ba1692346d0f08b4d888282bc946",
@@ -189,18 +343,11 @@
       "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     },
     {
-      "path": "simulations/README.md",
-      "bytes": 7878,
-      "sha256": "25cb4347efd3704e420894f322a6005d5a1ec0f19956138ecd3e2ba234da3ba3",
-      "origin": "Simulation index and standalone CLI reproducibility guide",
-      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
-    },
-    {
       "path": "simulations/requirements.txt",
       "bytes": 206,
       "sha256": "4e86ec262bac5699fde78fc2b866d49f2950a15a494bce17add4562723eed641",
       "origin": "Python 3.11+ standard-library dependency specification (zero third-party packages)",
-      "verification_status": "verified: clean UTF-8 text, privacy_scan=0_hits"
+      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
     },
     {
       "path": "simulations/rubin_and_cost_audit.py",
@@ -231,74 +378,11 @@
       "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     },
     {
-      "path": "data/hardware_benchmarks_summary.csv",
-      "bytes": 14501,
-      "sha256": "4774ca636a3140635d40e086462c1d6662a1cf2167b150c8c291cafce0551931",
-      "origin": "123-row flat CSV summary of Stage A (including H0_VR) and Stage B hardware-model metrics",
-      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/hardware_sim_payload.json",
-      "bytes": 108377,
-      "sha256": "e323c329a6cb802932b502e84ebac5072d6c1d94487e0bafe0043cf214eabe52",
-      "origin": "Complete Stage A, Stage B, and crossover sensitivity JSON output from simulations/hardware_model_sim.py",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/macro_montecarlo_and_regional_summary.json",
-      "bytes": 3279,
-      "sha256": "204fc43fbe2e4d225bb987b4fd9f3a9cb8deea4da9aee971f608b511f2bca64b",
-      "origin": "Hulten-calibrated 50,000-trial Monte Carlo quantiles, 3-bloc demographic equilibrium, and Kaleckian closure JSON",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/pdoom_audit_results.json",
-      "bytes": 11835,
-      "sha256": "5473895a2b97c79d2958e1a8580956fc31c42045427b51090a465ca9faa704a4",
-      "origin": "500,000-trial competing-risks AI extinction and catastrophe distributions from simulations/pdoom_calibrated_audit.py",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/pdoom_bounds_proof.json",
-      "bytes": 1384,
-      "sha256": "1b8004794630c076dddfa4394db9f9a3965ce364a45d5062b2730d4e18239208",
-      "origin": "Observational unidentifiability and industrial-autarky bounds output from simulations/pdoom_certainty_bounds_proof.py",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/primary_sources_catalog.json",
-      "bytes": 72179,
-      "sha256": "dafc6b3aa295abc9a78f3a9a276b31380fb81d73ced47f9c4969072be941990d",
-      "origin": "Machine-readable catalog of dated primary sources extracted from research/09-primary-literature-bibliography.md",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/README.md",
-      "bytes": 5801,
-      "sha256": "e8562e2b865d662f7779d9afb31c354dbf6541ae85a3adf51c367e2235b3b029",
-      "origin": "Structured dataset inventory and variable dictionary for fifty-years-out/data/",
-      "verification_status": "verified: clean Markdown fences/tables, relative links resolved, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/timeline_2027_2076.json",
-      "bytes": 80444,
-      "sha256": "c1514c11520001c0e60d8c9744d6d04123fc25c445066d635d230abab18558ed",
-      "origin": "Canonical 50-year (2027-2076) annual forecast cards and 3-scenario quantitative series extracted from fifty-years-out-data.js",
-      "verification_status": "verified: valid UTF-8 JSON schema, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/timeline_2027_2076_scenarios_long.csv",
-      "bytes": 6630,
-      "sha256": "d67bafc88efb1564ed4d1059cc01e915242f9ca9417392e4b98c3b8c2070788a",
-      "origin": "Tidy 150-row scenario x year panel CSV with 20-step unverified survival rates",
-      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
-    },
-    {
-      "path": "data/timeline_2027_2076_years.csv",
-      "bytes": 48689,
-      "sha256": "da45dc40a9d1bcde4f392811d2facfc259aa3017fff22e80944b127c3cbec6fd",
-      "origin": "Wide 50-row annual CSV joining qualitative domain cards and all scenario series",
-      "verification_status": "verified: valid UTF-8 CSV export, privacy_scan=0_hits"
+      "path": "simulations/verify_100x_audit_suite.py",
+      "bytes": 17327,
+      "sha256": "a1ca929725f1f48b19fd4875a86135c533254ca4eba6b636ca37ca3e628101f2",
+      "origin": "Master end-to-end simulation, Lean 4 formal proof, Markdown table/fence, schema, zero-orphan, Voice-DNA, privacy, and SHA-256 manifest gate",
+      "verification_status": "verified: python exit_code=0, deterministic self-checks passed, privacy_scan=0_hits"
     }
   ]
 }

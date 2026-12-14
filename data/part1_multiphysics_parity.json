@@ -1,0 +1,468 @@
+{
+  "seed": 20261214,
+  "V22_bspdn_impedance": {
+    "delta_i_per_tile_a": 304.49,
+    "z_target_mohm": 0.1149,
+    "undamped_peak_z_mohm": 0.6597,
+    "undamped_res_freq_mhz": 217.52,
+    "undamped_transient_droop_mv": 170.74,
+    "edtc_damped_peak_z_mohm": 0.0719,
+    "edtc_damped_res_freq_mhz": 64.94,
+    "edtc_damped_transient_droop_mv": 18.61
+  },
+  "V23_suhir_thermo_mechanics": {
+    "monolithic_300mm_edge_shear_mpa": 106.6,
+    "segmented_360mm2_tile_shear_mpa": 27.99,
+    "hybrid_bond_crit_shear_mpa": 78.0,
+    "tile_safety_factor": 2.79,
+    "lateral_spreading_length_um": 235.1,
+    "peak_logic_hotspot_temp_c": 66.92,
+    "peak_3ddram_tier_temp_c": 73.64,
+    "jedec_85c_thermal_margin_c": 11.36
+  },
+  "V24_cpo_thermo_optic": {
+    "dlambda_dt_nm_per_k": 0.0749,
+    "mrr_20k_std_heater_pj_per_bit": 0.307,
+    "mrr_20k_undercut_heater_pj_per_bit": 0.244,
+    "athermal_mzi_pj_per_bit": 0.44,
+    "crossover_dt_std_heater_k": 43.62,
+    "crossover_dt_undercut_heater_k": 99.71
+  },
+  "V25_cryo_jitter_heatleak": {
+    "enob_at_80fs_jitter": 8.03,
+    "enob_at_180fs_jitter": 7.32,
+    "enob_at_300fs_jitter": 6.69,
+    "fiber_conduction_cold_w": 0.05,
+    "optical_scatter_cold_w": 33.6,
+    "total_parasitic_cold_w": 48.15,
+    "parasitic_wallplug_overhead_w": 682.5
+  },
+  "V26_commercial_parity_and_multihop": {
+    "commercial_parity_matrix": {
+      "H0": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 143.553,
+            "loaded_tput_tasks_s": 5.731,
+            "loaded_energy_j": 1501.44,
+            "tco_3yr_per_1m_tasks_usd": 2529.06
+          },
+          "W2": {
+            "b1_latency_ms": 5771.971,
+            "loaded_tput_tasks_s": 0.122,
+            "loaded_energy_j": 119542.77,
+            "tco_3yr_per_1m_tasks_usd": 119733.98
+          },
+          "W3": {
+            "b1_latency_ms": 5230.829,
+            "loaded_tput_tasks_s": 0.16,
+            "loaded_energy_j": 51202.43,
+            "tco_3yr_per_1m_tasks_usd": 90432.24
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 100.995,
+            "loaded_tput_tasks_s": 7.821,
+            "loaded_energy_j": 1149.36,
+            "tco_3yr_per_1m_tasks_usd": 1854.34
+          },
+          "W2": {
+            "b1_latency_ms": 5631.199,
+            "loaded_tput_tasks_s": 0.125,
+            "loaded_energy_j": 118246.67,
+            "tco_3yr_per_1m_tasks_usd": 117236.39
+          },
+          "W3": {
+            "b1_latency_ms": 3645.283,
+            "loaded_tput_tasks_s": 0.223,
+            "loaded_energy_j": 37995.52,
+            "tco_3yr_per_1m_tasks_usd": 65113.07
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 35.959,
+            "loaded_tput_tasks_s": 24.538,
+            "loaded_energy_j": 355.98,
+            "tco_3yr_per_1m_tasks_usd": 590.79
+          },
+          "W2": {
+            "b1_latency_ms": 524.728,
+            "loaded_tput_tasks_s": 1.363,
+            "loaded_energy_j": 10451.0,
+            "tco_3yr_per_1m_tasks_usd": 10728.13
+          },
+          "W3": {
+            "b1_latency_ms": 1049.203,
+            "loaded_tput_tasks_s": 0.845,
+            "loaded_energy_j": 9451.41,
+            "tco_3yr_per_1m_tasks_usd": 17126.38
+          }
+        }
+      },
+      "H0_TPU7": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 146.905,
+            "loaded_tput_tasks_s": 5.502,
+            "loaded_energy_j": 1220.03,
+            "tco_3yr_per_1m_tasks_usd": 2106.57
+          },
+          "W2": {
+            "b1_latency_ms": 5012.168,
+            "loaded_tput_tasks_s": 0.141,
+            "loaded_energy_j": 91323.88,
+            "tco_3yr_per_1m_tasks_usd": 83339.64
+          },
+          "W3": {
+            "b1_latency_ms": 5386.405,
+            "loaded_tput_tasks_s": 0.153,
+            "loaded_energy_j": 41799.17,
+            "tco_3yr_per_1m_tasks_usd": 75928.86
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 105.957,
+            "loaded_tput_tasks_s": 7.413,
+            "loaded_energy_j": 944.67,
+            "tco_3yr_per_1m_tasks_usd": 1564.5
+          },
+          "W2": {
+            "b1_latency_ms": 4869.994,
+            "loaded_tput_tasks_s": 0.144,
+            "loaded_energy_j": 90275.78,
+            "tco_3yr_per_1m_tasks_usd": 81260.62
+          },
+          "W3": {
+            "b1_latency_ms": 3856.244,
+            "loaded_tput_tasks_s": 0.209,
+            "loaded_energy_j": 31446.58,
+            "tco_3yr_per_1m_tasks_usd": 55537.87
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 37.73,
+            "loaded_tput_tasks_s": 23.104,
+            "loaded_energy_j": 291.66,
+            "tco_3yr_per_1m_tasks_usd": 501.72
+          },
+          "W2": {
+            "b1_latency_ms": 462.2,
+            "loaded_tput_tasks_s": 1.551,
+            "loaded_energy_j": 8001.34,
+            "tco_3yr_per_1m_tasks_usd": 7559.4
+          },
+          "W3": {
+            "b1_latency_ms": 1076.462,
+            "loaded_tput_tasks_s": 0.809,
+            "loaded_energy_j": 7680.32,
+            "tco_3yr_per_1m_tasks_usd": 14317.93
+          }
+        }
+      },
+      "H0_MI355": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 181.115,
+            "loaded_tput_tasks_s": 4.492,
+            "loaded_energy_j": 1572.79,
+            "tco_3yr_per_1m_tasks_usd": 2471.43
+          },
+          "W2": {
+            "b1_latency_ms": 4889.675,
+            "loaded_tput_tasks_s": 0.145,
+            "loaded_energy_j": 101431.79,
+            "tco_3yr_per_1m_tasks_usd": 77954.29
+          },
+          "W3": {
+            "b1_latency_ms": 6651.287,
+            "loaded_tput_tasks_s": 0.124,
+            "loaded_energy_j": 54480.85,
+            "tco_3yr_per_1m_tasks_usd": 89545.67
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 129.16,
+            "loaded_tput_tasks_s": 6.103,
+            "loaded_energy_j": 1202.55,
+            "tco_3yr_per_1m_tasks_usd": 1820.16
+          },
+          "W2": {
+            "b1_latency_ms": 4711.605,
+            "loaded_tput_tasks_s": 0.15,
+            "loaded_energy_j": 100035.31,
+            "tco_3yr_per_1m_tasks_usd": 75479.47
+          },
+          "W3": {
+            "b1_latency_ms": 4711.393,
+            "loaded_tput_tasks_s": 0.171,
+            "loaded_energy_j": 40569.78,
+            "tco_3yr_per_1m_tasks_usd": 65062.91
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 46.32,
+            "loaded_tput_tasks_s": 18.806,
+            "loaded_energy_j": 377.22,
+            "tco_3yr_per_1m_tasks_usd": 590.41
+          },
+          "W2": {
+            "b1_latency_ms": 460.147,
+            "loaded_tput_tasks_s": 1.567,
+            "loaded_energy_j": 8941.06,
+            "tco_3yr_per_1m_tasks_usd": 7191.63
+          },
+          "W3": {
+            "b1_latency_ms": 1294.109,
+            "loaded_tput_tasks_s": 0.668,
+            "loaded_energy_j": 9935.01,
+            "tco_3yr_per_1m_tasks_usd": 16608.01
+          }
+        }
+      },
+      "H0_VR": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 57.698,
+            "loaded_tput_tasks_s": 14.547,
+            "loaded_energy_j": 783.93,
+            "tco_3yr_per_1m_tasks_usd": 1299.9
+          },
+          "W2": {
+            "b1_latency_ms": 1692.49,
+            "loaded_tput_tasks_s": 0.419,
+            "loaded_energy_j": 67017.04,
+            "tco_3yr_per_1m_tasks_usd": 46094.66
+          },
+          "W3": {
+            "b1_latency_ms": 2223.6,
+            "loaded_tput_tasks_s": 0.39,
+            "loaded_energy_j": 26920.16,
+            "tco_3yr_per_1m_tasks_usd": 48392.2
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 39.293,
+            "loaded_tput_tasks_s": 20.299,
+            "loaded_energy_j": 602.55,
+            "tco_3yr_per_1m_tasks_usd": 932.49
+          },
+          "W2": {
+            "b1_latency_ms": 1633.943,
+            "loaded_tput_tasks_s": 0.431,
+            "loaded_energy_j": 66362.63,
+            "tco_3yr_per_1m_tasks_usd": 44775.39
+          },
+          "W3": {
+            "b1_latency_ms": 1539.503,
+            "loaded_tput_tasks_s": 0.546,
+            "loaded_energy_j": 20125.25,
+            "tco_3yr_per_1m_tasks_usd": 34632.62
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 15.095,
+            "loaded_tput_tasks_s": 60.015,
+            "loaded_energy_j": 189.79,
+            "tco_3yr_per_1m_tasks_usd": 315.07
+          },
+          "W2": {
+            "b1_latency_ms": 159.296,
+            "loaded_tput_tasks_s": 4.555,
+            "loaded_energy_j": 5848.76,
+            "tco_3yr_per_1m_tasks_usd": 4230.39
+          },
+          "W3": {
+            "b1_latency_ms": 526.391,
+            "loaded_tput_tasks_s": 2.333,
+            "loaded_energy_j": 4411.16,
+            "tco_3yr_per_1m_tasks_usd": 8095.55
+          }
+        }
+      },
+      "H2": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 5.706,
+            "loaded_tput_tasks_s": 487.431,
+            "loaded_energy_j": 64.2,
+            "tco_3yr_per_1m_tasks_usd": 116.24
+          },
+          "W2": {
+            "b1_latency_ms": 664.017,
+            "loaded_tput_tasks_s": 1.058,
+            "loaded_energy_j": 32913.22,
+            "tco_3yr_per_1m_tasks_usd": 53653.51
+          },
+          "W3": {
+            "b1_latency_ms": 348.493,
+            "loaded_tput_tasks_s": 9.541,
+            "loaded_energy_j": 1586.9,
+            "tco_3yr_per_1m_tasks_usd": 5898.43
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 2.113,
+            "loaded_tput_tasks_s": 596.692,
+            "loaded_energy_j": 65.17,
+            "tco_3yr_per_1m_tasks_usd": 95.26
+          },
+          "W2": {
+            "b1_latency_ms": 624.513,
+            "loaded_tput_tasks_s": 1.122,
+            "loaded_energy_j": 32526.61,
+            "tco_3yr_per_1m_tasks_usd": 50589.59
+          },
+          "W3": {
+            "b1_latency_ms": 217.799,
+            "loaded_tput_tasks_s": 24.737,
+            "loaded_energy_j": 1115.38,
+            "tco_3yr_per_1m_tasks_usd": 2286.95
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 1.416,
+            "loaded_tput_tasks_s": 2051.003,
+            "loaded_energy_j": 15.25,
+            "tco_3yr_per_1m_tasks_usd": 27.62
+          },
+          "W2": {
+            "b1_latency_ms": 54.135,
+            "loaded_tput_tasks_s": 13.25,
+            "loaded_energy_j": 2751.79,
+            "tco_3yr_per_1m_tasks_usd": 4285.24
+          },
+          "W3": {
+            "b1_latency_ms": 198.396,
+            "loaded_tput_tasks_s": 194.551,
+            "loaded_energy_j": 142.74,
+            "tco_3yr_per_1m_tasks_usd": 290.8
+          }
+        }
+      },
+      "H3": {
+        "StageA_M_REF": {
+          "W1": {
+            "b1_latency_ms": 1.758,
+            "loaded_tput_tasks_s": 1468.102,
+            "loaded_energy_j": 73.0,
+            "tco_3yr_per_1m_tasks_usd": 154.08
+          },
+          "W2": {
+            "b1_latency_ms": 255.654,
+            "loaded_tput_tasks_s": 2.745,
+            "loaded_energy_j": 28303.89,
+            "tco_3yr_per_1m_tasks_usd": 82157.67
+          },
+          "W3": {
+            "b1_latency_ms": 219.832,
+            "loaded_tput_tasks_s": 12.986,
+            "loaded_energy_j": 2366.17,
+            "tco_3yr_per_1m_tasks_usd": 17280.01
+          }
+        },
+        "StageB_M4_Spec38": {
+          "W1": {
+            "b1_latency_ms": 0.68,
+            "loaded_tput_tasks_s": 1703.802,
+            "loaded_energy_j": 70.97,
+            "tco_3yr_per_1m_tasks_usd": 132.96
+          },
+          "W2": {
+            "b1_latency_ms": 227.163,
+            "loaded_tput_tasks_s": 3.085,
+            "loaded_energy_j": 27778.36,
+            "tco_3yr_per_1m_tasks_usd": 73162.59
+          },
+          "W3": {
+            "b1_latency_ms": 180.606,
+            "loaded_tput_tasks_s": 34.032,
+            "loaded_energy_j": 1348.01,
+            "tco_3yr_per_1m_tasks_usd": 6604.55
+          }
+        },
+        "StageB_M9_DualNCM": {
+          "W1": {
+            "b1_latency_ms": 0.435,
+            "loaded_tput_tasks_s": 6188.579,
+            "loaded_energy_j": 17.18,
+            "tco_3yr_per_1m_tasks_usd": 36.55
+          },
+          "W2": {
+            "b1_latency_ms": 19.103,
+            "loaded_tput_tasks_s": 37.411,
+            "loaded_energy_j": 2349.18,
+            "tco_3yr_per_1m_tasks_usd": 6034.49
+          },
+          "W3": {
+            "b1_latency_ms": 175.405,
+            "loaded_tput_tasks_s": 332.159,
+            "loaded_energy_j": 152.79,
+            "tco_3yr_per_1m_tasks_usd": 677.02
+          }
+        }
+      }
+    },
+    "h2_m9_vs_vr_m4_w3": {
+      "vr_m4_b1_ms": 1539.503,
+      "tpu7_m4_b1_ms": 3856.244,
+      "mi355_m4_b1_ms": 4711.393,
+      "h2_m9_b1_ms": 198.396,
+      "b1_e2e_speedup_vs_vr_m4": 7.76,
+      "loaded_tput_ratio_vs_vr_m4": 356.32,
+      "loaded_energy_ratio_vs_vr_m4": 140.99,
+      "tco_ratio_vs_vr_m4": 119.09
+    },
+    "multihop_contraction_curve": [
+      {
+        "hops": 1,
+        "unanchored_1probe_recall_pct": 95.5,
+        "anchored_beam3_recall_pct": 99.9909
+      },
+      {
+        "hops": 2,
+        "unanchored_1probe_recall_pct": 76.944,
+        "anchored_beam3_recall_pct": 99.9818
+      },
+      {
+        "hops": 3,
+        "unanchored_1probe_recall_pct": 52.302,
+        "anchored_beam3_recall_pct": 99.9727
+      },
+      {
+        "hops": 4,
+        "unanchored_1probe_recall_pct": 29.994,
+        "anchored_beam3_recall_pct": 99.9636
+      },
+      {
+        "hops": 5,
+        "unanchored_1probe_recall_pct": 14.512,
+        "anchored_beam3_recall_pct": 99.9544
+      },
+      {
+        "hops": 6,
+        "unanchored_1probe_recall_pct": 5.923,
+        "anchored_beam3_recall_pct": 99.9453
+      },
+      {
+        "hops": 7,
+        "unanchored_1probe_recall_pct": 2.04,
+        "anchored_beam3_recall_pct": 99.9362
+      },
+      {
+        "hops": 8,
+        "unanchored_1probe_recall_pct": 0.593,
+        "anchored_beam3_recall_pct": 99.9271
+      }
+    ]
+  }
+}

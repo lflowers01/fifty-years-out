@@ -1,0 +1,1551 @@
+{
+  "metadata": {
+    "task_id": "TASK-102",
+    "feature": "audit-100x",
+    "adversarial_checks_closed": [
+      "V27",
+      "V28",
+      "V29"
+    ],
+    "deterministic_seed": 20261214,
+    "python_stdlib_only": true
+  },
+  "V27_six_bloc_global_ge": {
+    "offshore_bpo_arbitrage_model": {
+      "benchmarks_usd_per_hr": {
+        "offshore_it_maintenance_18usd_hr": 18.0,
+        "mid_tier_bpo_qa_finance_12_5usd_hr": 12.5,
+        "tier1_voice_backoffice_8usd_hr": 8.0
+      },
+      "crossover_years": {
+        "offshore_it_maintenance_18usd_hr": 2027,
+        "mid_tier_bpo_qa_finance_12_5usd_hr": 2028,
+        "tier1_voice_backoffice_8usd_hr": 2030
+      },
+      "selected_cost_trajectory": {
+        "2026": {
+          "k_orchestration": 6.4,
+          "c_ai_step_usd": 2.35,
+          "c_verification_usd": 5.8,
+          "verified_agent_usd_per_hr_eq": 20.84
+        },
+        "2027": {
+          "k_orchestration": 5.8254,
+          "c_ai_step_usd": 1.692,
+          "c_verification_usd": 5.3492,
+          "verified_agent_usd_per_hr_eq": 15.2058
+        },
+        "2028": {
+          "k_orchestration": 5.3234,
+          "c_ai_step_usd": 1.2182,
+          "c_verification_usd": 4.9473,
+          "verified_agent_usd_per_hr_eq": 11.4325
+        },
+        "2029": {
+          "k_orchestration": 4.8847,
+          "c_ai_step_usd": 0.8771,
+          "c_verification_usd": 4.5891,
+          "verified_agent_usd_per_hr_eq": 8.8737
+        },
+        "2030": {
+          "k_orchestration": 4.5015,
+          "c_ai_step_usd": 0.6315,
+          "c_verification_usd": 4.2698,
+          "verified_agent_usd_per_hr_eq": 7.1127
+        },
+        "2032": {
+          "k_orchestration": 3.8741,
+          "c_ai_step_usd": 0.3274,
+          "c_verification_usd": 3.7315,
+          "verified_agent_usd_per_hr_eq": 4.9999
+        },
+        "2035": {
+          "k_orchestration": 3.2,
+          "c_ai_step_usd": 0.1222,
+          "c_verification_usd": 3.1242,
+          "verified_agent_usd_per_hr_eq": 3.5152
+        },
+        "2040": {
+          "k_orchestration": 2.5374,
+          "c_ai_step_usd": 0.0528,
+          "c_verification_usd": 2.4795,
+          "verified_agent_usd_per_hr_eq": 2.6134
+        },
+        "2050": {
+          "k_orchestration": 2.0282,
+          "c_ai_step_usd": 0.035,
+          "c_verification_usd": 1.9127,
+          "verified_agent_usd_per_hr_eq": 1.9836
+        },
+        "2060": {
+          "k_orchestration": 1.8962,
+          "c_ai_step_usd": 0.035,
+          "c_verification_usd": 1.7332,
+          "verified_agent_usd_per_hr_eq": 1.7995
+        },
+        "2076": {
+          "k_orchestration": 1.8553,
+          "c_ai_step_usd": 0.035,
+          "c_verification_usd": 1.6632,
+          "verified_agent_usd_per_hr_eq": 1.7281
+        }
+      }
+    },
+    "blocs": [
+      {
+        "bloc": "United States",
+        "working_age_15_64_chg_2026_2041_pct": 3.82,
+        "working_age_15_64_chg_2026_2076_pct": 6.76,
+        "ai_tfp_2026_2041_pp_yr": 3.171,
+        "ai_tfp_2026_2076_pp_yr": 7.082,
+        "bpo_export_gdp_share_2026_pct": 0.6,
+        "bpo_arbitrage_erosion_2041_pct": 0.0,
+        "bpo_urban_grad_shock_2041_pp": 0.0,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": 0.0,
+        "gross_task_disp_2041_pp": 12.76,
+        "net_labor_slack_2041_pp": 16.58,
+        "net_labor_slack_2076_pp": 9.01,
+        "capital_deepening_2026_2041_pct_yr": 3.22,
+        "capital_deepening_2026_2076_pct_yr": 5.28,
+        "robotics_share_2040_pct": 8.0,
+        "robotics_share_2060_pct": 34.5,
+        "robotics_share_2076_pct": 56.5,
+        "mc_2041_net_slack_pp": {
+          "p10": 14.8497,
+          "p50": 16.6033,
+          "p90": 18.3614,
+          "mean": 16.6067
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 2.8281,
+          "p50": 3.1945,
+          "p90": 3.5742,
+          "mean": 3.1964
+        }
+      },
+      {
+        "bloc": "European Union",
+        "working_age_15_64_chg_2026_2041_pct": -5.12,
+        "working_age_15_64_chg_2026_2076_pct": -19.83,
+        "ai_tfp_2026_2041_pp_yr": 2.234,
+        "ai_tfp_2026_2076_pp_yr": 5.676,
+        "bpo_export_gdp_share_2026_pct": 0.9,
+        "bpo_arbitrage_erosion_2041_pct": 0.0,
+        "bpo_urban_grad_shock_2041_pp": 0.0,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": 0.0,
+        "gross_task_disp_2041_pp": 7.71,
+        "net_labor_slack_2041_pp": 2.59,
+        "net_labor_slack_2076_pp": -9.86,
+        "capital_deepening_2026_2041_pct_yr": 3.21,
+        "capital_deepening_2026_2076_pct_yr": 5.18,
+        "robotics_share_2040_pct": 7.0,
+        "robotics_share_2060_pct": 31.5,
+        "robotics_share_2076_pct": 52.5,
+        "mc_2041_net_slack_pp": {
+          "p10": 1.157,
+          "p50": 2.596,
+          "p90": 4.059,
+          "mean": 2.5903
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 1.9367,
+          "p50": 2.2407,
+          "p90": 2.5809,
+          "mean": 2.2505
+        }
+      },
+      {
+        "bloc": "East Asia (JP/KR/CN)",
+        "working_age_15_64_chg_2026_2041_pct": -14.64,
+        "working_age_15_64_chg_2026_2076_pct": -46.39,
+        "ai_tfp_2026_2041_pp_yr": 3.701,
+        "ai_tfp_2026_2076_pp_yr": 7.827,
+        "bpo_export_gdp_share_2026_pct": 1.1,
+        "bpo_arbitrage_erosion_2041_pct": 0.0,
+        "bpo_urban_grad_shock_2041_pp": 0.0,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": 0.0,
+        "gross_task_disp_2041_pp": 12.49,
+        "net_labor_slack_2041_pp": -2.15,
+        "net_labor_slack_2076_pp": -13.18,
+        "capital_deepening_2026_2041_pct_yr": 4.72,
+        "capital_deepening_2026_2076_pct_yr": 6.91,
+        "robotics_share_2040_pct": 21.0,
+        "robotics_share_2060_pct": 54.5,
+        "robotics_share_2076_pct": 74.5,
+        "mc_2041_net_slack_pp": {
+          "p10": -4.008,
+          "p50": -2.1335,
+          "p90": -0.3265,
+          "mean": -2.1521
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 3.2275,
+          "p50": 3.7214,
+          "p90": 4.2804,
+          "mean": 3.7432
+        }
+      },
+      {
+        "bloc": "India & South Asia",
+        "working_age_15_64_chg_2026_2041_pct": 13.03,
+        "working_age_15_64_chg_2026_2076_pct": 17.88,
+        "ai_tfp_2026_2041_pp_yr": 0.895,
+        "ai_tfp_2026_2076_pp_yr": 4.873,
+        "bpo_export_gdp_share_2026_pct": 7.4,
+        "bpo_arbitrage_erosion_2041_pct": 98.4,
+        "bpo_urban_grad_shock_2041_pp": 15.17,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": -5.89,
+        "gross_task_disp_2041_pp": 16.1,
+        "net_labor_slack_2041_pp": 26.72,
+        "net_labor_slack_2076_pp": 9.2,
+        "capital_deepening_2026_2041_pct_yr": 1.85,
+        "capital_deepening_2026_2076_pct_yr": 3.85,
+        "robotics_share_2040_pct": 2.4,
+        "robotics_share_2060_pct": 16.8,
+        "robotics_share_2076_pct": 36.5,
+        "mc_2041_net_slack_pp": {
+          "p10": 22.771,
+          "p50": 26.6743,
+          "p90": 30.701,
+          "mean": 26.6964
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 0.7652,
+          "p50": 0.901,
+          "p90": 1.0405,
+          "mean": 0.9008
+        }
+      },
+      {
+        "bloc": "Sub-Saharan Africa",
+        "working_age_15_64_chg_2026_2041_pct": 43.77,
+        "working_age_15_64_chg_2026_2076_pct": 154.94,
+        "ai_tfp_2026_2041_pp_yr": 1.05,
+        "ai_tfp_2026_2076_pp_yr": 3.818,
+        "bpo_export_gdp_share_2026_pct": 1.8,
+        "bpo_arbitrage_erosion_2041_pct": 93.0,
+        "bpo_urban_grad_shock_2041_pp": 7.05,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": -1.42,
+        "gross_task_disp_2041_pp": 8.59,
+        "net_labor_slack_2041_pp": 50.81,
+        "net_labor_slack_2076_pp": 67.6,
+        "capital_deepening_2026_2041_pct_yr": -0.0,
+        "capital_deepening_2026_2076_pct_yr": 1.89,
+        "robotics_share_2040_pct": 0.9,
+        "robotics_share_2060_pct": 7.8,
+        "robotics_share_2076_pct": 21.5,
+        "mc_2041_net_slack_pp": {
+          "p10": 48.136,
+          "p50": 50.8385,
+          "p90": 53.4535,
+          "mean": 50.8347
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 0.7741,
+          "p50": 1.0563,
+          "p90": 1.3265,
+          "mean": 1.0579
+        }
+      },
+      {
+        "bloc": "Latin America & MENA",
+        "working_age_15_64_chg_2026_2041_pct": 9.06,
+        "working_age_15_64_chg_2026_2076_pct": 6.05,
+        "ai_tfp_2026_2041_pp_yr": 1.54,
+        "ai_tfp_2026_2076_pp_yr": 5.147,
+        "bpo_export_gdp_share_2026_pct": 3.5,
+        "bpo_arbitrage_erosion_2041_pct": 99.2,
+        "bpo_urban_grad_shock_2041_pp": 8.35,
+        "bpo_peak_gdp_terms_of_trade_drag_pct": -2.7,
+        "gross_task_disp_2041_pp": 12.25,
+        "net_labor_slack_2041_pp": 18.46,
+        "net_labor_slack_2076_pp": 3.65,
+        "capital_deepening_2026_2041_pct_yr": 2.15,
+        "capital_deepening_2026_2076_pct_yr": 4.29,
+        "robotics_share_2040_pct": 3.8,
+        "robotics_share_2060_pct": 21.8,
+        "robotics_share_2076_pct": 43.2,
+        "mc_2041_net_slack_pp": {
+          "p10": 15.6137,
+          "p50": 18.4272,
+          "p90": 21.3001,
+          "mean": 18.4441
+        },
+        "mc_2026_2041_ai_tfp_pp_yr": {
+          "p10": 1.3023,
+          "p50": 1.5452,
+          "p90": 1.7896,
+          "mean": 1.5468
+        }
+      }
+    ]
+  },
+  "V28_nested_grid_ces_and_sigma_drift": {
+    "calibration": {
+      "hv_transformer_queue_months": 34,
+      "inner_cognitive_energy_sigma_ce": 0.18,
+      "baseline_shares_2026": {
+        "cognitive_digital": 0.34,
+        "firm_electrical_transformer": 0.04,
+        "physical_care": 0.62
+      },
+      "static_sigma": 0.48,
+      "endogenous_sigma_range_2026_2076": [
+        0.46,
+        0.78
+      ]
+    },
+    "regimes": {
+      "unconstrained_static_sigma_048": {
+        "grid_constrained": false,
+        "time_varying_sigma": false,
+        "us_ai_tfp_10yr_2026_2036_pp_yr": 1.0348,
+        "us_ai_tfp_15yr_2026_2041_pp_yr": 1.0876,
+        "us_ai_tfp_50yr_2026_2076_pp_yr": 1.696,
+        "cum_ai_gdp_gain_2076_pct": 131.84,
+        "baumol_phys_share_2041_pct": 65.95,
+        "baumol_phys_share_2076_pct": 68.61,
+        "peak_marginal_power_price_usd_mwh": 58.0,
+        "peak_marginal_power_price_year": 2026,
+        "selected_years": {
+          "2026": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0,
+            "e_idx": 1.0,
+            "z_ce_idx": 1.0,
+            "p_idx": 1.0,
+            "y_ai_mult": 1.0,
+            "dc_demand_gw": 28.0,
+            "firm_deliverable_gw": 28.0,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.0
+          },
+          "2028": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0307,
+            "e_idx": 1.0307,
+            "z_ce_idx": 1.0307,
+            "p_idx": 1.0039,
+            "y_ai_mult": 1.01395,
+            "dc_demand_gw": 37.28,
+            "firm_deliverable_gw": 37.28,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.32
+          },
+          "2030": {
+            "sigma_t": 0.48,
+            "c_idx": 1.078,
+            "e_idx": 1.078,
+            "z_ce_idx": 1.078,
+            "p_idx": 1.0084,
+            "y_ai_mult": 1.03371,
+            "dc_demand_gw": 49.81,
+            "firm_deliverable_gw": 49.81,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.81
+          },
+          "2031": {
+            "sigma_t": 0.48,
+            "c_idx": 1.1084,
+            "e_idx": 1.1084,
+            "z_ce_idx": 1.1084,
+            "p_idx": 1.0109,
+            "y_ai_mult": 1.04575,
+            "dc_demand_gw": 57.11,
+            "firm_deliverable_gw": 57.11,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 63.12
+          },
+          "2033": {
+            "sigma_t": 0.48,
+            "c_idx": 1.1724,
+            "e_idx": 1.1724,
+            "z_ce_idx": 1.1724,
+            "p_idx": 1.0164,
+            "y_ai_mult": 1.07035,
+            "dc_demand_gw": 72.4,
+            "firm_deliverable_gw": 72.4,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 63.73
+          },
+          "2035": {
+            "sigma_t": 0.48,
+            "c_idx": 1.2402,
+            "e_idx": 1.2402,
+            "z_ce_idx": 1.2402,
+            "p_idx": 1.023,
+            "y_ai_mult": 1.09554,
+            "dc_demand_gw": 86.36,
+            "firm_deliverable_gw": 86.36,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.33
+          },
+          "2036": {
+            "sigma_t": 0.48,
+            "c_idx": 1.2756,
+            "e_idx": 1.2756,
+            "z_ce_idx": 1.2756,
+            "p_idx": 1.0267,
+            "y_ai_mult": 1.10843,
+            "dc_demand_gw": 92.23,
+            "firm_deliverable_gw": 92.23,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.62
+          },
+          "2041": {
+            "sigma_t": 0.48,
+            "c_idx": 1.4623,
+            "e_idx": 1.4623,
+            "z_ce_idx": 1.4623,
+            "p_idx": 1.0517,
+            "y_ai_mult": 1.17617,
+            "dc_demand_gw": 110.6,
+            "firm_deliverable_gw": 110.6,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.95
+          },
+          "2050": {
+            "sigma_t": 0.48,
+            "c_idx": 1.8182,
+            "e_idx": 1.8182,
+            "z_ce_idx": 1.8182,
+            "p_idx": 1.1416,
+            "y_ai_mult": 1.32708,
+            "dc_demand_gw": 125.09,
+            "firm_deliverable_gw": 125.09,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 67.51
+          },
+          "2060": {
+            "sigma_t": 0.48,
+            "c_idx": 2.3161,
+            "e_idx": 2.3161,
+            "z_ce_idx": 2.3161,
+            "p_idx": 1.3491,
+            "y_ai_mult": 1.59943,
+            "dc_demand_gw": 137.75,
+            "firm_deliverable_gw": 137.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 68.37
+          },
+          "2076": {
+            "sigma_t": 0.48,
+            "c_idx": 3.4116,
+            "e_idx": 3.4116,
+            "z_ce_idx": 3.4116,
+            "p_idx": 1.945,
+            "y_ai_mult": 2.31841,
+            "dc_demand_gw": 157.75,
+            "firm_deliverable_gw": 157.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 68.61
+          }
+        }
+      },
+      "grid_queue_static_sigma_048": {
+        "grid_constrained": true,
+        "time_varying_sigma": false,
+        "us_ai_tfp_10yr_2026_2036_pp_yr": 0.9595,
+        "us_ai_tfp_15yr_2026_2041_pp_yr": 1.0507,
+        "us_ai_tfp_50yr_2026_2076_pp_yr": 1.6867,
+        "cum_ai_gdp_gain_2076_pct": 130.78,
+        "baumol_phys_share_2041_pct": 65.73,
+        "baumol_phys_share_2076_pct": 68.4,
+        "peak_marginal_power_price_usd_mwh": 111.31,
+        "peak_marginal_power_price_year": 2029,
+        "selected_years": {
+          "2026": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0,
+            "e_idx": 1.0,
+            "z_ce_idx": 1.0,
+            "p_idx": 1.0,
+            "y_ai_mult": 1.0,
+            "dc_demand_gw": 28.0,
+            "firm_deliverable_gw": 28.0,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.0
+          },
+          "2028": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0292,
+            "e_idx": 1.0234,
+            "z_ce_idx": 1.0286,
+            "p_idx": 1.0039,
+            "y_ai_mult": 1.01315,
+            "dc_demand_gw": 37.28,
+            "firm_deliverable_gw": 30.05,
+            "queue_ratio": 1.2404,
+            "marginal_power_price_usd_mwh": 88.89,
+            "physical_care_nominal_gdp_share_pct": 62.3
+          },
+          "2030": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0705,
+            "e_idx": 1.0509,
+            "z_ce_idx": 1.0684,
+            "p_idx": 1.0084,
+            "y_ai_mult": 1.03036,
+            "dc_demand_gw": 49.81,
+            "firm_deliverable_gw": 36.92,
+            "queue_ratio": 1.349,
+            "marginal_power_price_usd_mwh": 110.76,
+            "physical_care_nominal_gdp_share_pct": 62.71
+          },
+          "2031": {
+            "sigma_t": 0.48,
+            "c_idx": 1.0972,
+            "e_idx": 1.0689,
+            "z_ce_idx": 1.0941,
+            "p_idx": 1.0109,
+            "y_ai_mult": 1.04089,
+            "dc_demand_gw": 57.11,
+            "firm_deliverable_gw": 42.64,
+            "queue_ratio": 1.3392,
+            "marginal_power_price_usd_mwh": 108.58,
+            "physical_care_nominal_gdp_share_pct": 62.96
+          },
+          "2033": {
+            "sigma_t": 0.48,
+            "c_idx": 1.1549,
+            "e_idx": 1.1108,
+            "z_ce_idx": 1.1498,
+            "p_idx": 1.0164,
+            "y_ai_mult": 1.06313,
+            "dc_demand_gw": 72.4,
+            "firm_deliverable_gw": 57.54,
+            "queue_ratio": 1.2583,
+            "marginal_power_price_usd_mwh": 92.15,
+            "physical_care_nominal_gdp_share_pct": 63.5
+          },
+          "2035": {
+            "sigma_t": 0.48,
+            "c_idx": 1.2187,
+            "e_idx": 1.1671,
+            "z_ce_idx": 1.2126,
+            "p_idx": 1.023,
+            "y_ai_mult": 1.08731,
+            "dc_demand_gw": 86.36,
+            "firm_deliverable_gw": 75.7,
+            "queue_ratio": 1.1409,
+            "marginal_power_price_usd_mwh": 73.18,
+            "physical_care_nominal_gdp_share_pct": 64.06
+          },
+          "2036": {
+            "sigma_t": 0.48,
+            "c_idx": 1.2528,
+            "e_idx": 1.203,
+            "z_ce_idx": 1.247,
+            "p_idx": 1.0267,
+            "y_ai_mult": 1.1002,
+            "dc_demand_gw": 92.23,
+            "firm_deliverable_gw": 84.53,
+            "queue_ratio": 1.0912,
+            "marginal_power_price_usd_mwh": 66.87,
+            "physical_care_nominal_gdp_share_pct": 64.35
+          },
+          "2041": {
+            "sigma_t": 0.48,
+            "c_idx": 1.436,
+            "e_idx": 1.436,
+            "z_ce_idx": 1.436,
+            "p_idx": 1.0517,
+            "y_ai_mult": 1.16974,
+            "dc_demand_gw": 110.6,
+            "firm_deliverable_gw": 110.2,
+            "queue_ratio": 1.0036,
+            "marginal_power_price_usd_mwh": 58.29,
+            "physical_care_nominal_gdp_share_pct": 65.73
+          },
+          "2050": {
+            "sigma_t": 0.48,
+            "c_idx": 1.7855,
+            "e_idx": 1.7855,
+            "z_ce_idx": 1.7855,
+            "p_idx": 1.1416,
+            "y_ai_mult": 1.32055,
+            "dc_demand_gw": 125.09,
+            "firm_deliverable_gw": 125.09,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 67.31
+          },
+          "2060": {
+            "sigma_t": 0.48,
+            "c_idx": 2.2745,
+            "e_idx": 2.2745,
+            "z_ce_idx": 2.2745,
+            "p_idx": 1.3491,
+            "y_ai_mult": 1.59201,
+            "dc_demand_gw": 137.75,
+            "firm_deliverable_gw": 137.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 68.16
+          },
+          "2076": {
+            "sigma_t": 0.48,
+            "c_idx": 3.3503,
+            "e_idx": 3.3503,
+            "z_ce_idx": 3.3503,
+            "p_idx": 1.945,
+            "y_ai_mult": 2.30784,
+            "dc_demand_gw": 157.75,
+            "firm_deliverable_gw": 157.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 68.4
+          }
+        }
+      },
+      "unconstrained_drifting_sigma_046_078": {
+        "grid_constrained": false,
+        "time_varying_sigma": true,
+        "us_ai_tfp_10yr_2026_2036_pp_yr": 1.0405,
+        "us_ai_tfp_15yr_2026_2041_pp_yr": 1.1077,
+        "us_ai_tfp_50yr_2026_2076_pp_yr": 1.752,
+        "cum_ai_gdp_gain_2076_pct": 138.31,
+        "baumol_phys_share_2041_pct": 65.47,
+        "baumol_phys_share_2076_pct": 64.87,
+        "peak_marginal_power_price_usd_mwh": 58.0,
+        "peak_marginal_power_price_year": 2026,
+        "selected_years": {
+          "2026": {
+            "sigma_t": 0.46,
+            "c_idx": 1.0,
+            "e_idx": 1.0,
+            "z_ce_idx": 1.0,
+            "p_idx": 1.0,
+            "y_ai_mult": 1.0,
+            "dc_demand_gw": 28.0,
+            "firm_deliverable_gw": 28.0,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.0
+          },
+          "2028": {
+            "sigma_t": 0.4663,
+            "c_idx": 1.0307,
+            "e_idx": 1.0307,
+            "z_ce_idx": 1.0307,
+            "p_idx": 1.0039,
+            "y_ai_mult": 1.01394,
+            "dc_demand_gw": 37.28,
+            "firm_deliverable_gw": 37.28,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.33
+          },
+          "2030": {
+            "sigma_t": 0.4738,
+            "c_idx": 1.078,
+            "e_idx": 1.078,
+            "z_ce_idx": 1.078,
+            "p_idx": 1.0084,
+            "y_ai_mult": 1.03369,
+            "dc_demand_gw": 49.81,
+            "firm_deliverable_gw": 49.81,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.82
+          },
+          "2031": {
+            "sigma_t": 0.4781,
+            "c_idx": 1.1084,
+            "e_idx": 1.1084,
+            "z_ce_idx": 1.1084,
+            "p_idx": 1.0109,
+            "y_ai_mult": 1.04574,
+            "dc_demand_gw": 57.11,
+            "firm_deliverable_gw": 57.11,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 63.13
+          },
+          "2033": {
+            "sigma_t": 0.4879,
+            "c_idx": 1.1724,
+            "e_idx": 1.1724,
+            "z_ce_idx": 1.1724,
+            "p_idx": 1.0164,
+            "y_ai_mult": 1.07044,
+            "dc_demand_gw": 72.4,
+            "firm_deliverable_gw": 72.4,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 63.71
+          },
+          "2035": {
+            "sigma_t": 0.4994,
+            "c_idx": 1.2402,
+            "e_idx": 1.2402,
+            "z_ce_idx": 1.2402,
+            "p_idx": 1.023,
+            "y_ai_mult": 1.09591,
+            "dc_demand_gw": 86.36,
+            "firm_deliverable_gw": 86.36,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.24
+          },
+          "2036": {
+            "sigma_t": 0.5059,
+            "c_idx": 1.2756,
+            "e_idx": 1.2756,
+            "z_ce_idx": 1.2756,
+            "p_idx": 1.0267,
+            "y_ai_mult": 1.10906,
+            "dc_demand_gw": 92.23,
+            "firm_deliverable_gw": 92.23,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.49
+          },
+          "2041": {
+            "sigma_t": 0.5448,
+            "c_idx": 1.4623,
+            "e_idx": 1.4623,
+            "z_ce_idx": 1.4623,
+            "p_idx": 1.0517,
+            "y_ai_mult": 1.17968,
+            "dc_demand_gw": 110.6,
+            "firm_deliverable_gw": 110.6,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.47
+          },
+          "2050": {
+            "sigma_t": 0.6343,
+            "c_idx": 1.8182,
+            "e_idx": 1.8182,
+            "z_ce_idx": 1.8182,
+            "p_idx": 1.1416,
+            "y_ai_mult": 1.34304,
+            "dc_demand_gw": 125.09,
+            "firm_deliverable_gw": 125.09,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.92
+          },
+          "2060": {
+            "sigma_t": 0.7214,
+            "c_idx": 2.3161,
+            "e_idx": 2.3161,
+            "z_ce_idx": 2.3161,
+            "p_idx": 1.3491,
+            "y_ai_mult": 1.63518,
+            "dc_demand_gw": 137.75,
+            "firm_deliverable_gw": 137.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.48
+          },
+          "2076": {
+            "sigma_t": 0.78,
+            "c_idx": 3.4116,
+            "e_idx": 3.4116,
+            "z_ce_idx": 3.4116,
+            "p_idx": 1.945,
+            "y_ai_mult": 2.38315,
+            "dc_demand_gw": 157.75,
+            "firm_deliverable_gw": 157.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.87
+          }
+        }
+      },
+      "grid_queue_drifting_sigma_046_078": {
+        "grid_constrained": true,
+        "time_varying_sigma": true,
+        "us_ai_tfp_10yr_2026_2036_pp_yr": 0.9642,
+        "us_ai_tfp_15yr_2026_2041_pp_yr": 1.0687,
+        "us_ai_tfp_50yr_2026_2076_pp_yr": 1.7393,
+        "cum_ai_gdp_gain_2076_pct": 136.83,
+        "baumol_phys_share_2041_pct": 65.28,
+        "baumol_phys_share_2076_pct": 64.78,
+        "peak_marginal_power_price_usd_mwh": 111.31,
+        "peak_marginal_power_price_year": 2029,
+        "selected_years": {
+          "2026": {
+            "sigma_t": 0.46,
+            "c_idx": 1.0,
+            "e_idx": 1.0,
+            "z_ce_idx": 1.0,
+            "p_idx": 1.0,
+            "y_ai_mult": 1.0,
+            "dc_demand_gw": 28.0,
+            "firm_deliverable_gw": 28.0,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 62.0
+          },
+          "2028": {
+            "sigma_t": 0.4663,
+            "c_idx": 1.0292,
+            "e_idx": 1.0234,
+            "z_ce_idx": 1.0286,
+            "p_idx": 1.0039,
+            "y_ai_mult": 1.01315,
+            "dc_demand_gw": 37.28,
+            "firm_deliverable_gw": 30.05,
+            "queue_ratio": 1.2404,
+            "marginal_power_price_usd_mwh": 88.89,
+            "physical_care_nominal_gdp_share_pct": 62.3
+          },
+          "2030": {
+            "sigma_t": 0.4738,
+            "c_idx": 1.0705,
+            "e_idx": 1.0509,
+            "z_ce_idx": 1.0684,
+            "p_idx": 1.0084,
+            "y_ai_mult": 1.03034,
+            "dc_demand_gw": 49.81,
+            "firm_deliverable_gw": 36.92,
+            "queue_ratio": 1.349,
+            "marginal_power_price_usd_mwh": 110.76,
+            "physical_care_nominal_gdp_share_pct": 62.71
+          },
+          "2031": {
+            "sigma_t": 0.4781,
+            "c_idx": 1.0972,
+            "e_idx": 1.0689,
+            "z_ce_idx": 1.0941,
+            "p_idx": 1.0109,
+            "y_ai_mult": 1.04088,
+            "dc_demand_gw": 57.11,
+            "firm_deliverable_gw": 42.64,
+            "queue_ratio": 1.3392,
+            "marginal_power_price_usd_mwh": 108.58,
+            "physical_care_nominal_gdp_share_pct": 62.97
+          },
+          "2033": {
+            "sigma_t": 0.4879,
+            "c_idx": 1.1549,
+            "e_idx": 1.1108,
+            "z_ce_idx": 1.1498,
+            "p_idx": 1.0164,
+            "y_ai_mult": 1.06319,
+            "dc_demand_gw": 72.4,
+            "firm_deliverable_gw": 57.54,
+            "queue_ratio": 1.2583,
+            "marginal_power_price_usd_mwh": 92.15,
+            "physical_care_nominal_gdp_share_pct": 63.48
+          },
+          "2035": {
+            "sigma_t": 0.4994,
+            "c_idx": 1.2187,
+            "e_idx": 1.1671,
+            "z_ce_idx": 1.2126,
+            "p_idx": 1.023,
+            "y_ai_mult": 1.0876,
+            "dc_demand_gw": 86.36,
+            "firm_deliverable_gw": 75.7,
+            "queue_ratio": 1.1409,
+            "marginal_power_price_usd_mwh": 73.18,
+            "physical_care_nominal_gdp_share_pct": 63.98
+          },
+          "2036": {
+            "sigma_t": 0.5059,
+            "c_idx": 1.2528,
+            "e_idx": 1.203,
+            "z_ce_idx": 1.247,
+            "p_idx": 1.0267,
+            "y_ai_mult": 1.10071,
+            "dc_demand_gw": 92.23,
+            "firm_deliverable_gw": 84.53,
+            "queue_ratio": 1.0912,
+            "marginal_power_price_usd_mwh": 66.87,
+            "physical_care_nominal_gdp_share_pct": 64.24
+          },
+          "2041": {
+            "sigma_t": 0.5448,
+            "c_idx": 1.436,
+            "e_idx": 1.436,
+            "z_ce_idx": 1.436,
+            "p_idx": 1.0517,
+            "y_ai_mult": 1.17287,
+            "dc_demand_gw": 110.6,
+            "firm_deliverable_gw": 110.2,
+            "queue_ratio": 1.0036,
+            "marginal_power_price_usd_mwh": 58.29,
+            "physical_care_nominal_gdp_share_pct": 65.28
+          },
+          "2050": {
+            "sigma_t": 0.6343,
+            "c_idx": 1.7855,
+            "e_idx": 1.7855,
+            "z_ce_idx": 1.7855,
+            "p_idx": 1.1416,
+            "y_ai_mult": 1.33526,
+            "dc_demand_gw": 125.09,
+            "firm_deliverable_gw": 125.09,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.77
+          },
+          "2060": {
+            "sigma_t": 0.7214,
+            "c_idx": 2.2745,
+            "e_idx": 2.2745,
+            "z_ce_idx": 2.2745,
+            "p_idx": 1.3491,
+            "y_ai_mult": 1.62533,
+            "dc_demand_gw": 137.75,
+            "firm_deliverable_gw": 137.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 65.36
+          },
+          "2076": {
+            "sigma_t": 0.78,
+            "c_idx": 3.3503,
+            "e_idx": 3.3503,
+            "z_ce_idx": 3.3503,
+            "p_idx": 1.945,
+            "y_ai_mult": 2.36833,
+            "dc_demand_gw": 157.75,
+            "firm_deliverable_gw": 157.75,
+            "queue_ratio": 1.0,
+            "marginal_power_price_usd_mwh": 58.0,
+            "physical_care_nominal_gdp_share_pct": 64.78
+          }
+        }
+      }
+    },
+    "headline_10yr_us_ai_tfp_grid_drag": {
+      "static_sigma_pp_yr": -0.0753,
+      "static_sigma_bps_yr": -7.53,
+      "drifting_sigma_pp_yr": -0.0763,
+      "drifting_sigma_bps_yr": -7.63,
+      "mc_grid_drag_bps_yr": {
+        "p10": -10.8646,
+        "p50": -7.6805,
+        "p90": -4.9052,
+        "mean": -7.8187
+      }
+    },
+    "secular_50yr_sigma_drift_effect": {
+      "grid_constrained_tfp_gain_from_sigma_drift_pp_yr": 0.0526,
+      "baumol_2076_share_reduction_from_sigma_drift_pp": -3.62
+    }
+  },
+  "V29_four_echelon_skill_markov": {
+    "regimes": {
+      "stationary_baseline": {
+        "mode": "stationary_baseline",
+        "baseline_2026_pyramid_shares_pct": {
+          "L1_junior": 17.39,
+          "L2_mid_integrator": 25.5,
+          "L3_senior_architect": 30.6,
+          "L4_principal_fiduciary": 26.52
+        },
+        "troughs": {
+          "L1": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          },
+          "L2": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          },
+          "L3": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          },
+          "L4": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          },
+          "L3_L4_combined": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          }
+        },
+        "peak_L3_scarcity_wage_premium": {
+          "year": 2060,
+          "multiplier": 1.2935
+        },
+        "peak_L4_scarcity_wage_premium": {
+          "year": 2060,
+          "multiplier": 1.4025
+        },
+        "peak_system_outage_hazard": {
+          "year": 2060,
+          "multiplier": 1.2403
+        },
+        "selected_years": {
+          "2026": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.0372,
+            "L4_wage_premium_mult": 1.0858,
+            "system_outage_hazard_mult": 1.0117
+          },
+          "2030": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.0854,
+            "L4_wage_premium_mult": 1.1445,
+            "system_outage_hazard_mult": 1.0394
+          },
+          "2031": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.1019,
+            "L4_wage_premium_mult": 1.1648,
+            "system_outage_hazard_mult": 1.051
+          },
+          "2035": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.1764,
+            "L4_wage_premium_mult": 1.2565,
+            "system_outage_hazard_mult": 1.1137
+          },
+          "2036": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.1941,
+            "L4_wage_premium_mult": 1.2785,
+            "system_outage_hazard_mult": 1.1309
+          },
+          "2040": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.2486,
+            "L4_wage_premium_mult": 1.3463,
+            "system_outage_hazard_mult": 1.1882
+          },
+          "2044": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.2761,
+            "L4_wage_premium_mult": 1.3807,
+            "system_outage_hazard_mult": 1.2196
+          },
+          "2048": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.2872,
+            "L4_wage_premium_mult": 1.3947,
+            "system_outage_hazard_mult": 1.2328
+          },
+          "2052": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.2914,
+            "L4_wage_premium_mult": 1.3999,
+            "system_outage_hazard_mult": 1.2378
+          },
+          "2060": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.2935,
+            "L4_wage_premium_mult": 1.4025,
+            "system_outage_hazard_mult": 1.2403
+          }
+        }
+      },
+      "unreformed_bridge_collapse": {
+        "mode": "unreformed_bridge_collapse",
+        "baseline_2026_pyramid_shares_pct": {
+          "L1_junior": 17.39,
+          "L2_mid_integrator": 25.5,
+          "L3_senior_architect": 30.6,
+          "L4_principal_fiduciary": 26.52
+        },
+        "troughs": {
+          "L1": {
+            "year": 2038,
+            "min_idx_pct_of_2026": 79.218
+          },
+          "L2": {
+            "year": 2044,
+            "min_idx_pct_of_2026": 64.052
+          },
+          "L3": {
+            "year": 2055,
+            "min_idx_pct_of_2026": 63.006
+          },
+          "L4": {
+            "year": 2060,
+            "min_idx_pct_of_2026": 70.477
+          },
+          "L3_L4_combined": {
+            "year": 2060,
+            "min_idx_pct_of_2026": 66.792
+          }
+        },
+        "peak_L3_scarcity_wage_premium": {
+          "year": 2055,
+          "multiplier": 1.941
+        },
+        "peak_L4_scarcity_wage_premium": {
+          "year": 2060,
+          "multiplier": 2.004
+        },
+        "peak_system_outage_hazard": {
+          "year": 2060,
+          "multiplier": 2.4173
+        },
+        "selected_years": {
+          "2026": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.0372,
+            "L4_wage_premium_mult": 1.0858,
+            "system_outage_hazard_mult": 1.0117
+          },
+          "2030": {
+            "L1_idx": 86.656,
+            "L2_idx": 89.284,
+            "L3_idx": 95.632,
+            "L4_idx": 99.643,
+            "L3_L4_combined_idx": 97.494,
+            "L3_wage_premium_mult": 1.1289,
+            "L4_wage_premium_mult": 1.1487,
+            "system_outage_hazard_mult": 1.134
+          },
+          "2031": {
+            "L1_idx": 84.393,
+            "L2_idx": 85.643,
+            "L3_idx": 93.752,
+            "L4_idx": 99.342,
+            "L3_L4_combined_idx": 96.347,
+            "L3_wage_premium_mult": 1.1663,
+            "L4_wage_premium_mult": 1.1726,
+            "system_outage_hazard_mult": 1.1911
+          },
+          "2035": {
+            "L1_idx": 79.956,
+            "L2_idx": 74.05,
+            "L3_idx": 85.359,
+            "L4_idx": 96.964,
+            "L3_L4_combined_idx": 90.747,
+            "L3_wage_premium_mult": 1.3522,
+            "L4_wage_premium_mult": 1.2966,
+            "system_outage_hazard_mult": 1.4597
+          },
+          "2036": {
+            "L1_idx": 79.539,
+            "L2_idx": 71.906,
+            "L3_idx": 83.213,
+            "L4_idx": 96.094,
+            "L3_L4_combined_idx": 89.193,
+            "L3_wage_premium_mult": 1.4037,
+            "L4_wage_premium_mult": 1.3315,
+            "system_outage_hazard_mult": 1.5324
+          },
+          "2040": {
+            "L1_idx": 79.5,
+            "L2_idx": 66.028,
+            "L3_idx": 75.214,
+            "L4_idx": 91.76,
+            "L3_L4_combined_idx": 82.896,
+            "L3_wage_premium_mult": 1.6044,
+            "L4_wage_premium_mult": 1.4698,
+            "system_outage_hazard_mult": 1.8165
+          },
+          "2044": {
+            "L1_idx": 81.785,
+            "L2_idx": 64.052,
+            "L3_idx": 68.97,
+            "L4_idx": 86.612,
+            "L3_L4_combined_idx": 77.161,
+            "L3_wage_premium_mult": 1.7695,
+            "L4_wage_premium_mult": 1.5987,
+            "system_outage_hazard_mult": 2.0553
+          },
+          "2048": {
+            "L1_idx": 85.325,
+            "L2_idx": 65.243,
+            "L3_idx": 65.048,
+            "L4_idx": 81.414,
+            "L3_L4_combined_idx": 72.647,
+            "L3_wage_premium_mult": 1.8794,
+            "L4_wage_premium_mult": 1.7202,
+            "system_outage_hazard_mult": 2.2266
+          },
+          "2052": {
+            "L1_idx": 88.047,
+            "L2_idx": 67.869,
+            "L3_idx": 63.291,
+            "L4_idx": 76.801,
+            "L3_L4_combined_idx": 69.564,
+            "L3_wage_premium_mult": 1.9315,
+            "L4_wage_premium_mult": 1.8325,
+            "system_outage_hazard_mult": 2.3338
+          },
+          "2060": {
+            "L1_idx": 90.006,
+            "L2_idx": 72.156,
+            "L3_idx": 63.599,
+            "L4_idx": 70.477,
+            "L3_L4_combined_idx": 66.792,
+            "L3_wage_premium_mult": 1.9263,
+            "L4_wage_premium_mult": 2.004,
+            "system_outage_hazard_mult": 2.4173
+          }
+        }
+      },
+      "reactive_late_reform": {
+        "mode": "reactive_late_reform",
+        "baseline_2026_pyramid_shares_pct": {
+          "L1_junior": 17.39,
+          "L2_mid_integrator": 25.5,
+          "L3_senior_architect": 30.6,
+          "L4_principal_fiduciary": 26.52
+        },
+        "troughs": {
+          "L1": {
+            "year": 2036,
+            "min_idx_pct_of_2026": 80.05
+          },
+          "L2": {
+            "year": 2038,
+            "min_idx_pct_of_2026": 71.779
+          },
+          "L3": {
+            "year": 2041,
+            "min_idx_pct_of_2026": 78.989
+          },
+          "L4": {
+            "year": 2051,
+            "min_idx_pct_of_2026": 86.52
+          },
+          "L3_L4_combined": {
+            "year": 2043,
+            "min_idx_pct_of_2026": 84.232
+          }
+        },
+        "peak_L3_scarcity_wage_premium": {
+          "year": 2042,
+          "multiplier": 1.5528
+        },
+        "peak_L4_scarcity_wage_premium": {
+          "year": 2052,
+          "multiplier": 1.6219
+        },
+        "peak_system_outage_hazard": {
+          "year": 2041,
+          "multiplier": 1.6712
+        },
+        "selected_years": {
+          "2026": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.0372,
+            "L4_wage_premium_mult": 1.0858,
+            "system_outage_hazard_mult": 1.0117
+          },
+          "2030": {
+            "L1_idx": 86.616,
+            "L2_idx": 89.276,
+            "L3_idx": 95.631,
+            "L4_idx": 99.643,
+            "L3_L4_combined_idx": 97.493,
+            "L3_wage_premium_mult": 1.1289,
+            "L4_wage_premium_mult": 1.1487,
+            "system_outage_hazard_mult": 1.1341
+          },
+          "2031": {
+            "L1_idx": 84.344,
+            "L2_idx": 85.635,
+            "L3_idx": 93.752,
+            "L4_idx": 99.342,
+            "L3_L4_combined_idx": 96.348,
+            "L3_wage_premium_mult": 1.1663,
+            "L4_wage_premium_mult": 1.1726,
+            "system_outage_hazard_mult": 1.1911
+          },
+          "2035": {
+            "L1_idx": 80.124,
+            "L2_idx": 74.429,
+            "L3_idx": 85.539,
+            "L4_idx": 96.972,
+            "L3_L4_combined_idx": 90.847,
+            "L3_wage_premium_mult": 1.3497,
+            "L4_wage_premium_mult": 1.2965,
+            "system_outage_hazard_mult": 1.454
+          },
+          "2036": {
+            "L1_idx": 80.05,
+            "L2_idx": 72.766,
+            "L3_idx": 83.603,
+            "L4_idx": 96.115,
+            "L3_L4_combined_idx": 89.412,
+            "L3_wage_premium_mult": 1.398,
+            "L4_wage_premium_mult": 1.3312,
+            "system_outage_hazard_mult": 1.519
+          },
+          "2040": {
+            "L1_idx": 84.486,
+            "L2_idx": 74.369,
+            "L3_idx": 79.083,
+            "L4_idx": 92.138,
+            "L3_L4_combined_idx": 85.144,
+            "L3_wage_premium_mult": 1.5351,
+            "L4_wage_premium_mult": 1.4636,
+            "system_outage_hazard_mult": 1.6672
+          },
+          "2044": {
+            "L1_idx": 86.035,
+            "L2_idx": 82.325,
+            "L3_idx": 80.432,
+            "L4_idx": 88.693,
+            "L3_L4_combined_idx": 84.268,
+            "L3_wage_premium_mult": 1.5456,
+            "L4_wage_premium_mult": 1.5604,
+            "system_outage_hazard_mult": 1.6492
+          },
+          "2048": {
+            "L1_idx": 86.153,
+            "L2_idx": 87.268,
+            "L3_idx": 84.173,
+            "L4_idx": 86.861,
+            "L3_L4_combined_idx": 85.421,
+            "L3_wage_premium_mult": 1.498,
+            "L4_wage_premium_mult": 1.6102,
+            "system_outage_hazard_mult": 1.5917
+          },
+          "2052": {
+            "L1_idx": 86.167,
+            "L2_idx": 89.796,
+            "L3_idx": 88.073,
+            "L4_idx": 86.567,
+            "L3_L4_combined_idx": 87.374,
+            "L3_wage_premium_mult": 1.4441,
+            "L4_wage_premium_mult": 1.6219,
+            "system_outage_hazard_mult": 1.5303
+          },
+          "2060": {
+            "L1_idx": 86.17,
+            "L2_idx": 91.695,
+            "L3_idx": 93.868,
+            "L4_idx": 88.699,
+            "L3_L4_combined_idx": 91.468,
+            "L3_wage_premium_mult": 1.3675,
+            "L4_wage_premium_mult": 1.585,
+            "system_outage_hazard_mult": 1.4328
+          }
+        }
+      },
+      "studio_residency_reform": {
+        "mode": "studio_residency_reform",
+        "baseline_2026_pyramid_shares_pct": {
+          "L1_junior": 17.39,
+          "L2_mid_integrator": 25.5,
+          "L3_senior_architect": 30.6,
+          "L4_principal_fiduciary": 26.52
+        },
+        "troughs": {
+          "L1": {
+            "year": 2056,
+            "min_idx_pct_of_2026": 83.311
+          },
+          "L2": {
+            "year": 2060,
+            "min_idx_pct_of_2026": 89.56
+          },
+          "L3": {
+            "year": 2060,
+            "min_idx_pct_of_2026": 96.988
+          },
+          "L4": {
+            "year": 2026,
+            "min_idx_pct_of_2026": 100.0
+          },
+          "L3_L4_combined": {
+            "year": 2060,
+            "min_idx_pct_of_2026": 99.602
+          }
+        },
+        "peak_L3_scarcity_wage_premium": {
+          "year": 2060,
+          "multiplier": 1.1661
+        },
+        "peak_L4_scarcity_wage_premium": {
+          "year": 2060,
+          "multiplier": 1.1741
+        },
+        "peak_system_outage_hazard": {
+          "year": 2060,
+          "multiplier": 1.081
+        },
+        "selected_years": {
+          "2026": {
+            "L1_idx": 100.0,
+            "L2_idx": 100.0,
+            "L3_idx": 100.0,
+            "L4_idx": 100.0,
+            "L3_L4_combined_idx": 100.0,
+            "L3_wage_premium_mult": 1.0372,
+            "L4_wage_premium_mult": 1.0858,
+            "system_outage_hazard_mult": 1.0117
+          },
+          "2030": {
+            "L1_idx": 88.265,
+            "L2_idx": 98.805,
+            "L3_idx": 101.277,
+            "L4_idx": 100.773,
+            "L3_L4_combined_idx": 101.043,
+            "L3_wage_premium_mult": 0.9419,
+            "L4_wage_premium_mult": 0.976,
+            "system_outage_hazard_mult": 1.0
+          },
+          "2031": {
+            "L1_idx": 86.788,
+            "L2_idx": 98.157,
+            "L3_idx": 101.755,
+            "L4_idx": 101.115,
+            "L3_L4_combined_idx": 101.457,
+            "L3_wage_premium_mult": 0.9523,
+            "L4_wage_premium_mult": 0.9899,
+            "system_outage_hazard_mult": 1.0
+          },
+          "2035": {
+            "L1_idx": 84.155,
+            "L2_idx": 94.873,
+            "L3_idx": 102.47,
+            "L4_idx": 102.498,
+            "L3_L4_combined_idx": 102.483,
+            "L3_wage_premium_mult": 1.0104,
+            "L4_wage_premium_mult": 1.0531,
+            "system_outage_hazard_mult": 1.0018
+          },
+          "2036": {
+            "L1_idx": 83.903,
+            "L2_idx": 94.147,
+            "L3_idx": 102.393,
+            "L4_idx": 102.803,
+            "L3_L4_combined_idx": 102.583,
+            "L3_wage_premium_mult": 1.0263,
+            "L4_wage_premium_mult": 1.0683,
+            "system_outage_hazard_mult": 1.0065
+          },
+          "2040": {
+            "L1_idx": 83.455,
+            "L2_idx": 91.972,
+            "L3_idx": 101.511,
+            "L4_idx": 103.708,
+            "L3_L4_combined_idx": 102.531,
+            "L3_wage_premium_mult": 1.0814,
+            "L4_wage_premium_mult": 1.115,
+            "system_outage_hazard_mult": 1.0308
+          },
+          "2044": {
+            "L1_idx": 83.346,
+            "L2_idx": 90.756,
+            "L3_idx": 100.279,
+            "L4_idx": 104.072,
+            "L3_L4_combined_idx": 102.04,
+            "L3_wage_premium_mult": 1.1171,
+            "L4_wage_premium_mult": 1.1394,
+            "system_outage_hazard_mult": 1.05
+          },
+          "2048": {
+            "L1_idx": 83.319,
+            "L2_idx": 90.122,
+            "L3_idx": 99.122,
+            "L4_idx": 103.997,
+            "L3_L4_combined_idx": 101.386,
+            "L3_wage_premium_mult": 1.1384,
+            "L4_wage_premium_mult": 1.1518,
+            "system_outage_hazard_mult": 1.0621
+          },
+          "2052": {
+            "L1_idx": 83.313,
+            "L2_idx": 89.8,
+            "L3_idx": 98.187,
+            "L4_idx": 103.644,
+            "L3_L4_combined_idx": 100.721,
+            "L3_wage_premium_mult": 1.1517,
+            "L4_wage_premium_mult": 1.1601,
+            "system_outage_hazard_mult": 1.0702
+          },
+          "2060": {
+            "L1_idx": 83.311,
+            "L2_idx": 89.56,
+            "L3_idx": 96.988,
+            "L4_idx": 102.619,
+            "L3_L4_combined_idx": 99.602,
+            "L3_wage_premium_mult": 1.1661,
+            "L4_wage_premium_mult": 1.1741,
+            "system_outage_hazard_mult": 1.081
+          }
+        }
+      }
+    },
+    "unreformed_mc_sensitivity": {
+      "L3_trough_idx_pct_of_2026": {
+        "p10": 57.3912,
+        "p50": 62.8768,
+        "p90": 68.299,
+        "mean": 62.8756
+      },
+      "peak_outage_hazard_mult": {
+        "p10": 2.1313,
+        "p50": 2.4234,
+        "p90": 2.773,
+        "mean": 2.442
+      }
+    }
+  },
+  "verification": {
+    "all_assertions_passed": true,
+    "checks_verified": [
+      "V27_6bloc_global_ge",
+      "V28_nested_grid_ces_sigma_drift",
+      "V29_4echelon_skill_markov"
+    ]
+  }
+}

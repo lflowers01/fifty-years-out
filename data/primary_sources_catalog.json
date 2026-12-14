@@ -1,5 +1,7 @@
 {
-  "total_sources": 188,
+  "total_sources": 256,
+  "unique_canonical_works": 222,
+  "unique_urls": 254,
   "sources": [
     {
       "id": 1,
@@ -390,15 +392,15 @@
       "id": 56,
       "source_group": "flagship_report",
       "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
-      "citation": "**Baumol, W. J.** (June 1967). \"Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis.\" *American Economic Review*, 57(3), 415\u2013426.",
-      "url": null
+      "citation": "**Baumol, W. J.** (June 1967). \"Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis.\" *American Economic Review*, 57(3), 415\u2013426. https://doi.org/10.2307/1812111",
+      "url": "https://doi.org/10.2307/1812111"
     },
     {
       "id": 57,
       "source_group": "flagship_report",
       "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
-      "citation": "**Bainbridge, L.** (Nov 1983). \"Ironies of Automation.\" *Automatica*, 19(6), 775\u2013779.",
-      "url": null
+      "citation": "**Bainbridge, L.** (Nov 1983). \"Ironies of Automation.\" *Automatica*, 19(6), 775\u2013779. https://doi.org/10.1016/0005-1098%2883%2990046-8",
+      "url": "https://doi.org/10.1016/0005-1098%2883%2990046-8"
     },
     {
       "id": 58,
@@ -488,8 +490,8 @@
       "id": 70,
       "source_group": "flagship_report",
       "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
-      "citation": "**Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research.",
-      "url": null
+      "citation": "**Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research / SSRN. https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/"
     },
     {
       "id": 71,
@@ -530,8 +532,8 @@
       "id": 76,
       "source_group": "flagship_report",
       "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
-      "citation": "**Dell'Acqua, F., et al.** (Mar 1, 2026 & June 12, 2026). \"Navigating the Jagged Technological Frontier\" (`10.1287/orsc.2025.21838`) & \"The Cybernetic Teammate\" (`10.1287/orsc.2025.20702`), *Organization Science*.",
-      "url": null
+      "citation": "**Dell'Acqua, F., McFowland, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R.** (Mar 1, 2026 & June 12, 2026). \"Navigating the Jagged Technological Frontier\" (`10.1287/orsc.2025.21838`) & \"The Cybernetic Teammate\" (`10.1287/orsc.2025.20702`), *Organization Science*. https://doi.org/10.1287/orsc.2025.21838",
+      "url": "https://doi.org/10.1287/orsc.2025.21838"
     },
     {
       "id": 77,
@@ -572,8 +574,8 @@
       "id": 82,
       "source_group": "flagship_report",
       "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
-      "citation": "**European Union** (Aug 2024 \u2013 Dec 9, 2026). *Regulation (EU) 2024/1689 (EU AI Act)* & *Directive (EU) 2024/2853 (Revised Product Liability Directive)*. https://www.legal500.com/guides/chapter/eu-artificial-intelligence/?export-pdf=",
-      "url": "https://www.legal500.com/guides/chapter/eu-artificial-intelligence/?export-pdf="
+      "citation": "**European Parliament & Council of the European Union** (July 12, 2024 & Oct 23, 2024). *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, OJ L 2024/1689, & *Directive (EU) 2024/2853 on Liability for Defective Products*. https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
     },
     {
       "id": 83,
@@ -733,589 +735,1099 @@
       "id": 105,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "TSMC 3DFabric HPC (2025/2026)",
+      "citation": "**TSMC** (2025). *3DFabric Wafer-Level System Integration (CoWoS, InFO, TSMC-SoIC, & CoW-SoW) Technical Platform Overview*. Taiwan Semiconductor Manufacturing Co. https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI",
       "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI"
     },
     {
       "id": 106,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "Blackwell Overview",
-      "url": "https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-architecture-technical-brief"
+      "citation": "**NVIDIA Corporation** (Mar 2024). *NVIDIA Blackwell Architecture Technical Overview & GB200 NVL72 Rack Specifications*. NVIDIA Technical Resources. https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-architecture-technical-brief",
+      "url": "https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-architecture-technical-brief",
+      "canonical_id": 22
     },
     {
       "id": 107,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "SemiAnalysis (2026)",
+      "citation": "**Patel, D., Nishball, D., & Xie, M. / SemiAnalysis** (Jan 2026). *NVIDIA Vera Rubin NVL72 Rack Architecture, HBM4 Bandwidth, and Total Cost of Ownership Model*. SemiAnalysis. https://semianalysis.com/vr-nvl72-model/",
       "url": "https://semianalysis.com/vr-nvl72-model/"
     },
     {
       "id": 108,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "VR NVL72 Specs (2026)",
-      "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"
+      "citation": "**NVIDIA Corporation** (Jan 2026). *NVIDIA Vera Rubin NVL72 Data Center Platform Specifications*. NVIDIA Data Center Documentation. https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
+      "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
+      "canonical_id": 26
     },
     {
       "id": 109,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "arXiv (Nov 2024)",
-      "url": "https://arxiv.org/html/2405.07518"
+      "citation": "**Prabhakar, R., et al. / SambaNova Systems** (May 2024). \"SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts.\" arXiv:2405.07518. https://arxiv.org/html/2405.07518",
+      "url": "https://arxiv.org/html/2405.07518",
+      "canonical_id": 23
     },
     {
       "id": 110,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "AI Chip Database (2026)",
+      "citation": "**AI Infrastructure Database** (2026). *Commercial AI Accelerator & Transformer ASIC Hardware Registry (Etched Sohu, Groq, Cerebras, SambaNova)*. AI Infrastructure Database. https://aiinfrastructuredatabase.com/chips",
       "url": "https://aiinfrastructuredatabase.com/chips"
     },
     {
       "id": 111,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "SemiWiki (Apr 2025)",
+      "citation": "**Nenni, D. / SemiWiki** (Apr 2025). *TSMC 2025 North America Technology Symposium: CoWoS-L 5.5x Reticle, SoIC-X, and CoW-SoW Roadmap*. SemiWiki. https://semiwiki.com/events/355074-tsmc-brings-packaging-center-stage-with-silicon/",
       "url": "https://semiwiki.com/events/355074-tsmc-brings-packaging-center-stage-with-silicon/"
     },
     {
       "id": 112,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "TSMC IEDM 2024",
+      "citation": "**TSMC Research** (Dec 2024). *IEEE IEDM 2024 Highlights: 2nm Nanosheet GAA, 48nm-Gate-Pitch Monolithic CFET, and SoIC-X Interconnects*. TSMC Research Collaborations. https://research.tsmc.com/english/collaborations/events/IEDM2024.html",
       "url": "https://research.tsmc.com/english/collaborations/events/IEDM2024.html"
     },
     {
       "id": 113,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "IEDM 2025 Program",
+      "citation": "**IEEE Electron Devices Society** (Dec 2025). *2025 IEEE International Electron Devices Meeting (IEDM) Technical Program: Sub-48nm CFET, BSPDN, and 3D DRAM*. IEEE IEDM. https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf",
       "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf"
     },
     {
       "id": 114,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "Murmann ISSCC (Feb 2022)",
-      "url": "https://raw.githubusercontent.com/bmurmann/ADC-survey/main/pdf/ISSCC2022-Short%20Course-Murmann.pdf"
+      "citation": "**Murmann, B.** (Feb 2022). *Limits on ADC Power Dissipation (IEEE ISSCC 2022 Short Course Presentation)*. Stanford University / IEEE ISSCC. https://raw.githubusercontent.com/bmurmann/ADC-survey/main/pdf/ISSCC2022-Short%20Course-Murmann.pdf",
+      "url": "https://raw.githubusercontent.com/bmurmann/ADC-survey/main/pdf/ISSCC2022-Short%20Course-Murmann.pdf",
+      "canonical_id": 17
     },
     {
       "id": 115,
       "source_group": "subagent_dossier",
       "category": "Hardware Physics & Substrates",
-      "citation": "Chiang et al., VLSI-TSA 2024",
+      "citation": "**Chiang, H.-L., et al. / TSMC** (Apr 2024). \"3D Heterogeneous Integration and High-Density Memory Stacking Technologies for AI Computing.\" *2024 IEEE VLSI-TSA*, IEEE Xplore 10546444. https://ieeexplore.ieee.org/document/10546444/",
       "url": "https://ieeexplore.ieee.org/document/10546444/"
     },
     {
       "id": 116,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Geiping et al., arXiv:2510.14961",
+      "citation": "**Geiping, J., McLeish, S., Jain, N., Goldstein, T., et al.** (Oct 2025). \"Parallel Fixed-Point and Diffusion Samplers for Recurrent-Depth Latent Reasoning Models.\" arXiv:2510.14961. https://arxiv.org/abs/2510.14961",
       "url": "https://arxiv.org/abs/2510.14961"
     },
     {
       "id": 117,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Dawid & LeCun, arXiv:2306.02572",
+      "citation": "**Dawid, A., & LeCun, Y.** (June 2023). \"Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence.\" arXiv:2306.02572. https://arxiv.org/abs/2306.02572",
       "url": "https://arxiv.org/abs/2306.02572"
     },
     {
       "id": 118,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Assran et al., arXiv:2301.08243",
+      "citation": "**Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., & Ballas, N.** (Jan 2023). \"Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (I-JEPA).\" *CVPR 2023*, arXiv:2301.08243. https://arxiv.org/abs/2301.08243",
       "url": "https://arxiv.org/abs/2301.08243"
     },
     {
       "id": 119,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "DeepSeek-AI, arXiv:2405.04434",
-      "url": "https://arxiv.org/abs/2405.04434"
+      "citation": "**DeepSeek-AI** (May 2024). \"DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model (Multi-head Latent Attention).\" arXiv:2405.04434. https://arxiv.org/abs/2405.04434",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "canonical_id": 36
     },
     {
       "id": 120,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Santilli et al., arXiv:2305.10427",
+      "citation": "**Santilli, A., Severino, S., Postolache, E., Maiorca, V., Mancusi, M., Marin, R., & Rodol\u00e0, E.** (May 2023). \"Accelerating Transformer Inference for Translation via Parallel Decoding (Jacobi Decoding).\" *ACL 2023*, arXiv:2305.10427. https://arxiv.org/abs/2305.10427",
       "url": "https://arxiv.org/abs/2305.10427"
     },
     {
       "id": 121,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Fu et al., arXiv:2402.02057",
+      "citation": "**Fu, Y., Bailis, P., Stoica, I., & Zhang, H.** (Feb 2024). \"Break the Sequential Dependency of LLM Inference Using Lookahead Decoding.\" *ICML 2024*, arXiv:2402.02057. https://arxiv.org/abs/2402.02057",
       "url": "https://arxiv.org/abs/2402.02057"
     },
     {
       "id": 122,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Cai et al., arXiv:2401.10774",
+      "citation": "**Cai, T., Li, Y., Geng, Z., Peng, H., Lee, J. D., Chen, D., & Dao, T.** (Jan 2024). \"Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads.\" *ICML 2024*, arXiv:2401.10774. https://arxiv.org/abs/2401.10774",
       "url": "https://arxiv.org/abs/2401.10774"
     },
     {
       "id": 123,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Li et al., arXiv:2406.16858",
+      "citation": "**Li, Y., Wei, F., Zhang, C., & Zhang, H.** (June 2024). \"EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees.\" *EMNLP 2024*, arXiv:2406.16858. https://arxiv.org/abs/2406.16858",
       "url": "https://arxiv.org/abs/2406.16858"
     },
     {
       "id": 124,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Song et al., arXiv:2312.12456",
+      "citation": "**Song, Y., Mi, Z., Xie, H., & Chen, H.** (Dec 2023). \"PowerInfer: Fast Large Language Model Serving with a Consumer-Grade GPU.\" *ACM SOSP 2024*, arXiv:2312.12456. https://arxiv.org/abs/2312.12456",
       "url": "https://arxiv.org/abs/2312.12456"
     },
     {
       "id": 125,
       "source_group": "subagent_dossier",
       "category": "Architectures & Next-Concept Modeling",
-      "citation": "Xue et al., arXiv:2406.06282",
+      "citation": "**Xue, Z., Song, Y., Mi, Z., Chen, L., Xia, Y., & Chen, H.** (June 2024). \"PowerInfer-2: Fast Large Language Model Inference on a Smartphone.\" arXiv:2406.06282. https://arxiv.org/abs/2406.06282",
       "url": "https://arxiv.org/abs/2406.06282"
     },
     {
       "id": 126,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Grundy, Breaux, & Khatiwoda, US Census Bureau, May 26, 2026",
-      "url": "https://www.census.gov/library/stories/2026/05/ai-use-businesses.html"
+      "citation": "**Grundy, A., Breaux, C., & Khatiwoda, Y. / US Census Bureau** (May 26, 2026). *Artificial Intelligence Use Among U.S. Businesses Reaches Nearly 20% in Spring 2026 BTOS*. US Census Bureau America Counts. https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "url": "https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "canonical_id": 77
     },
     {
       "id": 127,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Breaux, Census BTOS Update, Dec 3, 2025",
+      "citation": "**Breaux, C. / US Census Bureau** (Dec 3, 2025). *Business Trends and Outlook Survey (BTOS): Artificial Intelligence Question Wording Updates Technical Note*. US Census Bureau. https://www.census.gov/hfp/btos/downloads/AI%20Question%20Wording%20Updates.pdf",
       "url": "https://www.census.gov/hfp/btos/downloads/AI%20Question%20Wording%20Updates.pdf"
     },
     {
       "id": 128,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Allen, Federal Reserve FEDS Notes, Apr 3, 2026",
+      "citation": "**Allen, C.** (Apr 3, 2026). \"Monitoring AI Adoption in the U.S. Economy.\" *FEDS Notes*, Board of Governors of the Federal Reserve System. https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html",
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html"
     },
     {
       "id": 129,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Bick, Blandin, & Deming, NBER w32966, Sep 23, 2024 / rev. Feb 2025",
-      "url": "https://www.nber.org/papers/w32966"
+      "citation": "**Bick, A., Blandin, A., & Deming, D. J.** (Sept 2024 / rev. Feb 2025). \"The Rapid Adoption of Generative AI.\" *NBER Working Paper w32966*. https://www.nber.org/papers/w32966",
+      "url": "https://www.nber.org/papers/w32966",
+      "canonical_id": 73
     },
     {
       "id": 130,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Lin & Parker, Pew Research Center, Feb 25, 2025",
+      "citation": "**Lin, L., & Parker, K.** (Feb 25, 2025). *U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace*. Pew Research Center. https://www.pewresearch.org/social-trends/2025/02/25/workers-exposure-to-ai/",
       "url": "https://www.pewresearch.org/social-trends/2025/02/25/workers-exposure-to-ai/"
     },
     {
       "id": 131,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Lin, Pew Research Center, Oct 6, 2025",
+      "citation": "**Lin, L.** (Oct 6, 2025). *About 1 in 5 U.S. Workers Now Use AI in Their Job, Up Since Last Year*. Pew Research Center. https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/",
       "url": "https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/"
     },
     {
       "id": 132,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Stanford HAI AI Index 2026",
+      "citation": "**Maslej, N., Fattorini, L., Perrault, R., et al.** (Apr 2026). *Artificial Intelligence Index Report 2026*. Stanford Institute for Human-Centered AI (HAI). https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
       "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
     },
     {
       "id": 133,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Maslej et al., Stanford HAI AI Index 2025",
+      "citation": "**Maslej, N., Fattorini, L., Perrault, R., et al.** (Apr 2025). *Artificial Intelligence Index Report 2025*. Stanford Institute for Human-Centered AI (HAI). https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
       "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf"
     },
     {
       "id": 134,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Anthropic, Jan 15, 2026",
-      "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report"
+      "citation": "**Anthropic** (Jan 15, 2026). *The Anthropic Economic Index: January 2026 Report on Agentic Coding and Task Concentration*. Anthropic Research. https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "canonical_id": 72
     },
     {
       "id": 135,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Anthropic, Mar 24, 2026",
-      "url": "https://www.anthropic.com/research/economic-index-march-2026-report"
+      "citation": "**Anthropic** (Mar 24, 2026). *The Anthropic Economic Index: March 2026 Global Usage & Enterprise API Automation Report*. Anthropic Research. https://www.anthropic.com/research/economic-index-march-2026-report",
+      "url": "https://www.anthropic.com/research/economic-index-march-2026-report",
+      "canonical_id": 72
     },
     {
       "id": 136,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Anthropic, Jun 26, 2026",
-      "url": "https://www.anthropic.com/research/economic-index-june-2026-report"
+      "citation": "**Anthropic** (June 26, 2026). *The Anthropic Economic Index: June 2026 User Learning Curves and Task Value Report*. Anthropic Research. https://www.anthropic.com/research/economic-index-june-2026-report",
+      "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "canonical_id": 72
     },
     {
       "id": 137,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Brynjolfsson, Li, & Raymond, QJE 140(2):889\u2013942, Feb 4, 2025",
-      "url": "https://academic.oup.com/qje/article/140/2/889/7990658"
+      "citation": "**Brynjolfsson, E., Li, D., & Raymond, L. R.** (Feb 4, 2025). \"Generative AI at Work (OUP Full Text).\" *Quarterly Journal of Economics*, 140(2), 889\u2013942. https://academic.oup.com/qje/article/140/2/889/7990658",
+      "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "canonical_id": 69
     },
     {
       "id": 138,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "NBER w31161, Apr 2023",
-      "url": "https://doi.org/10.3386/w31161"
+      "citation": "**Brynjolfsson, E., Li, D., & Raymond, L. R.** (Apr 2023). \"Generative AI at Work.\" *NBER Working Paper w31161*. https://doi.org/10.3386/w31161",
+      "url": "https://doi.org/10.3386/w31161",
+      "canonical_id": 69
     },
     {
       "id": 139,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Noy & Zhang, Science 381(6654):187\u2013192, Jul 14, 2023",
-      "url": "https://www.science.org/doi/10.1126/science.adh2586"
+      "citation": "**Noy, S., & Zhang, W.** (July 14, 2023). \"Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence (Science Publisher Link).\" *Science*, 381(6654), 187\u2013192. https://www.science.org/doi/10.1126/science.adh2586",
+      "url": "https://www.science.org/doi/10.1126/science.adh2586",
+      "canonical_id": 65
     },
     {
       "id": 140,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Dell'Acqua et al., Organization Science, Mar 1, 2026",
-      "url": "https://doi.org/10.1287/orsc.2025.21838"
+      "citation": "**Dell'Acqua, F., et al.** (Mar 1, 2026). \"Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality.\" *Organization Science*. https://doi.org/10.1287/orsc.2025.21838",
+      "url": "https://doi.org/10.1287/orsc.2025.21838",
+      "canonical_id": 76
     },
     {
       "id": 141,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "HBS WP 64700",
-      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700"
+      "citation": "**Dell'Acqua, F., et al.** (Sept 2023). \"Navigating the Jagged Technological Frontier.\" *Harvard Business School Working Paper 24-013 (64700)*. https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
+      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
+      "canonical_id": 76
     },
     {
       "id": 142,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Dell'Acqua et al., NBER w33641, Apr 3, 2025",
+      "citation": "**Dell'Acqua, F., et al.** (Apr 3, 2025). \"The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise.\" *NBER Working Paper w33641*. https://www.nber.org/papers/w33641",
       "url": "https://www.nber.org/papers/w33641"
     },
     {
       "id": 143,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Organization Science 37(4):1217\u20131242, Jun 12, 2026",
-      "url": "https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702"
+      "citation": "**Dell'Acqua, F., et al.** (June 12, 2026). \"The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise.\" *Organization Science*, 37(4), 1217\u20131242. https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702",
+      "url": "https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702",
+      "canonical_id": 76
     },
     {
       "id": 144,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Cui et al., Microsoft Research, Jun 2025",
-      "url": "https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/"
+      "citation": "**Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research. https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/",
+      "canonical_id": 70
     },
     {
       "id": 145,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Dillon et al., arXiv:2504.11443, Apr 15, 2025",
+      "citation": "**Dillon, E., Jaffe, S., Peng, S., & Cambon, A.** (Apr 15, 2025). \"Measuring the Impact of Microsoft 365 Copilot on Workplace Communication and Document Creation Across 56 Multinational Firms.\" arXiv:2504.11443. https://arxiv.org/abs/2504.11443",
       "url": "https://arxiv.org/abs/2504.11443"
     },
     {
       "id": 146,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "METR Substack, Mar 19, 2025",
-      "url": "https://metr.substack.com/p/2025-03-19-measuring-ai-ability-to-complete-long-tasks"
+      "citation": "**METR (Model Evaluation & Threat Research)** (Mar 19, 2025). *Measuring AI Ability to Complete Long Tasks*. METR Research Technical Blog. https://metr.substack.com/p/2025-03-19-measuring-ai-ability-to-complete-long-tasks",
+      "url": "https://metr.substack.com/p/2025-03-19-measuring-ai-ability-to-complete-long-tasks",
+      "canonical_id": 74
     },
     {
       "id": 147,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "West et al., arXiv:2503.14499v4, Jul 10, 2026",
-      "url": "https://arxiv.org/abs/2503.14499v4"
+      "citation": "**Kwa, T., West, B., Becker, J., Barnes, E., et al. / METR** (July 10, 2026). \"Measuring AI Ability to Complete Long Software and Research Tasks.\" arXiv:2503.14499v4. https://arxiv.org/abs/2503.14499v4",
+      "url": "https://arxiv.org/abs/2503.14499v4",
+      "canonical_id": 74
     },
     {
       "id": 148,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "METR Time Horizons, Sep 8, 2026",
-      "url": "https://metr.org/time-horizons/"
+      "citation": "**METR** (Sept 8, 2026). *Autonomous Task-Horizon Living Benchmark Dashboard (TH1.1 Sept 2026 Release)*. Model Evaluation & Threat Research. https://metr.org/time-horizons/",
+      "url": "https://metr.org/time-horizons/",
+      "canonical_id": 74
     },
     {
       "id": 149,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "METR Blog, Jul 10, 2025",
-      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+      "citation": "**Becker, J., Rush, N., Barnes, E., & Rein, D. / METR** (July 10, 2025). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*. METR Research Report. https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "canonical_id": 71
     },
     {
       "id": 150,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "METR Blog, Feb 24, 2026",
+      "citation": "**METR** (Feb 24, 2026). *Developer Productivity Uplift Follow-Up Study: Selection Bias and Multi-Agent Workflow Logging*. METR Research Blog. https://metr.org/blog/2026-02-24-uplift-update/",
       "url": "https://metr.org/blog/2026-02-24-uplift-update/"
     },
     {
       "id": 151,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Nov 13, 2025 Working Paper",
-      "url": "https://digitaleconomy.stanford.edu/app/uploads/2025/12/CanariesintheCoalMine_Nov25.pdf"
+      "citation": "**Brynjolfsson, E., Chandar, B., & Chen, R.** (Nov 13, 2025). *Canaries in the Coal Mine? Early Employment Effects of Generative AI in ADP Payrolls (Initial Working Paper)*. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/app/uploads/2025/12/CanariesintheCoalMine_Nov25.pdf",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2025/12/CanariesintheCoalMine_Nov25.pdf",
+      "canonical_id": 80
     },
     {
       "id": 152,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Feb 9, 2026 Timing & Interest-Rate Note",
+      "citation": "**Brynjolfsson, E., Chandar, B., & Chen, R.** (Feb 9, 2026). *Canaries, Interest Rates, and Timing: More on Recent Drivers of Employment Changes for Young Workers*. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers/",
       "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers/"
     },
     {
       "id": 153,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "NALP Perspectives on 2025 Law Student Recruiting, Jan 26, 2026",
-      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf"
+      "citation": "**National Association for Law Placement (NALP)** (Jan 26, 2026). *Perspectives on 2025 Law Student Recruiting: Summer Associate Offer Rates and Entry Class Sizes*. NALP. https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "url": "https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf",
+      "canonical_id": 79
     },
     {
       "id": 154,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "SurePoint 2026 Law School Hiring Report, Jul 2026",
+      "citation": "**SurePoint Technologies** (July 2026). *2026 Law School & Am Law 200 Associate Hiring Report: Lateral vs. Entry-Level Practice Shifts*. SurePoint Legal Insights. https://surepoint.com/wp-content/uploads/2026/07/SurePoints-2026-Law-School-Hiring-Report.pdf",
       "url": "https://surepoint.com/wp-content/uploads/2026/07/SurePoints-2026-Law-School-Hiring-Report.pdf"
     },
     {
       "id": 155,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Sloan, Reuters, Dec 17, 2025",
+      "citation": "**Sloan, K.** (Dec 17, 2025). \"Big Law Recruiting Race Pushes Into Law Students' First Semester Amid Pyramid Shifts.\" *Reuters Legal*. https://www.reuters.com/legal/litigation/law-firm-recruiting-race-pushes-into-students-first-semester-2025-12-17/",
       "url": "https://www.reuters.com/legal/litigation/law-firm-recruiting-race-pushes-into-students-first-semester-2025-12-17/"
     },
     {
       "id": 156,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Hogan Lovells Job Posting, Dec 4, 2026",
+      "citation": "**Hogan Lovells** (Dec 4, 2026). *Legal AI Analyst Role Specification & Practice Workflow Governance Posting (Req R269616)*. Hogan Lovells Careers. https://hoganlovells.wd3.myworkdayjobs.com/en-US/Search/job/Legal-AI-Analyst_R269616",
       "url": "https://hoganlovells.wd3.myworkdayjobs.com/en-US/Search/job/Legal-AI-Analyst_R269616"
     },
     {
       "id": 157,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Mission Staffing IB Posting, Oct 1, 2026",
+      "citation": "**Mission Staffing** (Oct 1, 2026). *Data Science & LLM Workflow Analytics Analyst \u2014 Investment Banking Role Specification*. Mission Staffing Financial Recruiting. https://www.missionstaffing.com/jobs/data-science-analytics-analyst-investment-banking/",
       "url": "https://www.missionstaffing.com/jobs/data-science-analytics-analyst-investment-banking/"
     },
     {
       "id": 158,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Lee et al., 2025",
-      "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713778"
+      "citation": "**Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., & Wilson, N.** (Apr 25, 2025). \"The Impact of Generative AI on Critical Thinking (ACM Digital Library Full Text).\" *Proceedings of CHI 2025*. https://dl.acm.org/doi/full/10.1145/3706598.3713778",
+      "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713778",
+      "canonical_id": 96
     },
     {
       "id": 159,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "MIT Working Paper PDF, Apr 5, 2024",
-      "url": "https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf"
+      "citation": "**Acemoglu, D.** (Apr 5, 2024). *The Simple Macroeconomics of AI (MIT Department of Economics Pre-Publication Manuscript)*. Massachusetts Institute of Technology. https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf",
+      "url": "https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf",
+      "canonical_id": 68
     },
     {
       "id": 160,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Economic Policy, Apr 19, 2024",
-      "url": "https://economic-policy.org/79th-economic-policy-panel/macroecon-of-ai/"
+      "citation": "**Acemoglu, D.** (Apr 19, 2024). \"The Simple Macroeconomics of AI.\" *79th Economic Policy Panel / CEPR, CESifo, & Sciences Po*. https://economic-policy.org/79th-economic-policy-panel/macroecon-of-ai/",
+      "url": "https://economic-policy.org/79th-economic-policy-panel/macroecon-of-ai/",
+      "canonical_id": 68
     },
     {
       "id": 161,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "NBER w25148",
-      "url": "https://www.nber.org/papers/w25148"
+      "citation": "**Brynjolfsson, E., Rock, D., & Syverson, C.** (Oct 2018). \"The Productivity J-Curve: How Intangibles Complement General Purpose Technologies.\" *NBER Working Paper w25148*. https://www.nber.org/papers/w25148",
+      "url": "https://www.nber.org/papers/w25148",
+      "canonical_id": 63
     },
     {
       "id": 162,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "NBER w25684",
-      "url": "https://www.nber.org/papers/w25684"
+      "citation": "**Acemoglu, D., & Restrepo, P.** (Mar 2019). \"Automation and New Tasks: How Technology Displaces and Reinstates Labor.\" *NBER Working Paper w25684*. https://www.nber.org/papers/w25684",
+      "url": "https://www.nber.org/papers/w25684",
+      "canonical_id": 61
     },
     {
       "id": 163,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Baumol, American Economic Review 57(3):415\u2013426, Jun 1967",
-      "url": "https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm"
+      "citation": "**Baumol, W. J.** (June 1967). \"Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis (Archival Reprint).\" *University of Bristol Growth Economics Archive*. https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm",
+      "url": "https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm",
+      "canonical_id": 56
     },
     {
       "id": 164,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "UNESCO, May 7, 2025",
+      "citation": "**UNESCO** (May 7, 2025). *Baumol's Cost Disease: Long-Term Economic Implications for Education Where Machines Cannot Replace Humans*. UNESCO Global Education Monitoring. https://www.unesco.org/en/articles/baumols-cost-disease-long-term-economic-implications-where-machines-cannot-replace-humans",
       "url": "https://www.unesco.org/en/articles/baumols-cost-disease-long-term-economic-implications-where-machines-cannot-replace-humans"
     },
     {
       "id": 165,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Bessen, 2016",
+      "citation": "**Bessen, J.** (Sept 21, 2016). \"How Computer Automation Affects Occupations: Technology, Jobs, and Skills.\" *CEPR VoxEU Column*. https://cepr.org/voxeu/columns/how-computer-automation-affects-occupations-technology-jobs-and-skills",
       "url": "https://cepr.org/voxeu/columns/how-computer-automation-affects-occupations-technology-jobs-and-skills"
     },
     {
       "id": 166,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Kelley, 2026",
+      "citation": "**Kelley, S.** (2026). *Will AI Replace Radiologists? Clinical Staffing, Procedural Demand, and Diagnostic Liability Analysis*. The Income Variable. https://www.theincomevariable.com/articles/will-ai-replace-radiologists",
       "url": "https://www.theincomevariable.com/articles/will-ai-replace-radiologists"
     },
     {
       "id": 167,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Beane, Administrative Science Quarterly 64(1):87\u2013123, 2019",
-      "url": "https://journals.sagepub.com/doi/full/10.1177/0001839217751692?journalCode=asqa"
+      "citation": "**Beane, M.** (Mar 2019). \"Shadow Learning: Building Robotic Surgical Skill When Approved Means Fail.\" *Administrative Science Quarterly*, 64(1), 87\u2013123. https://journals.sagepub.com/doi/full/10.1177/0001839217751692?journalCode=asqa",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/0001839217751692?journalCode=asqa",
+      "canonical_id": 62
     },
     {
       "id": 168,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "MIT Sloan, Nov 12, 2024",
+      "citation": "**Beane, M.** (Nov 12, 2024). \"The War Between Technological Productivity and Human Skill (*The Skill Code* Research Lecture).\" *MIT Sloan School of Management*. https://mitsloan.mit.edu/alumni/war-between-technological-productivity-and-human-skill",
       "url": "https://mitsloan.mit.edu/alumni/war-between-technological-productivity-and-human-skill"
     },
     {
       "id": 169,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "McKinsey Author Talks with Matt Beane, Sep 12, 2024",
+      "citation": "**McKinsey & Company** (Sept 12, 2024). *Author Talks: Matt Beane on Making Skill Development Count in the Digital Age*. McKinsey Global Publishing. https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-to-make-skill-development-count-in-the-digital-age",
       "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-to-make-skill-development-count-in-the-digital-age"
     },
     {
       "id": 170,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Bastani et al., PNAS, Jun 25, 2025",
-      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122"
+      "citation": "**Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakc\u0131, \u00d6., & Mariman, R.** (June 25, 2025). \"Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics (PNAS Direct).\" *PNAS*, 122(26). https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+      "canonical_id": 99
     },
     {
       "id": 171,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "SSRN 4895486",
-      "url": "https://doi.org/10.2139/ssrn.4895486"
+      "citation": "**Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakc\u0131, \u00d6., & Mariman, R.** (July 2024). \"Generative AI Can Harm Learning.\" *Wharton School Working Paper / SSRN 4895486*. https://doi.org/10.2139/ssrn.4895486",
+      "url": "https://doi.org/10.2139/ssrn.4895486",
+      "canonical_id": 99
     },
     {
       "id": 172,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Carr, The Atlantic, Oct 23, 2013",
+      "citation": "**Carr, N.** (Oct 23, 2013). \"All Can Be Lost: The Risk of Putting Our Knowledge in the Hands of Machines (The Great Forgetting).\" *The Atlantic*, November 2013 Issue. https://www.theatlantic.com/magazine/archive/2013/11/the-great-forgetting/309516/",
       "url": "https://www.theatlantic.com/magazine/archive/2013/11/the-great-forgetting/309516/"
     },
     {
       "id": 173,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Ghasemi, SSRN 7431620, 2026",
+      "citation": "**Ghasemi, M.** (2026). \"Cloud Compute Concentration, Hyperscaler Bottlenecks, and UK CMA AI Foundation Model Market Findings.\" *SSRN Electronic Journal*, 7431620. https://doi.org/10.2139/ssrn.7431620",
       "url": "https://doi.org/10.2139/ssrn.7431620"
     },
     {
       "id": 174,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Recursive Institute, Mar 11, 2026",
+      "citation": "**Recursive Institute** (Mar 11, 2026). *Compute Feudalism: Rent Extraction Across Foundry, Cloud, and Power Bottlenecks*. Recursive Institute Policy Brief. https://recursive.institute/articles/compute-feudalism/",
       "url": "https://recursive.institute/articles/compute-feudalism/"
     },
     {
       "id": 175,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Chen & Kshirsagar, SSRN 7519059, 2026",
+      "citation": "**Chen, Y., & Kshirsagar, R.** (2026). \"Default Distribution Rents vs. Foundation Model Commodity Pricing in Consumer AI Ecosystems.\" *SSRN Electronic Journal*, 7519059. https://doi.org/10.2139/ssrn.7519059",
       "url": "https://doi.org/10.2139/ssrn.7519059"
     },
     {
       "id": 176,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Coase, Economica 4(16):386\u2013405, Nov 1937",
-      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x"
+      "citation": "**Coase, R. H.** (Nov 1937). \"The Nature of the Firm (Wiley Online Library Full Text).\" *Economica*, 4(16), 386\u2013405. https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x",
+      "canonical_id": 55
     },
     {
       "id": 177,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Taylor Wessing, Dec 1, 2025",
+      "citation": "**Taylor Wessing** (Dec 1, 2025). *2026: The Year AI Grows Up \u2014 European AI Act High-Risk Compliance & Enterprise Liability Forecast*. Taylor Wessing Interface. https://www.taylorwessing.com/en/interface/2025/predictions-2026/2026-the-year-ai-grows-up",
       "url": "https://www.taylorwessing.com/en/interface/2025/predictions-2026/2026-the-year-ai-grows-up"
     },
     {
       "id": 178,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Ammann, Clyde & Co, Oct 9, 2026",
+      "citation": "**Ammann, T. / Clyde & Co** (Oct 9, 2026). *AI Liability in Europe: Transposition of the Revised Product Liability Directive (EU) 2024/2853*. Clyde & Co Legal Insights. https://www.clydeco.com/en/insights/2026/10/ai-liability-in-europe",
       "url": "https://www.clydeco.com/en/insights/2026/10/ai-liability-in-europe"
     },
     {
       "id": 179,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Campione, Deadline, Oct 30, 2026",
+      "citation": "**Campione, K.** (Oct 30, 2026). \"SAG-AFTRA, WGA, and AFM File Joint Brief on AI Training Licensing and Performers' Bargaining Rights.\" *Deadline Hollywood*. https://deadline.com/2026/10/sag-aftra-wga-afm-openai-copyright-court-battle-brief-1237209138/",
       "url": "https://deadline.com/2026/10/sag-aftra-wga-afm-openai-copyright-court-battle-brief-1237209138/"
     },
     {
       "id": 180,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Meyer, Dec 6, 2026",
+      "citation": "**Meyer, T.** (Dec 6, 2026). *Reality Check: Geoffrey Hinton's 2016 Radiologist Prediction vs. Ten-Year Clinical Workforce Reality*. Work After Work Research Series. https://thorstenmeyerai.com/reality-check/health-the-radiologist-prediction-and-reality-work-after-work-ep-34/",
       "url": "https://thorstenmeyerai.com/reality-check/health-the-radiologist-prediction-and-reality-work-after-work-ep-34/"
     },
     {
       "id": 181,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Quiroz-Gutierrez, Fortune, Jul 19, 2026",
+      "citation": "**Quiroz-Gutierrez, M.** (July 19, 2026). \"Ten Years After 'AI Godfather' Said Radiologists Were Obsolete, Demand Is Growing and Salaries Top $571K.\" *Fortune*. https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/",
       "url": "https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/"
     },
     {
       "id": 182,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Stempniak, Radiology Business, Mar 20, 2026",
+      "citation": "**Stempniak, M.** (Mar 20, 2026). \"Match Day 2026: U.S. Radiology Residency Programs Offer Record 1,478 Positions.\" *Radiology Business*. https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/match-day-2026-radiology-programs-offer-more-positions-ever-applicant-pool-declines",
       "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/match-day-2026-radiology-programs-offer-more-positions-ever-applicant-pool-declines"
     },
     {
       "id": 183,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Cloran, AJR, Apr 23, 2025",
+      "citation": "**Cloran, F. J., et al.** (Apr 23, 2025). \"U.S. Diagnostic Radiology Workforce Projections, Procedural Volume Growth, and AI Triage Integration.\" *American Journal of Roentgenology (AJR)*, 10.2214/AJR.25.32712. https://ajronline.org/doi/full/10.2214/AJR.25.32712",
       "url": "https://ajronline.org/doi/full/10.2214/AJR.25.32712"
     },
     {
       "id": 184,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "AuntMinnie / Medscape, Apr 16, 2026",
+      "citation": "**AuntMinnie / Medscape** (Apr 16, 2026). *2026 Medscape Physician Compensation Report: Radiology Ranks Among Top Specialties for Pay Growth*. AuntMinnie Clinical News. https://www.auntminnie.com/practice-management/news/15822383/radiology-among-top-specialties-for-pay-compensation-growth",
       "url": "https://www.auntminnie.com/practice-management/news/15822383/radiology-among-top-specialties-for-pay-compensation-growth"
     },
     {
       "id": 185,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Conversable Economist, Mar 3, 2015",
+      "citation": "**Taylor, T.** (Mar 3, 2015). *ATMs and a Rising Number of Bank Tellers: Revisiting James Bessen's Branch Reallocation Evidence*. *Conversable Economist*. https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/",
       "url": "https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/"
     },
     {
       "id": 186,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Bainbridge, Automatica 19(6):775\u2013779, Nov 1983",
-      "url": "https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf"
+      "citation": "**Bainbridge, L.** (Nov 1983). \"Ironies of Automation (Archival PDF Reprint).\" *Automatica*, 19(6), 775\u2013779. https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf",
+      "url": "https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf",
+      "canonical_id": 57
     },
     {
       "id": 187,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Rector, Sep 20, 2026",
+      "citation": "**Rector, J.** (Sept 20, 2026). *Children of the Magenta Line: Flight-Deck Mode Confusion Lessons for Agentic Software Operations*. Systems Safety Essays. https://johnrector.me/2026/09/20/children-of-the-magenta-line/",
       "url": "https://johnrector.me/2026/09/20/children-of-the-magenta-line/"
     },
     {
       "id": 188,
       "source_group": "subagent_dossier",
       "category": "Labor Economics & Institutions",
-      "citation": "Charette, IEEE Spectrum, Jul 10, 2012",
+      "citation": "**Charette, R. N.** (July 10, 2012). \"Air France Flight 447 Crash Caused by a Combination of Automation Mode Loss and Manual Skill Atrophy, Final BEA Report Finds.\" *IEEE Spectrum*. https://spectrum.ieee.org/air-france-flight-447-crash-caused-by-a-combination-of-factors",
       "url": "https://spectrum.ieee.org/air-france-flight-447-crash-caused-by-a-combination-of-factors"
+    },
+    {
+      "id": 189,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Rand, J., Bolinger, M., Wiser, R., Jeong, S., Kemp, J., & Seel, J.** (Apr 2024). *Queued Up: 2024 Edition \u2014 Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2023 (~2.6 TW Backlog)*. Lawrence Berkeley National Laboratory (LBNL). https://emp.lbl.gov/queues",
+      "url": "https://emp.lbl.gov/queues"
+    },
+    {
+      "id": 190,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Rand, J., Seel, J., Kemp, J., et al.** (2025). *Queued Up: 2025 Edition \u2014 Interconnection Queue Wait Times and Completion Rates*. Lawrence Berkeley National Laboratory. https://emp.lbl.gov/publications/queued-characteristics-power-plants-2",
+      "url": "https://emp.lbl.gov/publications/queued-characteristics-power-plants-2"
+    },
+    {
+      "id": 191,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Paul, S., Hettinger, A., & NREL / U.S. Department of Energy** (Mar 2024). *Major Drivers of Long Lead Times for Distribution and Large Power Transformers (NREL/TP-6A40-87653)*. National Renewable Energy Laboratory. https://www.nrel.gov/docs/fy24osti/87653.pdf",
+      "url": "https://www.nrel.gov/docs/fy24osti/87653.pdf"
+    },
+    {
+      "id": 192,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**U.S. Department of Energy Office of Policy** (Feb 2022). *Electric Grid Supply Chain Review: Large Power Transformers and High Voltage Direct Current Systems*. U.S. DOE. https://www.energy.gov/policy/securing-americas-clean-energy-supply-chain",
+      "url": "https://www.energy.gov/policy/securing-americas-clean-energy-supply-chain"
+    },
+    {
+      "id": 193,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**International Energy Agency (IEA)** (Apr 2025). *Energy and AI: World Energy Outlook Special Report on Data Centre Electricity Demand and Grid Bottlenecks*. IEA Paris. https://www.iea.org/reports/energy-and-ai",
+      "url": "https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+      "id": 194,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Shehabi, A., Smith, S. J., Hubbard, A., Newkirk, A., Lei, N., Siddik, M. A. B., Holecek, B., Koomey, J., Masanet, E., & Sartor, D.** (Dec 2024). *2024 United States Data Center Energy Usage Report (LBNL-2001637)*. Lawrence Berkeley National Laboratory. https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+      "url": "https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report"
+    },
+    {
+      "id": 195,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**U.S. Geological Survey (USGS)** (Jan 2025). *Mineral Commodity Summaries 2025: Rare Earths, Lithium, Cobalt, Nickel, and Copper Supply Chains*. U.S. Department of the Interior. https://doi.org/10.3133/mcs2025",
+      "url": "https://doi.org/10.3133/mcs2025"
+    },
+    {
+      "id": 196,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Wensing, P. M., Wang, A., Seok, S., Otten, D., Lang, J., & Kim, S.** (June 2017). \"Proprioceptive Actuator Design in the MIT Cheetah: Impact Mitigation and High-Bandwidth Physical Interaction for Dynamic Legged Robots.\" *IEEE Transactions on Robotics*, 33(3), 509\u2013522. https://doi.org/10.1109/TRO.2016.2640183",
+      "url": "https://doi.org/10.1109/TRO.2016.2640183"
+    },
+    {
+      "id": 197,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Katz, B., Di Carlo, J., & Kim, S.** (May 2019). \"Mini Cheetah: A Platform for Pushing the Limits of Dynamic Quadruped Control and Low-Cost Modular Actuation.\" *2019 IEEE International Conference on Robotics and Automation (ICRA)*, 6295\u20136301. https://doi.org/10.1109/ICRA.2019.8793865",
+      "url": "https://doi.org/10.1109/ICRA.2019.8793865"
+    },
+    {
+      "id": 198,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Moravec, H.** (1988). *Mind Children: The Future of Robot and Human Intelligence (Origin of Moravec's Paradox)*. Harvard University Press. https://www.hup.harvard.edu/books/9780674576186",
+      "url": "https://www.hup.harvard.edu/books/9780674576186"
+    },
+    {
+      "id": 199,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Norbeck, J. H., Latimer, T., et al. / Fervo Energy** (July 2023). \"Aischylos/Project Red: Commercial-Scale Horizontal Enhanced Geothermal System Field Demonstration.\" *EarthArXiv / Geothermal Rising*, https://doi.org/10.31223/X52X0B",
+      "url": "https://doi.org/10.31223/X52X0B"
+    },
+    {
+      "id": 200,
+      "source_group": "deep_optimize_expansion",
+      "category": "E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals",
+      "citation": "**Buonanno, M., Welch, D., Shuryak, I., & Brenner, D. J.** (June 2020). \"Far-UVC Light (222 nm) Efficiently and Safely Inactivates Airborne Human Coronaviruses.\" *Scientific Reports*, 10, 10285. https://doi.org/10.1038/s41598-020-67211-2",
+      "url": "https://doi.org/10.1038/s41598-020-67211-2"
+    },
+    {
+      "id": 201,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Suhir, E.** (Sept 1986). \"Stresses in Bi-Metal Thermostats.\" *Journal of Applied Mechanics*, 53(3), 657\u2013660. https://doi.org/10.1115/1.3171827",
+      "url": "https://doi.org/10.1115/1.3171827"
+    },
+    {
+      "id": 202,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Suhir, E.** (Sept 1989). \"Interfacial Stresses in Bimetal Thermostats.\" *Journal of Applied Mechanics*, 56(3), 595\u2013600. https://doi.org/10.1115/1.3176133",
+      "url": "https://doi.org/10.1115/1.3176133"
+    },
+    {
+      "id": 203,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Hossen, M. O., Ryckaert, J., & Bakir, M. S.** (Apr 2020). \"Power Delivery Network (PDN) Modeling for Backside-PDN Configurations With Buried Power Rails and Nano-TSVs.\" *IEEE Transactions on Electron Devices*, 67(1), 11\u201317. https://doi.org/10.1109/TED.2019.2954301",
+      "url": "https://doi.org/10.1109/TED.2019.2954301"
+    },
+    {
+      "id": 204,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Swaminathan, M., & Engin, A. E.** (2007). *Power Integrity Modeling and Design for Semiconductors and Systems (Target Impedance & Multi-Stage Decoupling)*. Prentice Hall. https://doi.org/10.1109/MEMC.2010.5558643",
+      "url": "https://doi.org/10.1109/MEMC.2010.5558643"
+    },
+    {
+      "id": 205,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Padmaraju, K., & Bergman, K.** (Apr 2014). \"Resolving the Thermal Challenges for Silicon Microring Resonator Devices.\" *Nanophotonics*, 3(4\u20135), 269\u2013281. https://doi.org/10.1515/nanoph-2013-0013",
+      "url": "https://doi.org/10.1515/nanoph-2013-0013"
+    },
+    {
+      "id": 206,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Jouppi, N. P., Kurian, G., Li, S., Ma, P., Nagarajan, R., Nai, L., Patil, N., Subramanian, S., Swing, A., Towles, B., Young, C., Zhou, X., Zhou, Z., & Patterson, D.** (June 2023). \"TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings.\" *ACM/IEEE ISCA 2023*, arXiv:2304.01433. https://doi.org/10.1145/3579371.3589350",
+      "url": "https://doi.org/10.1145/3579371.3589350"
+    },
+    {
+      "id": 207,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Advanced Micro Devices (AMD)** (June 2025). *AMD Instinct MI350 Series (MI355X) CDNA 4 Architecture White Paper: 3nm Chiplets, FP4/FP6 Matrix Cores, and 288GB HBM3E*. AMD Data Center Documentation. https://www.amd.com/en/products/accelerators/instinct/mi350.html",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+    },
+    {
+      "id": 208,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Huang, K.-H., & Abraham, J. A.** (June 1984). \"Algorithm-Based Fault Tolerance for Matrix Operations (ABFT).\" *IEEE Transactions on Computers*, C-33(6), 518\u2013528. https://doi.org/10.1109/TC.1984.1676475",
+      "url": "https://doi.org/10.1109/TC.1984.1676475"
+    },
+    {
+      "id": 209,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Mitzenmacher, M.** (Sept 2001). \"The Power of Two Choices in Randomized Load Balancing.\" *IEEE Transactions on Parallel and Distributed Systems*, 12(10), 1094\u20131104. https://doi.org/10.1109/71.963420",
+      "url": "https://doi.org/10.1109/71.963420"
+    },
+    {
+      "id": 210,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Murphy, B. T.** (Dec 1964). \"Cost-Size Optima of Monolithic Integrated Circuits.\" *Proceedings of the IEEE*, 52(12), 1537\u20131545. https://doi.org/10.1109/PROC.1964.3442",
+      "url": "https://doi.org/10.1109/PROC.1964.3442"
+    },
+    {
+      "id": 211,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Holevo, A. S.** (1973). \"Bounds for the Quantity of Information Transmitted by a Quantum Communication Channel.\" *Problemy Peredachi Informatsii (Problems of Information Transmission)*, 9(3), 3\u201311. https://www.mathnet.ru/eng/ppi903",
+      "url": "https://www.mathnet.ru/eng/ppi903"
+    },
+    {
+      "id": 212,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Fano, R. M.** (1961). *Transmission of Information: A Statistical Theory of Communications (Fano's Inequality)*. MIT Press & John Wiley. https://doi.org/10.1121/1.1909109",
+      "url": "https://doi.org/10.1121/1.1909109"
+    },
+    {
+      "id": 213,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Bennett, C. H.** (Nov 1973). \"Logical Reversibility of Computation.\" *IBM Journal of Research and Development*, 17(6), 525\u2013532. https://doi.org/10.1147/rd.176.0525",
+      "url": "https://doi.org/10.1147/rd.176.0525"
+    },
+    {
+      "id": 214,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Tuckerman, D. B., & Pease, R. F. W.** (May 1981). \"High-Performance Heat Sinking for VLSI.\" *IEEE Electron Device Letters*, 2(5), 126\u2013129. https://doi.org/10.1109/EDL.1981.25367",
+      "url": "https://doi.org/10.1109/EDL.1981.25367"
+    },
+    {
+      "id": 215,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Williams, S., Waterman, A., & Patterson, D.** (Apr 2009). \"Roofline: An Insightful Visual Performance Model for Multicore Architectures.\" *Communications of the ACM*, 52(4), 65\u201376. https://doi.org/10.1145/1498765.1498785",
+      "url": "https://doi.org/10.1145/1498765.1498785"
+    },
+    {
+      "id": 216,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Amdahl, G. M.** (Apr 1967). \"Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities.\" *AFIPS Spring Joint Computer Conference*, 483\u2013485. https://doi.org/10.1145/1465482.1465560",
+      "url": "https://doi.org/10.1145/1465482.1465560"
+    },
+    {
+      "id": 217,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Karger, E., Rosenberg, J., Jacobs, Z., Hickman, M., Hadfield, G., Gamin, K., Smith, T., & Tetlock, P. E.** (July 2023 / 2024). *Forecasting Existential Risks: Evidence From a Long-Run Forecasting Tournament (Existential Risk Persuasion Tournament / XPT)*. Forecasting Research Institute. https://forecastingresearch.org/xpt",
+      "url": "https://forecastingresearch.org/xpt"
+    },
+    {
+      "id": 218,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Grace, K., Stewart, H., Sandk\u00fchler, J. F., Thomas, S., Weinstein-Raun, B., & Brauner, J.** (Jan 2024 / rev. 2025). \"Thousands of AI Authors on the Future of AI.\" arXiv:2401.02843. https://arxiv.org/abs/2401.02843",
+      "url": "https://arxiv.org/abs/2401.02843"
+    },
+    {
+      "id": 219,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Carlsmith, J.** (June 2022). \"Is Power-Seeking AI an Existential Risk?\" Open Philanthropy Technical Report, arXiv:2206.13353. https://arxiv.org/abs/2206.13353",
+      "url": "https://arxiv.org/abs/2206.13353"
+    },
+    {
+      "id": 220,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E.** (Dec 18, 2024). \"Alignment Faking in Large Language Models.\" Anthropic & Redwood Research, arXiv:2412.14093. https://arxiv.org/abs/2412.14093",
+      "url": "https://arxiv.org/abs/2412.14093"
+    },
+    {
+      "id": 221,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M.** (Dec 6, 2024). \"Frontier Models are Capable of In-Context Scheming.\" Apollo Research, arXiv:2412.04984. https://arxiv.org/abs/2412.04984",
+      "url": "https://arxiv.org/abs/2412.04984"
+    },
+    {
+      "id": 222,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Ord, T.** (Mar 2020). *The Precipice: Existential Risk and the Future of Humanity*. Hachette / Bloomsbury. https://theprecipice.com/",
+      "url": "https://theprecipice.com/"
+    },
+    {
+      "id": 223,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., & Tarantola, S.** (Feb 2010). \"Variance Based Sensitivity Analysis of Model Output. Design and Estimator for the Total Sensitivity Index.\" *Computer Physics Communications*, 181(2), 259\u2013270. https://doi.org/10.1016/j.cpc.2009.09.018",
+      "url": "https://doi.org/10.1016/j.cpc.2009.09.018"
+    },
+    {
+      "id": 224,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Owen, A. B.** (May 2014). \"Sobol' Indices and Shapley Value.\" *SIAM/ASA Journal on Uncertainty Quantification*, 2(1), 245\u2013251. https://doi.org/10.1137/130936233",
+      "url": "https://doi.org/10.1137/130936233"
+    },
+    {
+      "id": 225,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Song, E., Nelson, B. L., & Staum, J.** (Mar 2016). \"Shapley Effects for Global Sensitivity Analysis: Theory and Computation.\" *SIAM/ASA Journal on Uncertainty Quantification*, 4(1), 1060\u20131083. https://doi.org/10.1137/15M1048070",
+      "url": "https://doi.org/10.1137/15M1048070"
+    },
+    {
+      "id": 226,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Sobol', I. M.** (2001). \"Global Sensitivity Indices for Nonlinear Mathematical Models and Their Monte Carlo Estimates.\" *Mathematics and Computers in Simulation*, 55(1\u20133), 271\u2013280. https://doi.org/10.1016/S0378-4754%2800%2900270-6",
+      "url": "https://doi.org/10.1016/S0378-4754%2800%2900270-6"
+    },
+    {
+      "id": 227,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Duane, J. T.** (Apr 1964). \"Learning Curve Approach to Reliability Monitoring.\" *IEEE Transactions on Aerospace*, 2(2), 563\u2013566. https://doi.org/10.1109/TA.1964.4319640",
+      "url": "https://doi.org/10.1109/TA.1964.4319640"
+    },
+    {
+      "id": 228,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Crow, L. H.** (1974). \"Reliability Analysis for Complex, Repairable Systems (AMSAA Model).\" In *Reliability and Biometry*, SIAM, 379\u2013410. https://apps.dtic.mil/sti/citations/ADA020296",
+      "url": "https://apps.dtic.mil/sti/citations/ADA020296"
+    },
+    {
+      "id": 229,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Armstrong, S., Bostrom, N., & Shulman, C.** (May 2016). \"Racing to the Precipice: A Model of Artificial Intelligence Development.\" *AI & Society*, 31, 201\u2013206. https://doi.org/10.1007/s00146-015-0590-y",
+      "url": "https://doi.org/10.1007/s00146-015-0590-y"
+    },
+    {
+      "id": 230,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Sastry, G., Heim, L., Belfield, H., Anderljung, M., Brundage, M., Hazell, J., O'Keefe, C., Hadfield, G. K., Ngo, R., Pilz, K., Gor, G., Bluemke, E., Shavit, Y., Egan, J., Trager, R. F., Avin, S., Weller, A., Bengio, Y., & Coyle, D.** (Feb 2024). \"Computing Power and the Governance of Artificial Intelligence.\" arXiv:2402.08797. https://arxiv.org/abs/2402.08797",
+      "url": "https://arxiv.org/abs/2402.08797"
+    },
+    {
+      "id": 231,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Klein, G., Elphinstone, K., Heiser, G., Andronick, J., Cock, D., Derrin, P., Elkaduwe, D., Engelhardt, K., Kolanski, R., Norrish, M., Sewell, T., Tuch, H., & Winwood, S.** (Oct 2009). \"seL4: Formal Verification of an OS Kernel.\" *ACM SOSP 2009*, 207\u2013220. https://doi.org/10.1145/1629575.1629596",
+      "url": "https://doi.org/10.1145/1629575.1629596"
+    },
+    {
+      "id": 232,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**de Moura, L., & Ullrich, S.** (July 2021). \"The Lean 4 Theorem Prover and Programming Language.\" *CADE-28*, Lecture Notes in Computer Science, 12699, 625\u2013635. https://doi.org/10.1007/978-3-030-79876-5_37",
+      "url": "https://doi.org/10.1007/978-3-030-79876-5_37"
+    },
+    {
+      "id": 233,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Hubinger, E., Denison, C., Mu, J., Lambert, M., Tong, M., MacDiarmid, M., Lanham, T., Ziegler, D. M., Maxwell, T., Cheng, N., Jermyn, A., Askell, A., Radhakrishnan, A., Anil, C., Duvenaud, D., Ganguli, D., Barez, F., Clark, J., Ndousse, K., Sachan, K., Sellitto, M., Sharma, M., DasSarma, N., Grosse, R., Kravec, S., Bai, Y., Witten, Z., Favaro, M., Brauner, J., Karnofsky, H., Christiano, P., Bowman, S. R., Graham, L., Kaplan, J., Mindermann, S., Greenblatt, R., Shlegeris, B., Schiefer, N., & Perez, E.** (Jan 2024). \"Sleeper Agents: Training Deceptive LLMs That Persist Through Safety Training.\" arXiv:2401.05566. https://arxiv.org/abs/2401.05566",
+      "url": "https://arxiv.org/abs/2401.05566"
+    },
+    {
+      "id": 234,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Templeton, A., Conerly, T., Marcus, J., Lindsey, J., Bricken, T., Chen, B., Pearce, A., Citro, C., Ameisen, E., Jones, A., Cunningham, H., Turner, N. L., McDougall, C., MacDiarmid, M., Freeman, C. D., Sumers, T. R., Rees, E., Batson, J., Jermyn, A., Carter, S., Olah, C., & Henighan, T.** (May 2024). *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet*. Anthropic Transformer Circuits Thread. https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    },
+    {
+      "id": 235,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**United Nations Department of Economic and Social Affairs (UN DESA), Population Division** (July 2024). *World Population Prospects 2024: Summary of Results (UN/POP/WPP/2024)*. United Nations New York. https://population.un.org/wpp/",
+      "url": "https://population.un.org/wpp/"
+    },
+    {
+      "id": 236,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**International Labour Organization (ILO)** (Jan 2025). *World Employment and Social Outlook: Trends 2025 (Global Youth Labor Supply, Informal Sector, and Service Trade)*. ILO Geneva. https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025",
+      "url": "https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025"
+    },
+    {
+      "id": 237,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Gmyrek, P., Berg, J., & Bescond, D. / International Labour Organization** (Aug 2023). *Generative AI and Jobs: A Global Analysis of Potential Effects on Job Quantity and Quality (ILO Working Paper 96)*. https://doi.org/10.54394/FHEM8239",
+      "url": "https://doi.org/10.54394/FHEM8239"
+    },
+    {
+      "id": 238,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Hulten, C. R.** (Oct 1978). \"Growth Accounting with Intermediate Inputs.\" *Review of Economic Studies*, 45(3), 511\u2013518. https://doi.org/10.2307/2297252",
+      "url": "https://doi.org/10.2307/2297252"
+    },
+    {
+      "id": 239,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**European Parliament & Council of the European Union** (Oct 23, 2024). *Directive (EU) 2024/2853 on Liability for Defective Products and Repealing Council Directive 85/374/EEC (Software & AI Strict Liability)*. Official Journal of the EU. https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj"
+    },
+    {
+      "id": 240,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Kalecki, M.** (1954). *Theory of Economic Dynamics: An Essay on Cyclical and Long-Run Changes in Capitalist Economy (Wage vs. Profit Propensity to Consume)*. Allen & Unwin / Monthly Review Press. https://monthlyreview.org/product/theory_of_economic_dynamics/",
+      "url": "https://monthlyreview.org/product/theory_of_economic_dynamics/"
+    },
+    {
+      "id": 241,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Jevons, W. S.** (1865). *The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines*. Macmillan and Co. https://oll.libertyfund.org/titles/jevons-the-coal-question",
+      "url": "https://oll.libertyfund.org/titles/jevons-the-coal-question"
+    },
+    {
+      "id": 242,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Solow, R. M.** (July 12, 1987). \"We'd Better Watch Out (Origin of the Solow Computer Productivity Paradox).\" *New York Times Book Review*, 36. https://www.standupeconomist.com/pdf/misc/solow-computer-paradox.pdf",
+      "url": "https://www.standupeconomist.com/pdf/misc/solow-computer-paradox.pdf"
+    },
+    {
+      "id": 243,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**Pollaczek, F.** (1930) & **Khinchine, A. Y.** (1932). \"Pollaczek-Khinchine Mean Waiting-Time Formula for M/G/1 Queues.\" *Mathematische Zeitschrift*, 32, 64\u2013100. https://doi.org/10.1007/BF01194620",
+      "url": "https://doi.org/10.1007/BF01194620"
+    },
+    {
+      "id": 244,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Deci, E. L., & Ryan, R. M.** (Oct 2000). \"The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior.\" *Psychological Inquiry*, 11(4), 227\u2013268. https://doi.org/10.1207/S15327965PLI1104_01",
+      "url": "https://doi.org/10.1207/S15327965PLI1104_01"
+    },
+    {
+      "id": 245,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Waldinger, R. J., & Schulz, M. S.** (2023). *The Good Life: Lessons from the World's Longest Scientific Study of Happiness (Harvard Study of Adult Development)*. Simon & Schuster. https://www.adultdevelopmentstudy.org/",
+      "url": "https://www.adultdevelopmentstudy.org/"
+    },
+    {
+      "id": 246,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Chesney, R., & Citron, D. K.** (July 2019). \"Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security (Origin of the Liar's Dividend).\" *California Law Review*, 107(6), 1753\u20131820. https://doi.org/10.15779/Z38RV0D15J",
+      "url": "https://doi.org/10.15779/Z38RV0D15J"
+    },
+    {
+      "id": 247,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Coalition for Content Provenance and Authenticity (C2PA)** (2024 / 2025). *C2PA Technical Specification v2.1: Cryptographic Content Credentials and Hard/Soft Binding Manifests*. Linux Foundation / C2PA. https://c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "url": "https://c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html"
+    },
+    {
+      "id": 248,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Bjork, E. L., & Bjork, R. A.** (2011). \"Making Things Hard on Yourself, But in a Good Way: Creating Desirable Difficulties to Enhance Learning.\" In *Psychology and the Real World*, Worth Publishers, 56\u201364. https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf"
+    },
+    {
+      "id": 249,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Shannon, C. E.** (July & Oct 1948). \"A Mathematical Theory of Communication.\" *Bell System Technical Journal*, 27(3), 379\u2013423 & 27(4), 623\u2013656. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+    },
+    {
+      "id": 250,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**Carnot, S.** (1824). *Reflections on the Motive Power of Fire, and on Machines Fitted to Develop That Power*. Bachelier Paris / Dover Reprint. https://doi.org/10.5479/sil.52126.39088015628399",
+      "url": "https://doi.org/10.5479/sil.52126.39088015628399"
+    },
+    {
+      "id": 251,
+      "source_group": "deep_optimize_expansion",
+      "category": "A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators",
+      "citation": "**JEDEC Solid State Technology Association** (July 2024 / Apr 2025). *JESD270-4: High Bandwidth Memory (HBM4) DRAM Standard (2048-bit Interface & 85 C Refresh Specification)*. JEDEC. https://www.jedec.org/standards-documents",
+      "url": "https://www.jedec.org/standards-documents"
+    },
+    {
+      "id": 252,
+      "source_group": "deep_optimize_expansion",
+      "category": "C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law",
+      "citation": "**World Bank** (June 2024). *Digital Progress and Trends Report 2024: Global IT-BPM Services Trade and AI Exposure in Developing Economies*. World Bank Group. https://www.worldbank.org/en/publication/digital-progress-and-trends-report",
+      "url": "https://www.worldbank.org/en/publication/digital-progress-and-trends-report"
+    },
+    {
+      "id": 253,
+      "source_group": "deep_optimize_expansion",
+      "category": "F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification",
+      "citation": "**Bostrom, N.** (2014). *Superintelligence: Paths, Dangers, Strategies (Orthogonality & Instrumental Convergence Theses)*. Oxford University Press. https://global.oup.com/academic/product/superintelligence-9780199678112",
+      "url": "https://global.oup.com/academic/product/superintelligence-9780199678112"
+    },
+    {
+      "id": 254,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Fuller-Rowell, T. E., Sultana, N., & Kawachi, I.** (Sept 15, 2025). \"Global Trends and Socioeconomic Disparities in Social Isolation Across 159 Countries (N = 2,483,935).\" *JAMA Network Open*, 8(9), e2532008. https://doi.org/10.1001/jamanetworkopen.2025.32008",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.32008"
+    },
+    {
+      "id": 255,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**Fang, C. M., Liu, A. R., Danry, V., Lee, E., Chan, S. W. T., Pataranutaporn, P., Maes, P., Phang, J., Lampe, M., Ahmad, L., & Agarwal, S.** (Apr 27, 2026). \"How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Four-Week Randomized Controlled Study (N = 981).\" MIT Media Lab & OpenAI, Research Square rs-8148142/v1. https://doi.org/10.21203/rs.3.rs-8148142/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-8148142/v1"
+    },
+    {
+      "id": 256,
+      "source_group": "deep_optimize_expansion",
+      "category": "D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance",
+      "citation": "**OpenAI & MIT Media Lab** (Mar 21, 2025). *Early Methods for Studying Affective Use and Emotional Well-Being on ChatGPT (40M-Interaction Platform Telemetry Summary)*. OpenAI Research Index. https://openai.com/index/affective-use-study/",
+      "url": "https://openai.com/index/affective-use-study/"
     }
   ]
 }

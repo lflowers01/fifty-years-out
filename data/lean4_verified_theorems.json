@@ -1,0 +1,29 @@
+{
+  "lean_version": "4.36.0",
+  "source_file": "formal/FiftyYearsOutBounds.lean",
+  "zero_sorry": true,
+  "zero_custom_axioms": true,
+  "standard_axioms_only": ["propext", "Classical.choice", "Quot.sound"],
+  "verified_domain_theorem_count": 18,
+  "total_lean_theorem_declarations": 33,
+  "theorems": [
+    {"name": "oring_pow_le", "domain": "Kremer O-Ring Reliability", "report_section": "7.1", "statement": "For 0 <= r <= 1, r^(n+1) <= r^n."},
+    {"name": "oring_pow_antitone", "domain": "Kremer O-Ring Reliability", "report_section": "7.1", "statement": "For 0 <= r <= 1 and m <= n, r^n <= r^m."},
+    {"name": "oring_20step_90pct_bound", "domain": "Kremer O-Ring Reliability", "report_section": "7.1", "statement": "(9/10)^20 < 13/100 while 3-try verified step reaches 999/1000 and >98/100 over 20 steps."},
+    {"name": "verifier_arbitrage_iff", "domain": "Verifier Economics", "report_section": "7.1 & 7.3", "statement": "k*cAI + cv < wH <-> cv < wH - k*cAI <-> cAI < (wH - cv)/k."},
+    {"name": "verifier_automatable_shrinking", "domain": "Verifier Economics", "report_section": "7.1", "statement": "Higher verification cost shrinks the automatable task set; cv >= wH blocks profitable automation."},
+    {"name": "fin_pigeonhole", "domain": "Information Theory", "report_section": "3.3", "statement": "For n < m, every f : Fin m -> Fin n maps two distinct inputs to the same output."},
+    {"name": "lossy_state_collision_exists", "domain": "Dual-Memory NCM", "report_section": "3.3 & V2", "statement": "For M > 2^B, every encoder Fin M -> Fin (2^B) collides and every decoder errs on at least one identifier."},
+    {"name": "lossy_bittuple_collision_exists", "domain": "Dual-Memory NCM", "report_section": "3.3 & V2", "statement": "BitTuple B formulation of exact-recall impossibility when M > 2^B."},
+    {"name": "episodic_lookup_exact_recovery", "domain": "Dual-Memory NCM", "report_section": "3.3", "statement": "Pairing a B-bit summary with an indexed episodic dictionary achieves zero-error identifier recovery."},
+    {"name": "baumol_share_increases", "domain": "Baumol-Moravec Macro", "report_section": "7.1 & 9.4", "statement": "For GC > GP > 0 and k >= 1, physical/care expenditure ratio and nominal GDP share strictly increase."},
+    {"name": "baumol_half_sigma_share_increases", "domain": "Baumol-Moravec Macro", "report_section": "7.1 & V11", "statement": "Exact rational sigma = 1/2 witness proving R1 > R0 and strict nominal GDP share growth."},
+    {"name": "jevons_human_hours_expand_iff", "domain": "Jevons Elasticity", "report_section": "9.4 & V8", "statement": "(1-alpha)*s^eps > 1 <-> s^eps > (1-alpha)^(-1), with alpha=3/5, s=2 contraction (eps=1) and expansion (eps=2) witnesses."},
+    {"name": "six_gate_half_obstruction", "domain": "Tail-Risk Bounds", "report_section": "P(doom) 4.1", "statement": "Product of 6 unit-interval gates >= 1/2 requires max gate^6 >= 1/2; all gates <= 89/100 forces product < 1/2."},
+    {"name": "autarky_chokepoint_cap", "domain": "Industrial Autarky", "report_section": "P(doom) 4.1", "statement": "Six supply-chain chokepoints at <= 65/100 each cap joint industrial autarky strictly below 76/1000 (7.6%)."},
+    {"name": "observational_unidentifiability_900x", "domain": "Epistemic Identifiability", "report_section": "P(doom) 1.1", "statement": "Definitionally identical 2026 observables admit valid latent gate vectors diverging by >900x in terminal extinction."},
+    {"name": "steady_state_senior_stock", "domain": "Apprenticeship Pipeline", "report_section": "9.1", "statement": "Unique fixed point S* = (gamma*J)/delta; junior cut c requires gamma' = gamma0/(1-c) to preserve S*."},
+    {"name": "cryo_wall_landauer_penalty", "domain": "Cryogenic Thermodynamics", "report_section": "2.1 & V1", "statement": "Sub-Carnot cryocooling strictly increases wall-plug Landauer energy above room temperature (>587x at 4.2 K, eta=0.12)."},
+    {"name": "thermal_stack_flux_decay", "domain": "3D Silicon Thermals", "report_section": "2.2", "statement": "Adding active tiers n -> n+1 in a 3D stack strictly lowers allowable power flux per tier."}
+  ]
+}

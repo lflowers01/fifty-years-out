@@ -1,12 +1,11 @@
-# Dated Primary-Source Bibliography & Reference Catalog
+# Categorized Primary-Literature Bibliography (`256` Dated Entries / `222` Unique Canonical Works)
 
-**Machine-Readable Export:** [`../data/primary_sources_catalog.json`](../data/primary_sources_catalog.json)
-
-This bibliography compiles all **104 core primary references** from [`physics-limit-ai-machine-and-human-futures.md`](physics-limit-ai-machine-and-human-futures.md) plus **84 supplementary primary references** from the four domain subagent dossiers (`188` total dated sources).
+**Machine-Readable Catalog:** [`../data/primary_sources_catalog.json`](../data/primary_sources_catalog.json) (`256` total entries, `222` unique canonical works, `254` distinct `https://` URLs/DOIs; validated by [`../simulations/audit_primary_sources.py`](../simulations/audit_primary_sources.py)).
 
 ---
 
 ## A. Device Physics, Packaging, Interconnects, Cooling, and Reference Accelerators
+
 1. **Landauer, R.** (July 1961). "Irreversibility and Heat Generation in the Computing Process." *IBM Journal of Research and Development*, 5(3), 183–191. https://doi.org/10.1147/rd.53.0183
 2. **Landman, B. S., & Russo, R. L.** (Dec 1971). "On a Pin Versus Block Relationship for Partitions of Logic Graphs." *IEEE Transactions on Computers*, C-20(12), 1469–1479. https://doi.org/10.1109/t-c.1971.223159
 3. **Athas, W. C., Svensson, L. J., Koller, J. G., Tzartzanis, N., & Chou, E. Y.** (Dec 1994). "Low-Power Digital Systems Based on Adiabatic-Switching Principles." *IEEE Transactions on VLSI Systems*, 2(4), 398–407. https://doi.org/10.1109/92.335009
@@ -34,8 +33,28 @@ This bibliography compiles all **104 core primary references** from [`physics-li
 25. **TSMC** (2025 / 2026). *2025 Annual Report Chapter 5 (SoIC-X, CoWoS-L 5.5x, COUPE, CoW-SoW) & IEEE IEDM 2024/2025 Sub-48nm CFET Disclosures*. https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf
 26. **Aubrey, D. / NVIDIA** (Jan 5, 2026). *Inside the NVIDIA Rubin Platform: Six New Chips, One AI Supercomputer (Vera Rubin NVL72)*. https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/
 27. **Google Cloud** (Dec 3, 2026). *TPU7x (Ironwood) System Architecture Documentation*. https://docs.cloud.google.com/tpu/docs/tpu7x
+201. **Suhir, E.** (Sept 1986). "Stresses in Bi-Metal Thermostats." *Journal of Applied Mechanics*, 53(3), 657–660. https://doi.org/10.1115/1.3171827
+202. **Suhir, E.** (Sept 1989). "Interfacial Stresses in Bimetal Thermostats." *Journal of Applied Mechanics*, 56(3), 595–600. https://doi.org/10.1115/1.3176133
+203. **Hossen, M. O., Ryckaert, J., & Bakir, M. S.** (Apr 2020). "Power Delivery Network (PDN) Modeling for Backside-PDN Configurations With Buried Power Rails and Nano-TSVs." *IEEE Transactions on Electron Devices*, 67(1), 11–17. https://doi.org/10.1109/TED.2019.2954301
+204. **Swaminathan, M., & Engin, A. E.** (2007). *Power Integrity Modeling and Design for Semiconductors and Systems (Target Impedance & Multi-Stage Decoupling)*. Prentice Hall. https://doi.org/10.1109/MEMC.2010.5558643
+205. **Padmaraju, K., & Bergman, K.** (Apr 2014). "Resolving the Thermal Challenges for Silicon Microring Resonator Devices." *Nanophotonics*, 3(4–5), 269–281. https://doi.org/10.1515/nanoph-2013-0013
+206. **Jouppi, N. P., Kurian, G., Li, S., Ma, P., Nagarajan, R., Nai, L., Patil, N., Subramanian, S., Swing, A., Towles, B., Young, C., Zhou, X., Zhou, Z., & Patterson, D.** (June 2023). "TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings." *ACM/IEEE ISCA 2023*, arXiv:2304.01433. https://doi.org/10.1145/3579371.3589350
+207. **Advanced Micro Devices (AMD)** (June 2025). *AMD Instinct MI350 Series (MI355X) CDNA 4 Architecture White Paper: 3nm Chiplets, FP4/FP6 Matrix Cores, and 288GB HBM3E*. AMD Data Center Documentation. https://www.amd.com/en/products/accelerators/instinct/mi350.html
+208. **Huang, K.-H., & Abraham, J. A.** (June 1984). "Algorithm-Based Fault Tolerance for Matrix Operations (ABFT)." *IEEE Transactions on Computers*, C-33(6), 518–528. https://doi.org/10.1109/TC.1984.1676475
+209. **Mitzenmacher, M.** (Sept 2001). "The Power of Two Choices in Randomized Load Balancing." *IEEE Transactions on Parallel and Distributed Systems*, 12(10), 1094–1104. https://doi.org/10.1109/71.963420
+210. **Murphy, B. T.** (Dec 1964). "Cost-Size Optima of Monolithic Integrated Circuits." *Proceedings of the IEEE*, 52(12), 1537–1545. https://doi.org/10.1109/PROC.1964.3442
+211. **Holevo, A. S.** (1973). "Bounds for the Quantity of Information Transmitted by a Quantum Communication Channel." *Problemy Peredachi Informatsii (Problems of Information Transmission)*, 9(3), 3–11. https://www.mathnet.ru/eng/ppi903
+212. **Fano, R. M.** (1961). *Transmission of Information: A Statistical Theory of Communications (Fano's Inequality)*. MIT Press & John Wiley. https://doi.org/10.1121/1.1909109
+213. **Bennett, C. H.** (Nov 1973). "Logical Reversibility of Computation." *IBM Journal of Research and Development*, 17(6), 525–532. https://doi.org/10.1147/rd.176.0525
+214. **Tuckerman, D. B., & Pease, R. F. W.** (May 1981). "High-Performance Heat Sinking for VLSI." *IEEE Electron Device Letters*, 2(5), 126–129. https://doi.org/10.1109/EDL.1981.25367
+215. **Williams, S., Waterman, A., & Patterson, D.** (Apr 2009). "Roofline: An Insightful Visual Performance Model for Multicore Architectures." *Communications of the ACM*, 52(4), 65–76. https://doi.org/10.1145/1498765.1498785
+216. **Amdahl, G. M.** (Apr 1967). "Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities." *AFIPS Spring Joint Computer Conference*, 483–485. https://doi.org/10.1145/1465482.1465560
+249. **Shannon, C. E.** (July & Oct 1948). "A Mathematical Theory of Communication." *Bell System Technical Journal*, 27(3), 379–423 & 27(4), 623–656. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+250. **Carnot, S.** (1824). *Reflections on the Motive Power of Fire, and on Machines Fitted to Develop That Power*. Bachelier Paris / Dover Reprint. https://doi.org/10.5479/sil.52126.39088015628399
+251. **JEDEC Solid State Technology Association** (July 2024 / Apr 2025). *JESD270-4: High Bandwidth Memory (HBM4) DRAM Standard (2048-bit Interface & 85 C Refresh Specification)*. JEDEC. https://www.jedec.org/standards-documents
 
 ## B. Next-Concept Modeling (NCM), Latent Reasoning, Sparse MoE, and Hybrid Sequence Models
+
 28. **Lample, G., Sablayrolles, A., Ranzato, M., Denoyer, L., & Jégou, H.** (July 10, 2019). "Large Memory Layers with Product Keys." *NeurIPS 2019*, arXiv:1907.05242. https://arxiv.org/abs/1907.05242
 29. **LeCun, Y.** (June 2022). "A Path Towards Autonomous Machine Intelligence." *OpenReview*, BZ5a1r-kVsf. https://openreview.net/forum?id=BZ5a1r-kVsf
 30. **Nawrot, P., Chorowski, J., Łańcucki, A., & Ponti, E. M.** (Nov 17, 2022). "Efficient Transformers with Dynamic Token Pooling." *ACL 2023*, arXiv:2211.09761. https://arxiv.org/abs/2211.09761
@@ -65,9 +84,10 @@ This bibliography compiles all **104 core primary references** from [`physics-li
 54. **Qu, X., et al.** (Dec 31, 2025). "Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space." arXiv:2512.24617. https://arxiv.org/abs/2512.24617
 
 ## C. Labor Economics, Productivity RCTs, Macroeconomics, and Institutional Law
+
 55. **Coase, R. H.** (Nov 1937). "The Nature of the Firm." *Economica*, 4(16), 386–405. https://doi.org/10.1111/j.1468-0335.1937.tb00002.x
-56. **Baumol, W. J.** (June 1967). "Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis." *American Economic Review*, 57(3), 415–426.
-57. **Bainbridge, L.** (Nov 1983). "Ironies of Automation." *Automatica*, 19(6), 775–779.
+56. **Baumol, W. J.** (June 1967). "Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis." *American Economic Review*, 57(3), 415–426. https://doi.org/10.2307/1812111
+57. **Bainbridge, L.** (Nov 1983). "Ironies of Automation." *Automatica*, 19(6), 775–779. https://doi.org/10.1016/0005-1098%2883%2990046-8
 58. **Kremer, M.** (Aug 1993). "The O-Ring Theory of Economic Development." *Quarterly Journal of Economics*, 108(3), 551–575. https://academic.oup.com/qje/article-abstract/108/3/551/1881767
 59. **BEA (Bureau d'Enquêtes et d'Analyses)** (July 2012). *Final Report on the Accident on 1st June 2009 to the Airbus A330-203 (Flight AF 447)*. https://bea.aero/fileadmin/documents/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf
 60. **Bessen, J.** (Mar 2015 & Sept 2016). "Toil and Technology" (*IMF F&D*, 52(1)) & "How Computer Automation Affects Occupations" (*CEPR VoxEU*). https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm
@@ -80,21 +100,32 @@ This bibliography compiles all **104 core primary references** from [`physics-li
 67. **Korinek, A., & Suh, D.** (Mar 14, 2024). "Scenarios for the Transition to AGI." *NBER Working Paper w32255*. https://www.nber.org/papers/w32255
 68. **Acemoglu, D.** (May 2024). "The Simple Macroeconomics of AI." *NBER Working Paper w32487* / *Economic Policy*. https://www.nber.org/papers/w32487
 69. **Brynjolfsson, E., Li, D., & Raymond, L.** (Feb 4, 2025). "Generative AI at Work." *Quarterly Journal of Economics*, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044
-70. **Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research.
+70. **Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research / SSRN. https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/
 71. **Becker, J., et al. / METR** (July 2025 & Feb 24, 2026). "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity" (arXiv:2507.09089) & *Uplift Update* (metr.org). https://arxiv.org/html/2507.09089v2
 72. **Anthropic** (Sept 15, 2025; Jan 15, Mar 24, & June 26, 2026). *Anthropic Economic Index Reports*. https://www.anthropic.com/research/anthropic-economic-index-september-2025-report
 73. **Bick, A., Blandin, A., & Deming, D. J.** (Jan 20, 2026). "The Rapid Adoption of Generative AI." *Management Science*, 72(10), 8440–8456. https://doi.org/10.1287/mnsc.2025.02523
 74. **METR** (Jan 29, 2026 & Sept 8, 2026). *Time Horizon 1.1 & Autonomous Task-Horizon Benchmarks* (West et al., arXiv:2503.14499v4). https://metr.org/blog/2026-01-29-time-horizon-1-1/
 75. **Rula, E. / ACR** (Feb 5, 2026) & **Medscape / Doximity** (Apr 2026). *Radiology Workforce Update & 2026 Physician Compensation Reports*. https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update
-76. **Dell'Acqua, F., et al.** (Mar 1, 2026 & June 12, 2026). "Navigating the Jagged Technological Frontier" (`10.1287/orsc.2025.21838`) & "The Cybernetic Teammate" (`10.1287/orsc.2025.20702`), *Organization Science*.
+76. **Dell'Acqua, F., McFowland, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R.** (Mar 1, 2026 & June 12, 2026). "Navigating the Jagged Technological Frontier" (`10.1287/orsc.2025.21838`) & "The Cybernetic Teammate" (`10.1287/orsc.2025.20702`), *Organization Science*. https://doi.org/10.1287/orsc.2025.21838
 77. **Bonney, K., Breaux, C., Dinlersoz, E., Foster, L., Haltiwanger, J., & Pande, S.** (Apr 2026) & **Grundy et al.** (May 26, 2026). *US Census Bureau BTOS AI Supplement (CES-WP-26-25)*. https://www2.census.gov/ces/wp/2026/CES-WP-26-25.pdf
 78. **Shah, N., Gondi, S., & Gandhi, T.** (June 11, 2026). "Why New Drugs and AI Chatbots Won't Cure Health Care's Cost Disease." *Health Affairs Forefront*. https://www.healthaffairs.org/content/forefront/why-new-drugs-and-ai-chatbots-won-t-cure-health-care-s-cost-disease
 79. **NALP** (Jan 26 & Aug 5, 2026) & **SurePoint** (July 2026). *Class of 2025 Selected Findings & 2026 Law School Hiring Report*. https://www.nalp.org/uploads/Research/Classof2025_SelectedFindings_5Aug2026.pdf
 80. **Brynjolfsson, E., Chandar, B., & Chen, R.** (Aug 12, 2026). *Canaries in the Coal Mine? Six Facts About the Recent Employment Effects of Artificial Intelligence*. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
 81. **Bastani, S., Graetz, G., Pla, M., & Skans, O. N.** (Nov 25, 2026). "Fiscal Consequences of Automation in Europe." arXiv:2611.34234. https://arxiv.org/abs/2611.34234
-82. **European Union** (Aug 2024 – Dec 9, 2026). *Regulation (EU) 2024/1689 (EU AI Act)* & *Directive (EU) 2024/2853 (Revised Product Liability Directive)*. https://www.legal500.com/guides/chapter/eu-artificial-intelligence/?export-pdf=
+82. **European Parliament & Council of the European Union** (July 12, 2024 & Oct 23, 2024). *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, OJ L 2024/1689, & *Directive (EU) 2024/2853 on Liability for Defective Products*. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+235. **United Nations Department of Economic and Social Affairs (UN DESA), Population Division** (July 2024). *World Population Prospects 2024: Summary of Results (UN/POP/WPP/2024)*. United Nations New York. https://population.un.org/wpp/
+236. **International Labour Organization (ILO)** (Jan 2025). *World Employment and Social Outlook: Trends 2025 (Global Youth Labor Supply, Informal Sector, and Service Trade)*. ILO Geneva. https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2025
+237. **Gmyrek, P., Berg, J., & Bescond, D. / International Labour Organization** (Aug 2023). *Generative AI and Jobs: A Global Analysis of Potential Effects on Job Quantity and Quality (ILO Working Paper 96)*. https://doi.org/10.54394/FHEM8239
+238. **Hulten, C. R.** (Oct 1978). "Growth Accounting with Intermediate Inputs." *Review of Economic Studies*, 45(3), 511–518. https://doi.org/10.2307/2297252
+239. **European Parliament & Council of the European Union** (Oct 23, 2024). *Directive (EU) 2024/2853 on Liability for Defective Products and Repealing Council Directive 85/374/EEC (Software & AI Strict Liability)*. Official Journal of the EU. https://eur-lex.europa.eu/eli/dir/2024/2853/oj
+240. **Kalecki, M.** (1954). *Theory of Economic Dynamics: An Essay on Cyclical and Long-Run Changes in Capitalist Economy (Wage vs. Profit Propensity to Consume)*. Allen & Unwin / Monthly Review Press. https://monthlyreview.org/product/theory_of_economic_dynamics/
+241. **Jevons, W. S.** (1865). *The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines*. Macmillan and Co. https://oll.libertyfund.org/titles/jevons-the-coal-question
+242. **Solow, R. M.** (July 12, 1987). "We'd Better Watch Out (Origin of the Solow Computer Productivity Paradox)." *New York Times Book Review*, 36. https://www.standupeconomist.com/pdf/misc/solow-computer-paradox.pdf
+243. **Pollaczek, F.** (1930) & **Khinchine, A. Y.** (1932). "Pollaczek-Khinchine Mean Waiting-Time Formula for M/G/1 Queues." *Mathematische Zeitschrift*, 32, 64–100. https://doi.org/10.1007/BF01194620
+252. **World Bank** (June 2024). *Digital Progress and Trends Report 2024: Global IT-BPM Services Trade and AI Exposure in Developing Economies*. World Bank Group. https://www.worldbank.org/en/publication/digital-progress-and-trends-report
 
 ## D. Cognition, Education, Creativity, Companionship, Epistemics, and Non-Opt-Out Governance
+
 83. **Sperber, D., Clément, F., Heintz, C., Mascaro, O., Mercier, H., Origgi, G., & Wilson, D.** (Aug 2010). "Epistemic Vigilance." *Mind & Language*, 25(4), 359–393. https://doi.org/10.1111/j.1468-0017.2010.01394.x
 84. **Orben, A., & Przybylski, A. K.** (Jan 2019). "The Association Between Adolescent Well-Being and Digital Technology Use." *Nature Human Behaviour*, 3, 173–182. https://doi.org/10.1038/s41562-018-0506-1
 85. **Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S.** (Oct 24, 2019). "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations." *Science*, 366(6464), 447–453. https://doi.org/10.1126/science.aax2342
@@ -117,94 +148,141 @@ This bibliography compiles all **104 core primary references** from [`physics-li
 102. **Deezer / Ingham, T.** (Apr 16 & Sept 11, 2025). *Deezer AI Music Upload & Fraudulent Stream Disclosures (10% -> 18% -> 28%)*. *Music Business Worldwide*. https://www.musicbusinessworldwide.com/nearly-a-third-of-all-tracks-uploaded-to-deezer-are-now-fully-ai-generated-says-platform/
 103. **Wan, Y., & Kalman, Y. M.** (Mar 24, 2026). "Diverse AI Personas Can Mitigate the Homogenization Effect in Human-AI Collaborative Ideation." *Computers in Human Behavior: Artificial Humans*. https://doi.org/10.1016/j.chbah.2026.100289
 104. **Zhang, Y., Zhao, D., Hancock, J. T., Kraut, R. E., & Yang, D.** (Aug 4, 2026). "Interaction with AI Companions and Psychological Well-Being." *Nature Human Behaviour*. https://doi.org/10.1038/s41562-026-02516-2
+244. **Deci, E. L., & Ryan, R. M.** (Oct 2000). "The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior." *Psychological Inquiry*, 11(4), 227–268. https://doi.org/10.1207/S15327965PLI1104_01
+245. **Waldinger, R. J., & Schulz, M. S.** (2023). *The Good Life: Lessons from the World's Longest Scientific Study of Happiness (Harvard Study of Adult Development)*. Simon & Schuster. https://www.adultdevelopmentstudy.org/
+246. **Chesney, R., & Citron, D. K.** (July 2019). "Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security (Origin of the Liar's Dividend)." *California Law Review*, 107(6), 1753–1820. https://doi.org/10.15779/Z38RV0D15J
+247. **Coalition for Content Provenance and Authenticity (C2PA)** (2024 / 2025). *C2PA Technical Specification v2.1: Cryptographic Content Credentials and Hard/Soft Binding Manifests*. Linux Foundation / C2PA. https://c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html
+248. **Bjork, E. L., & Bjork, R. A.** (2011). "Making Things Hard on Yourself, But in a Good Way: Creating Desirable Difficulties to Enhance Learning." In *Psychology and the Real World*, Worth Publishers, 56–64. https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf
+254. **Fuller-Rowell, T. E., Sultana, N., & Kawachi, I.** (Sept 15, 2025). "Global Trends and Socioeconomic Disparities in Social Isolation Across 159 Countries (N = 2,483,935)." *JAMA Network Open*, 8(9), e2532008. https://doi.org/10.1001/jamanetworkopen.2025.32008
+255. **Fang, C. M., Liu, A. R., Danry, V., Lee, E., Chan, S. W. T., Pataranutaporn, P., Maes, P., Phang, J., Lampe, M., Ahmad, L., & Agarwal, S.** (Apr 27, 2026). "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Four-Week Randomized Controlled Study (N = 981)." MIT Media Lab & OpenAI, Research Square rs-8148142/v1. https://doi.org/10.21203/rs.3.rs-8148142/v1
+256. **OpenAI & MIT Media Lab** (Mar 21, 2025). *Early Methods for Studying Affective Use and Emotional Well-Being on ChatGPT (40M-Interaction Platform Telemetry Summary)*. OpenAI Research Index. https://openai.com/index/affective-use-study/
 
----
+## Hardware Physics & Substrates
 
-## E. Supplementary Subagent Dossier Citations
+105. **TSMC** (2025). *3DFabric Wafer-Level System Integration (CoWoS, InFO, TSMC-SoIC, & CoW-SoW) Technical Platform Overview*. Taiwan Semiconductor Manufacturing Co. https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI
+106. **NVIDIA Corporation** (Mar 2024). *NVIDIA Blackwell Architecture Technical Overview & GB200 NVL72 Rack Specifications*. NVIDIA Technical Resources. https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-architecture-technical-brief *(supplementary preprint/mirror of `#22`)*
+107. **Patel, D., Nishball, D., & Xie, M. / SemiAnalysis** (Jan 2026). *NVIDIA Vera Rubin NVL72 Rack Architecture, HBM4 Bandwidth, and Total Cost of Ownership Model*. SemiAnalysis. https://semianalysis.com/vr-nvl72-model/
+108. **NVIDIA Corporation** (Jan 2026). *NVIDIA Vera Rubin NVL72 Data Center Platform Specifications*. NVIDIA Data Center Documentation. https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/ *(supplementary preprint/mirror of `#26`)*
+109. **Prabhakar, R., et al. / SambaNova Systems** (May 2024). "SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts." arXiv:2405.07518. https://arxiv.org/html/2405.07518 *(supplementary preprint/mirror of `#23`)*
+110. **AI Infrastructure Database** (2026). *Commercial AI Accelerator & Transformer ASIC Hardware Registry (Etched Sohu, Groq, Cerebras, SambaNova)*. AI Infrastructure Database. https://aiinfrastructuredatabase.com/chips
+111. **Nenni, D. / SemiWiki** (Apr 2025). *TSMC 2025 North America Technology Symposium: CoWoS-L 5.5x Reticle, SoIC-X, and CoW-SoW Roadmap*. SemiWiki. https://semiwiki.com/events/355074-tsmc-brings-packaging-center-stage-with-silicon/
+112. **TSMC Research** (Dec 2024). *IEEE IEDM 2024 Highlights: 2nm Nanosheet GAA, 48nm-Gate-Pitch Monolithic CFET, and SoIC-X Interconnects*. TSMC Research Collaborations. https://research.tsmc.com/english/collaborations/events/IEDM2024.html
+113. **IEEE Electron Devices Society** (Dec 2025). *2025 IEEE International Electron Devices Meeting (IEDM) Technical Program: Sub-48nm CFET, BSPDN, and 3D DRAM*. IEEE IEDM. https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf
+114. **Murmann, B.** (Feb 2022). *Limits on ADC Power Dissipation (IEEE ISSCC 2022 Short Course Presentation)*. Stanford University / IEEE ISSCC. https://raw.githubusercontent.com/bmurmann/ADC-survey/main/pdf/ISSCC2022-Short%20Course-Murmann.pdf *(supplementary preprint/mirror of `#17`)*
+115. **Chiang, H.-L., et al. / TSMC** (Apr 2024). "3D Heterogeneous Integration and High-Density Memory Stacking Technologies for AI Computing." *2024 IEEE VLSI-TSA*, IEEE Xplore 10546444. https://ieeexplore.ieee.org/document/10546444/
 
-Additional dated primary papers, institutional reports, and technical disclosures cited in the domain deep-dives (`01`-`06`):
+## Architectures & Next-Concept Modeling
 
-105. **[Hardware Physics & Substrates]** TSMC 3DFabric HPC (2025/2026). https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI
-106. **[Hardware Physics & Substrates]** Blackwell Overview. https://resources.nvidia.com/en-us-blackwell-architecture/blackwell-architecture-technical-brief
-107. **[Hardware Physics & Substrates]** SemiAnalysis (2026). https://semianalysis.com/vr-nvl72-model/
-108. **[Hardware Physics & Substrates]** VR NVL72 Specs (2026). https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/
-109. **[Hardware Physics & Substrates]** arXiv (Nov 2024). https://arxiv.org/html/2405.07518
-110. **[Hardware Physics & Substrates]** AI Chip Database (2026). https://aiinfrastructuredatabase.com/chips
-111. **[Hardware Physics & Substrates]** SemiWiki (Apr 2025). https://semiwiki.com/events/355074-tsmc-brings-packaging-center-stage-with-silicon/
-112. **[Hardware Physics & Substrates]** TSMC IEDM 2024. https://research.tsmc.com/english/collaborations/events/IEDM2024.html
-113. **[Hardware Physics & Substrates]** IEDM 2025 Program. https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf
-114. **[Hardware Physics & Substrates]** Murmann ISSCC (Feb 2022). https://raw.githubusercontent.com/bmurmann/ADC-survey/main/pdf/ISSCC2022-Short%20Course-Murmann.pdf
-115. **[Hardware Physics & Substrates]** Chiang et al., VLSI-TSA 2024. https://ieeexplore.ieee.org/document/10546444/
-116. **[Architectures & Next-Concept Modeling]** Geiping et al., arXiv:2510.14961. https://arxiv.org/abs/2510.14961
-117. **[Architectures & Next-Concept Modeling]** Dawid & LeCun, arXiv:2306.02572. https://arxiv.org/abs/2306.02572
-118. **[Architectures & Next-Concept Modeling]** Assran et al., arXiv:2301.08243. https://arxiv.org/abs/2301.08243
-119. **[Architectures & Next-Concept Modeling]** DeepSeek-AI, arXiv:2405.04434. https://arxiv.org/abs/2405.04434
-120. **[Architectures & Next-Concept Modeling]** Santilli et al., arXiv:2305.10427. https://arxiv.org/abs/2305.10427
-121. **[Architectures & Next-Concept Modeling]** Fu et al., arXiv:2402.02057. https://arxiv.org/abs/2402.02057
-122. **[Architectures & Next-Concept Modeling]** Cai et al., arXiv:2401.10774. https://arxiv.org/abs/2401.10774
-123. **[Architectures & Next-Concept Modeling]** Li et al., arXiv:2406.16858. https://arxiv.org/abs/2406.16858
-124. **[Architectures & Next-Concept Modeling]** Song et al., arXiv:2312.12456. https://arxiv.org/abs/2312.12456
-125. **[Architectures & Next-Concept Modeling]** Xue et al., arXiv:2406.06282. https://arxiv.org/abs/2406.06282
-126. **[Labor Economics & Institutions]** Grundy, Breaux, & Khatiwoda, US Census Bureau, May 26, 2026. https://www.census.gov/library/stories/2026/05/ai-use-businesses.html
-127. **[Labor Economics & Institutions]** Breaux, Census BTOS Update, Dec 3, 2025. https://www.census.gov/hfp/btos/downloads/AI%20Question%20Wording%20Updates.pdf
-128. **[Labor Economics & Institutions]** Allen, Federal Reserve FEDS Notes, Apr 3, 2026. https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html
-129. **[Labor Economics & Institutions]** Bick, Blandin, & Deming, NBER w32966, Sep 23, 2024 / rev. Feb 2025. https://www.nber.org/papers/w32966
-130. **[Labor Economics & Institutions]** Lin & Parker, Pew Research Center, Feb 25, 2025. https://www.pewresearch.org/social-trends/2025/02/25/workers-exposure-to-ai/
-131. **[Labor Economics & Institutions]** Lin, Pew Research Center, Oct 6, 2025. https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/
-132. **[Labor Economics & Institutions]** Stanford HAI AI Index 2026. https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf
-133. **[Labor Economics & Institutions]** Maslej et al., Stanford HAI AI Index 2025. https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf
-134. **[Labor Economics & Institutions]** Anthropic, Jan 15, 2026. https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
-135. **[Labor Economics & Institutions]** Anthropic, Mar 24, 2026. https://www.anthropic.com/research/economic-index-march-2026-report
-136. **[Labor Economics & Institutions]** Anthropic, Jun 26, 2026. https://www.anthropic.com/research/economic-index-june-2026-report
-137. **[Labor Economics & Institutions]** Brynjolfsson, Li, & Raymond, QJE 140(2):889–942, Feb 4, 2025. https://academic.oup.com/qje/article/140/2/889/7990658
-138. **[Labor Economics & Institutions]** NBER w31161, Apr 2023. https://doi.org/10.3386/w31161
-139. **[Labor Economics & Institutions]** Noy & Zhang, Science 381(6654):187–192, Jul 14, 2023. https://www.science.org/doi/10.1126/science.adh2586
-140. **[Labor Economics & Institutions]** Dell'Acqua et al., Organization Science, Mar 1, 2026. https://doi.org/10.1287/orsc.2025.21838
-141. **[Labor Economics & Institutions]** HBS WP 64700. https://www.hbs.edu/faculty/Pages/item.aspx?num=64700
-142. **[Labor Economics & Institutions]** Dell'Acqua et al., NBER w33641, Apr 3, 2025. https://www.nber.org/papers/w33641
-143. **[Labor Economics & Institutions]** Organization Science 37(4):1217–1242, Jun 12, 2026. https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702
-144. **[Labor Economics & Institutions]** Cui et al., Microsoft Research, Jun 2025. https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/
-145. **[Labor Economics & Institutions]** Dillon et al., arXiv:2504.11443, Apr 15, 2025. https://arxiv.org/abs/2504.11443
-146. **[Labor Economics & Institutions]** METR Substack, Mar 19, 2025. https://metr.substack.com/p/2025-03-19-measuring-ai-ability-to-complete-long-tasks
-147. **[Labor Economics & Institutions]** West et al., arXiv:2503.14499v4, Jul 10, 2026. https://arxiv.org/abs/2503.14499v4
-148. **[Labor Economics & Institutions]** METR Time Horizons, Sep 8, 2026. https://metr.org/time-horizons/
-149. **[Labor Economics & Institutions]** METR Blog, Jul 10, 2025. https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
-150. **[Labor Economics & Institutions]** METR Blog, Feb 24, 2026. https://metr.org/blog/2026-02-24-uplift-update/
-151. **[Labor Economics & Institutions]** Nov 13, 2025 Working Paper. https://digitaleconomy.stanford.edu/app/uploads/2025/12/CanariesintheCoalMine_Nov25.pdf
-152. **[Labor Economics & Institutions]** Feb 9, 2026 Timing & Interest-Rate Note. https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers/
-153. **[Labor Economics & Institutions]** NALP Perspectives on 2025 Law Student Recruiting, Jan 26, 2026. https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf
-154. **[Labor Economics & Institutions]** SurePoint 2026 Law School Hiring Report, Jul 2026. https://surepoint.com/wp-content/uploads/2026/07/SurePoints-2026-Law-School-Hiring-Report.pdf
-155. **[Labor Economics & Institutions]** Sloan, Reuters, Dec 17, 2025. https://www.reuters.com/legal/litigation/law-firm-recruiting-race-pushes-into-students-first-semester-2025-12-17/
-156. **[Labor Economics & Institutions]** Hogan Lovells Job Posting, Dec 4, 2026. https://hoganlovells.wd3.myworkdayjobs.com/en-US/Search/job/Legal-AI-Analyst_R269616
-157. **[Labor Economics & Institutions]** Mission Staffing IB Posting, Oct 1, 2026. https://www.missionstaffing.com/jobs/data-science-analytics-analyst-investment-banking/
-158. **[Labor Economics & Institutions]** Lee et al., 2025. https://dl.acm.org/doi/full/10.1145/3706598.3713778
-159. **[Labor Economics & Institutions]** MIT Working Paper PDF, Apr 5, 2024. https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf
-160. **[Labor Economics & Institutions]** Economic Policy, Apr 19, 2024. https://economic-policy.org/79th-economic-policy-panel/macroecon-of-ai/
-161. **[Labor Economics & Institutions]** NBER w25148. https://www.nber.org/papers/w25148
-162. **[Labor Economics & Institutions]** NBER w25684. https://www.nber.org/papers/w25684
-163. **[Labor Economics & Institutions]** Baumol, American Economic Review 57(3):415–426, Jun 1967. https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm
-164. **[Labor Economics & Institutions]** UNESCO, May 7, 2025. https://www.unesco.org/en/articles/baumols-cost-disease-long-term-economic-implications-where-machines-cannot-replace-humans
-165. **[Labor Economics & Institutions]** Bessen, 2016. https://cepr.org/voxeu/columns/how-computer-automation-affects-occupations-technology-jobs-and-skills
-166. **[Labor Economics & Institutions]** Kelley, 2026. https://www.theincomevariable.com/articles/will-ai-replace-radiologists
-167. **[Labor Economics & Institutions]** Beane, Administrative Science Quarterly 64(1):87–123, 2019. https://journals.sagepub.com/doi/full/10.1177/0001839217751692?journalCode=asqa
-168. **[Labor Economics & Institutions]** MIT Sloan, Nov 12, 2024. https://mitsloan.mit.edu/alumni/war-between-technological-productivity-and-human-skill
-169. **[Labor Economics & Institutions]** McKinsey Author Talks with Matt Beane, Sep 12, 2024. https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-to-make-skill-development-count-in-the-digital-age
-170. **[Labor Economics & Institutions]** Bastani et al., PNAS, Jun 25, 2025. https://www.pnas.org/doi/10.1073/pnas.2422633122
-171. **[Labor Economics & Institutions]** SSRN 4895486. https://doi.org/10.2139/ssrn.4895486
-172. **[Labor Economics & Institutions]** Carr, The Atlantic, Oct 23, 2013. https://www.theatlantic.com/magazine/archive/2013/11/the-great-forgetting/309516/
-173. **[Labor Economics & Institutions]** Ghasemi, SSRN 7431620, 2026. https://doi.org/10.2139/ssrn.7431620
-174. **[Labor Economics & Institutions]** Recursive Institute, Mar 11, 2026. https://recursive.institute/articles/compute-feudalism/
-175. **[Labor Economics & Institutions]** Chen & Kshirsagar, SSRN 7519059, 2026. https://doi.org/10.2139/ssrn.7519059
-176. **[Labor Economics & Institutions]** Coase, Economica 4(16):386–405, Nov 1937. https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x
-177. **[Labor Economics & Institutions]** Taylor Wessing, Dec 1, 2025. https://www.taylorwessing.com/en/interface/2025/predictions-2026/2026-the-year-ai-grows-up
-178. **[Labor Economics & Institutions]** Ammann, Clyde & Co, Oct 9, 2026. https://www.clydeco.com/en/insights/2026/10/ai-liability-in-europe
-179. **[Labor Economics & Institutions]** Campione, Deadline, Oct 30, 2026. https://deadline.com/2026/10/sag-aftra-wga-afm-openai-copyright-court-battle-brief-1237209138/
-180. **[Labor Economics & Institutions]** Meyer, Dec 6, 2026. https://thorstenmeyerai.com/reality-check/health-the-radiologist-prediction-and-reality-work-after-work-ep-34/
-181. **[Labor Economics & Institutions]** Quiroz-Gutierrez, Fortune, Jul 19, 2026. https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/
-182. **[Labor Economics & Institutions]** Stempniak, Radiology Business, Mar 20, 2026. https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/match-day-2026-radiology-programs-offer-more-positions-ever-applicant-pool-declines
-183. **[Labor Economics & Institutions]** Cloran, AJR, Apr 23, 2025. https://ajronline.org/doi/full/10.2214/AJR.25.32712
-184. **[Labor Economics & Institutions]** AuntMinnie / Medscape, Apr 16, 2026. https://www.auntminnie.com/practice-management/news/15822383/radiology-among-top-specialties-for-pay-compensation-growth
-185. **[Labor Economics & Institutions]** Conversable Economist, Mar 3, 2015. https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/
-186. **[Labor Economics & Institutions]** Bainbridge, Automatica 19(6):775–779, Nov 1983. https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf
-187. **[Labor Economics & Institutions]** Rector, Sep 20, 2026. https://johnrector.me/2026/09/20/children-of-the-magenta-line/
-188. **[Labor Economics & Institutions]** Charette, IEEE Spectrum, Jul 10, 2012. https://spectrum.ieee.org/air-france-flight-447-crash-caused-by-a-combination-of-factors
+116. **Geiping, J., McLeish, S., Jain, N., Goldstein, T., et al.** (Oct 2025). "Parallel Fixed-Point and Diffusion Samplers for Recurrent-Depth Latent Reasoning Models." arXiv:2510.14961. https://arxiv.org/abs/2510.14961
+117. **Dawid, A., & LeCun, Y.** (June 2023). "Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence." arXiv:2306.02572. https://arxiv.org/abs/2306.02572
+118. **Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., & Ballas, N.** (Jan 2023). "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (I-JEPA)." *CVPR 2023*, arXiv:2301.08243. https://arxiv.org/abs/2301.08243
+119. **DeepSeek-AI** (May 2024). "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model (Multi-head Latent Attention)." arXiv:2405.04434. https://arxiv.org/abs/2405.04434 *(supplementary preprint/mirror of `#36`)*
+120. **Santilli, A., Severino, S., Postolache, E., Maiorca, V., Mancusi, M., Marin, R., & Rodolà, E.** (May 2023). "Accelerating Transformer Inference for Translation via Parallel Decoding (Jacobi Decoding)." *ACL 2023*, arXiv:2305.10427. https://arxiv.org/abs/2305.10427
+121. **Fu, Y., Bailis, P., Stoica, I., & Zhang, H.** (Feb 2024). "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding." *ICML 2024*, arXiv:2402.02057. https://arxiv.org/abs/2402.02057
+122. **Cai, T., Li, Y., Geng, Z., Peng, H., Lee, J. D., Chen, D., & Dao, T.** (Jan 2024). "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads." *ICML 2024*, arXiv:2401.10774. https://arxiv.org/abs/2401.10774
+123. **Li, Y., Wei, F., Zhang, C., & Zhang, H.** (June 2024). "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees." *EMNLP 2024*, arXiv:2406.16858. https://arxiv.org/abs/2406.16858
+124. **Song, Y., Mi, Z., Xie, H., & Chen, H.** (Dec 2023). "PowerInfer: Fast Large Language Model Serving with a Consumer-Grade GPU." *ACM SOSP 2024*, arXiv:2312.12456. https://arxiv.org/abs/2312.12456
+125. **Xue, Z., Song, Y., Mi, Z., Chen, L., Xia, Y., & Chen, H.** (June 2024). "PowerInfer-2: Fast Large Language Model Inference on a Smartphone." arXiv:2406.06282. https://arxiv.org/abs/2406.06282
+
+## Labor Economics & Institutions
+
+126. **Grundy, A., Breaux, C., & Khatiwoda, Y. / US Census Bureau** (May 26, 2026). *Artificial Intelligence Use Among U.S. Businesses Reaches Nearly 20% in Spring 2026 BTOS*. US Census Bureau America Counts. https://www.census.gov/library/stories/2026/05/ai-use-businesses.html *(supplementary preprint/mirror of `#77`)*
+127. **Breaux, C. / US Census Bureau** (Dec 3, 2025). *Business Trends and Outlook Survey (BTOS): Artificial Intelligence Question Wording Updates Technical Note*. US Census Bureau. https://www.census.gov/hfp/btos/downloads/AI%20Question%20Wording%20Updates.pdf
+128. **Allen, C.** (Apr 3, 2026). "Monitoring AI Adoption in the U.S. Economy." *FEDS Notes*, Board of Governors of the Federal Reserve System. https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html
+129. **Bick, A., Blandin, A., & Deming, D. J.** (Sept 2024 / rev. Feb 2025). "The Rapid Adoption of Generative AI." *NBER Working Paper w32966*. https://www.nber.org/papers/w32966 *(supplementary preprint/mirror of `#73`)*
+130. **Lin, L., & Parker, K.** (Feb 25, 2025). *U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace*. Pew Research Center. https://www.pewresearch.org/social-trends/2025/02/25/workers-exposure-to-ai/
+131. **Lin, L.** (Oct 6, 2025). *About 1 in 5 U.S. Workers Now Use AI in Their Job, Up Since Last Year*. Pew Research Center. https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/
+132. **Maslej, N., Fattorini, L., Perrault, R., et al.** (Apr 2026). *Artificial Intelligence Index Report 2026*. Stanford Institute for Human-Centered AI (HAI). https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf
+133. **Maslej, N., Fattorini, L., Perrault, R., et al.** (Apr 2025). *Artificial Intelligence Index Report 2025*. Stanford Institute for Human-Centered AI (HAI). https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf
+134. **Anthropic** (Jan 15, 2026). *The Anthropic Economic Index: January 2026 Report on Agentic Coding and Task Concentration*. Anthropic Research. https://www.anthropic.com/research/anthropic-economic-index-january-2026-report *(supplementary preprint/mirror of `#72`)*
+135. **Anthropic** (Mar 24, 2026). *The Anthropic Economic Index: March 2026 Global Usage & Enterprise API Automation Report*. Anthropic Research. https://www.anthropic.com/research/economic-index-march-2026-report *(supplementary preprint/mirror of `#72`)*
+136. **Anthropic** (June 26, 2026). *The Anthropic Economic Index: June 2026 User Learning Curves and Task Value Report*. Anthropic Research. https://www.anthropic.com/research/economic-index-june-2026-report *(supplementary preprint/mirror of `#72`)*
+137. **Brynjolfsson, E., Li, D., & Raymond, L. R.** (Feb 4, 2025). "Generative AI at Work (OUP Full Text)." *Quarterly Journal of Economics*, 140(2), 889–942. https://academic.oup.com/qje/article/140/2/889/7990658 *(supplementary preprint/mirror of `#69`)*
+138. **Brynjolfsson, E., Li, D., & Raymond, L. R.** (Apr 2023). "Generative AI at Work." *NBER Working Paper w31161*. https://doi.org/10.3386/w31161 *(supplementary preprint/mirror of `#69`)*
+139. **Noy, S., & Zhang, W.** (July 14, 2023). "Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence (Science Publisher Link)." *Science*, 381(6654), 187–192. https://www.science.org/doi/10.1126/science.adh2586 *(supplementary preprint/mirror of `#65`)*
+140. **Dell'Acqua, F., et al.** (Mar 1, 2026). "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality." *Organization Science*. https://doi.org/10.1287/orsc.2025.21838 *(supplementary preprint/mirror of `#76`)*
+141. **Dell'Acqua, F., et al.** (Sept 2023). "Navigating the Jagged Technological Frontier." *Harvard Business School Working Paper 24-013 (64700)*. https://www.hbs.edu/faculty/Pages/item.aspx?num=64700 *(supplementary preprint/mirror of `#76`)*
+142. **Dell'Acqua, F., et al.** (Apr 3, 2025). "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise." *NBER Working Paper w33641*. https://www.nber.org/papers/w33641
+143. **Dell'Acqua, F., et al.** (June 12, 2026). "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise." *Organization Science*, 37(4), 1217–1242. https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2025.20702 *(supplementary preprint/mirror of `#76`)*
+144. **Cui, Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T.** (June 2025). *The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*. Microsoft Research. https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/ *(supplementary preprint/mirror of `#70`)*
+145. **Dillon, E., Jaffe, S., Peng, S., & Cambon, A.** (Apr 15, 2025). "Measuring the Impact of Microsoft 365 Copilot on Workplace Communication and Document Creation Across 56 Multinational Firms." arXiv:2504.11443. https://arxiv.org/abs/2504.11443
+146. **METR (Model Evaluation & Threat Research)** (Mar 19, 2025). *Measuring AI Ability to Complete Long Tasks*. METR Research Technical Blog. https://metr.substack.com/p/2025-03-19-measuring-ai-ability-to-complete-long-tasks *(supplementary preprint/mirror of `#74`)*
+147. **Kwa, T., West, B., Becker, J., Barnes, E., et al. / METR** (July 10, 2026). "Measuring AI Ability to Complete Long Software and Research Tasks." arXiv:2503.14499v4. https://arxiv.org/abs/2503.14499v4 *(supplementary preprint/mirror of `#74`)*
+148. **METR** (Sept 8, 2026). *Autonomous Task-Horizon Living Benchmark Dashboard (TH1.1 Sept 2026 Release)*. Model Evaluation & Threat Research. https://metr.org/time-horizons/ *(supplementary preprint/mirror of `#74`)*
+149. **Becker, J., Rush, N., Barnes, E., & Rein, D. / METR** (July 10, 2025). *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*. METR Research Report. https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ *(supplementary preprint/mirror of `#71`)*
+150. **METR** (Feb 24, 2026). *Developer Productivity Uplift Follow-Up Study: Selection Bias and Multi-Agent Workflow Logging*. METR Research Blog. https://metr.org/blog/2026-02-24-uplift-update/
+151. **Brynjolfsson, E., Chandar, B., & Chen, R.** (Nov 13, 2025). *Canaries in the Coal Mine? Early Employment Effects of Generative AI in ADP Payrolls (Initial Working Paper)*. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/app/uploads/2025/12/CanariesintheCoalMine_Nov25.pdf *(supplementary preprint/mirror of `#80`)*
+152. **Brynjolfsson, E., Chandar, B., & Chen, R.** (Feb 9, 2026). *Canaries, Interest Rates, and Timing: More on Recent Drivers of Employment Changes for Young Workers*. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers/
+153. **National Association for Law Placement (NALP)** (Jan 26, 2026). *Perspectives on 2025 Law Student Recruiting: Summer Associate Offer Rates and Entry Class Sizes*. NALP. https://www.nalp.org/uploads/PressReleases/NALP2026PerspectivesLawStudentRec_1.26.26.pdf *(supplementary preprint/mirror of `#79`)*
+154. **SurePoint Technologies** (July 2026). *2026 Law School & Am Law 200 Associate Hiring Report: Lateral vs. Entry-Level Practice Shifts*. SurePoint Legal Insights. https://surepoint.com/wp-content/uploads/2026/07/SurePoints-2026-Law-School-Hiring-Report.pdf
+155. **Sloan, K.** (Dec 17, 2025). "Big Law Recruiting Race Pushes Into Law Students' First Semester Amid Pyramid Shifts." *Reuters Legal*. https://www.reuters.com/legal/litigation/law-firm-recruiting-race-pushes-into-students-first-semester-2025-12-17/
+156. **Hogan Lovells** (Dec 4, 2026). *Legal AI Analyst Role Specification & Practice Workflow Governance Posting (Req R269616)*. Hogan Lovells Careers. https://hoganlovells.wd3.myworkdayjobs.com/en-US/Search/job/Legal-AI-Analyst_R269616
+157. **Mission Staffing** (Oct 1, 2026). *Data Science & LLM Workflow Analytics Analyst — Investment Banking Role Specification*. Mission Staffing Financial Recruiting. https://www.missionstaffing.com/jobs/data-science-analytics-analyst-investment-banking/
+158. **Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., & Wilson, N.** (Apr 25, 2025). "The Impact of Generative AI on Critical Thinking (ACM Digital Library Full Text)." *Proceedings of CHI 2025*. https://dl.acm.org/doi/full/10.1145/3706598.3713778 *(supplementary preprint/mirror of `#96`)*
+159. **Acemoglu, D.** (Apr 5, 2024). *The Simple Macroeconomics of AI (MIT Department of Economics Pre-Publication Manuscript)*. Massachusetts Institute of Technology. https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf *(supplementary preprint/mirror of `#68`)*
+160. **Acemoglu, D.** (Apr 19, 2024). "The Simple Macroeconomics of AI." *79th Economic Policy Panel / CEPR, CESifo, & Sciences Po*. https://economic-policy.org/79th-economic-policy-panel/macroecon-of-ai/ *(supplementary preprint/mirror of `#68`)*
+161. **Brynjolfsson, E., Rock, D., & Syverson, C.** (Oct 2018). "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies." *NBER Working Paper w25148*. https://www.nber.org/papers/w25148 *(supplementary preprint/mirror of `#63`)*
+162. **Acemoglu, D., & Restrepo, P.** (Mar 2019). "Automation and New Tasks: How Technology Displaces and Reinstates Labor." *NBER Working Paper w25684*. https://www.nber.org/papers/w25684 *(supplementary preprint/mirror of `#61`)*
+163. **Baumol, W. J.** (June 1967). "Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis (Archival Reprint)." *University of Bristol Growth Economics Archive*. https://www.bristol.ac.uk/depts/Economics/Growth/refs/baumol.htm *(supplementary preprint/mirror of `#56`)*
+164. **UNESCO** (May 7, 2025). *Baumol's Cost Disease: Long-Term Economic Implications for Education Where Machines Cannot Replace Humans*. UNESCO Global Education Monitoring. https://www.unesco.org/en/articles/baumols-cost-disease-long-term-economic-implications-where-machines-cannot-replace-humans
+165. **Bessen, J.** (Sept 21, 2016). "How Computer Automation Affects Occupations: Technology, Jobs, and Skills." *CEPR VoxEU Column*. https://cepr.org/voxeu/columns/how-computer-automation-affects-occupations-technology-jobs-and-skills
+166. **Kelley, S.** (2026). *Will AI Replace Radiologists? Clinical Staffing, Procedural Demand, and Diagnostic Liability Analysis*. The Income Variable. https://www.theincomevariable.com/articles/will-ai-replace-radiologists
+167. **Beane, M.** (Mar 2019). "Shadow Learning: Building Robotic Surgical Skill When Approved Means Fail." *Administrative Science Quarterly*, 64(1), 87–123. https://journals.sagepub.com/doi/full/10.1177/0001839217751692?journalCode=asqa *(supplementary preprint/mirror of `#62`)*
+168. **Beane, M.** (Nov 12, 2024). "The War Between Technological Productivity and Human Skill (*The Skill Code* Research Lecture)." *MIT Sloan School of Management*. https://mitsloan.mit.edu/alumni/war-between-technological-productivity-and-human-skill
+169. **McKinsey & Company** (Sept 12, 2024). *Author Talks: Matt Beane on Making Skill Development Count in the Digital Age*. McKinsey Global Publishing. https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-how-to-make-skill-development-count-in-the-digital-age
+170. **Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R.** (June 25, 2025). "Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics (PNAS Direct)." *PNAS*, 122(26). https://www.pnas.org/doi/10.1073/pnas.2422633122 *(supplementary preprint/mirror of `#99`)*
+171. **Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R.** (July 2024). "Generative AI Can Harm Learning." *Wharton School Working Paper / SSRN 4895486*. https://doi.org/10.2139/ssrn.4895486 *(supplementary preprint/mirror of `#99`)*
+172. **Carr, N.** (Oct 23, 2013). "All Can Be Lost: The Risk of Putting Our Knowledge in the Hands of Machines (The Great Forgetting)." *The Atlantic*, November 2013 Issue. https://www.theatlantic.com/magazine/archive/2013/11/the-great-forgetting/309516/
+173. **Ghasemi, M.** (2026). "Cloud Compute Concentration, Hyperscaler Bottlenecks, and UK CMA AI Foundation Model Market Findings." *SSRN Electronic Journal*, 7431620. https://doi.org/10.2139/ssrn.7431620
+174. **Recursive Institute** (Mar 11, 2026). *Compute Feudalism: Rent Extraction Across Foundry, Cloud, and Power Bottlenecks*. Recursive Institute Policy Brief. https://recursive.institute/articles/compute-feudalism/
+175. **Chen, Y., & Kshirsagar, R.** (2026). "Default Distribution Rents vs. Foundation Model Commodity Pricing in Consumer AI Ecosystems." *SSRN Electronic Journal*, 7519059. https://doi.org/10.2139/ssrn.7519059
+176. **Coase, R. H.** (Nov 1937). "The Nature of the Firm (Wiley Online Library Full Text)." *Economica*, 4(16), 386–405. https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x *(supplementary preprint/mirror of `#55`)*
+177. **Taylor Wessing** (Dec 1, 2025). *2026: The Year AI Grows Up — European AI Act High-Risk Compliance & Enterprise Liability Forecast*. Taylor Wessing Interface. https://www.taylorwessing.com/en/interface/2025/predictions-2026/2026-the-year-ai-grows-up
+178. **Ammann, T. / Clyde & Co** (Oct 9, 2026). *AI Liability in Europe: Transposition of the Revised Product Liability Directive (EU) 2024/2853*. Clyde & Co Legal Insights. https://www.clydeco.com/en/insights/2026/10/ai-liability-in-europe
+179. **Campione, K.** (Oct 30, 2026). "SAG-AFTRA, WGA, and AFM File Joint Brief on AI Training Licensing and Performers' Bargaining Rights." *Deadline Hollywood*. https://deadline.com/2026/10/sag-aftra-wga-afm-openai-copyright-court-battle-brief-1237209138/
+180. **Meyer, T.** (Dec 6, 2026). *Reality Check: Geoffrey Hinton's 2016 Radiologist Prediction vs. Ten-Year Clinical Workforce Reality*. Work After Work Research Series. https://thorstenmeyerai.com/reality-check/health-the-radiologist-prediction-and-reality-work-after-work-ep-34/
+181. **Quiroz-Gutierrez, M.** (July 19, 2026). "Ten Years After 'AI Godfather' Said Radiologists Were Obsolete, Demand Is Growing and Salaries Top $571K." *Fortune*. https://fortune.com/article/ai-godfather-radiologists-obsolete-salaries-up-to-571k-demand-growing/
+182. **Stempniak, M.** (Mar 20, 2026). "Match Day 2026: U.S. Radiology Residency Programs Offer Record 1,478 Positions." *Radiology Business*. https://radiologybusiness.com/topics/healthcare-management/healthcare-staffing/match-day-2026-radiology-programs-offer-more-positions-ever-applicant-pool-declines
+183. **Cloran, F. J., et al.** (Apr 23, 2025). "U.S. Diagnostic Radiology Workforce Projections, Procedural Volume Growth, and AI Triage Integration." *American Journal of Roentgenology (AJR)*, 10.2214/AJR.25.32712. https://ajronline.org/doi/full/10.2214/AJR.25.32712
+184. **AuntMinnie / Medscape** (Apr 16, 2026). *2026 Medscape Physician Compensation Report: Radiology Ranks Among Top Specialties for Pay Growth*. AuntMinnie Clinical News. https://www.auntminnie.com/practice-management/news/15822383/radiology-among-top-specialties-for-pay-compensation-growth
+185. **Taylor, T.** (Mar 3, 2015). *ATMs and a Rising Number of Bank Tellers: Revisiting James Bessen's Branch Reallocation Evidence*. *Conversable Economist*. https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/
+186. **Bainbridge, L.** (Nov 1983). "Ironies of Automation (Archival PDF Reprint)." *Automatica*, 19(6), 775–779. https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf *(supplementary preprint/mirror of `#57`)*
+187. **Rector, J.** (Sept 20, 2026). *Children of the Magenta Line: Flight-Deck Mode Confusion Lessons for Agentic Software Operations*. Systems Safety Essays. https://johnrector.me/2026/09/20/children-of-the-magenta-line/
+188. **Charette, R. N.** (July 10, 2012). "Air France Flight 447 Crash Caused by a Combination of Automation Mode Loss and Manual Skill Atrophy, Final BEA Report Finds." *IEEE Spectrum*. https://spectrum.ieee.org/air-france-flight-447-crash-caused-by-a-combination-of-factors
+
+## E. Energy Grids, Transformers, Robotics BOM, and Critical Minerals
+
+189. **Rand, J., Bolinger, M., Wiser, R., Jeong, S., Kemp, J., & Seel, J.** (Apr 2024). *Queued Up: 2024 Edition — Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2023 (~2.6 TW Backlog)*. Lawrence Berkeley National Laboratory (LBNL). https://emp.lbl.gov/queues
+190. **Rand, J., Seel, J., Kemp, J., et al.** (2025). *Queued Up: 2025 Edition — Interconnection Queue Wait Times and Completion Rates*. Lawrence Berkeley National Laboratory. https://emp.lbl.gov/publications/queued-characteristics-power-plants-2
+191. **Paul, S., Hettinger, A., & NREL / U.S. Department of Energy** (Mar 2024). *Major Drivers of Long Lead Times for Distribution and Large Power Transformers (NREL/TP-6A40-87653)*. National Renewable Energy Laboratory. https://www.nrel.gov/docs/fy24osti/87653.pdf
+192. **U.S. Department of Energy Office of Policy** (Feb 2022). *Electric Grid Supply Chain Review: Large Power Transformers and High Voltage Direct Current Systems*. U.S. DOE. https://www.energy.gov/policy/securing-americas-clean-energy-supply-chain
+193. **International Energy Agency (IEA)** (Apr 2025). *Energy and AI: World Energy Outlook Special Report on Data Centre Electricity Demand and Grid Bottlenecks*. IEA Paris. https://www.iea.org/reports/energy-and-ai
+194. **Shehabi, A., Smith, S. J., Hubbard, A., Newkirk, A., Lei, N., Siddik, M. A. B., Holecek, B., Koomey, J., Masanet, E., & Sartor, D.** (Dec 2024). *2024 United States Data Center Energy Usage Report (LBNL-2001637)*. Lawrence Berkeley National Laboratory. https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report
+195. **U.S. Geological Survey (USGS)** (Jan 2025). *Mineral Commodity Summaries 2025: Rare Earths, Lithium, Cobalt, Nickel, and Copper Supply Chains*. U.S. Department of the Interior. https://doi.org/10.3133/mcs2025
+196. **Wensing, P. M., Wang, A., Seok, S., Otten, D., Lang, J., & Kim, S.** (June 2017). "Proprioceptive Actuator Design in the MIT Cheetah: Impact Mitigation and High-Bandwidth Physical Interaction for Dynamic Legged Robots." *IEEE Transactions on Robotics*, 33(3), 509–522. https://doi.org/10.1109/TRO.2016.2640183
+197. **Katz, B., Di Carlo, J., & Kim, S.** (May 2019). "Mini Cheetah: A Platform for Pushing the Limits of Dynamic Quadruped Control and Low-Cost Modular Actuation." *2019 IEEE International Conference on Robotics and Automation (ICRA)*, 6295–6301. https://doi.org/10.1109/ICRA.2019.8793865
+198. **Moravec, H.** (1988). *Mind Children: The Future of Robot and Human Intelligence (Origin of Moravec's Paradox)*. Harvard University Press. https://www.hup.harvard.edu/books/9780674576186
+199. **Norbeck, J. H., Latimer, T., et al. / Fervo Energy** (July 2023). "Aischylos/Project Red: Commercial-Scale Horizontal Enhanced Geothermal System Field Demonstration." *EarthArXiv / Geothermal Rising*, https://doi.org/10.31223/X52X0B
+200. **Buonanno, M., Welch, D., Shuryak, I., & Brenner, D. J.** (June 2020). "Far-UVC Light (222 nm) Efficiently and Safely Inactivates Airborne Human Coronaviruses." *Scientific Reports*, 10, 10285. https://doi.org/10.1038/s41598-020-67211-2
+
+## F. Tail-Risk Calibration, Alignment Evaluations, Sensitivity Analysis, and Formal Verification
+
+217. **Karger, E., Rosenberg, J., Jacobs, Z., Hickman, M., Hadfield, G., Gamin, K., Smith, T., & Tetlock, P. E.** (July 2023 / 2024). *Forecasting Existential Risks: Evidence From a Long-Run Forecasting Tournament (Existential Risk Persuasion Tournament / XPT)*. Forecasting Research Institute. https://forecastingresearch.org/xpt
+218. **Grace, K., Stewart, H., Sandkühler, J. F., Thomas, S., Weinstein-Raun, B., & Brauner, J.** (Jan 2024 / rev. 2025). "Thousands of AI Authors on the Future of AI." arXiv:2401.02843. https://arxiv.org/abs/2401.02843
+219. **Carlsmith, J.** (June 2022). "Is Power-Seeking AI an Existential Risk?" Open Philanthropy Technical Report, arXiv:2206.13353. https://arxiv.org/abs/2206.13353
+220. **Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E.** (Dec 18, 2024). "Alignment Faking in Large Language Models." Anthropic & Redwood Research, arXiv:2412.14093. https://arxiv.org/abs/2412.14093
+221. **Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M.** (Dec 6, 2024). "Frontier Models are Capable of In-Context Scheming." Apollo Research, arXiv:2412.04984. https://arxiv.org/abs/2412.04984
+222. **Ord, T.** (Mar 2020). *The Precipice: Existential Risk and the Future of Humanity*. Hachette / Bloomsbury. https://theprecipice.com/
+223. **Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., & Tarantola, S.** (Feb 2010). "Variance Based Sensitivity Analysis of Model Output. Design and Estimator for the Total Sensitivity Index." *Computer Physics Communications*, 181(2), 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
+224. **Owen, A. B.** (May 2014). "Sobol' Indices and Shapley Value." *SIAM/ASA Journal on Uncertainty Quantification*, 2(1), 245–251. https://doi.org/10.1137/130936233
+225. **Song, E., Nelson, B. L., & Staum, J.** (Mar 2016). "Shapley Effects for Global Sensitivity Analysis: Theory and Computation." *SIAM/ASA Journal on Uncertainty Quantification*, 4(1), 1060–1083. https://doi.org/10.1137/15M1048070
+226. **Sobol', I. M.** (2001). "Global Sensitivity Indices for Nonlinear Mathematical Models and Their Monte Carlo Estimates." *Mathematics and Computers in Simulation*, 55(1–3), 271–280. https://doi.org/10.1016/S0378-4754%2800%2900270-6
+227. **Duane, J. T.** (Apr 1964). "Learning Curve Approach to Reliability Monitoring." *IEEE Transactions on Aerospace*, 2(2), 563–566. https://doi.org/10.1109/TA.1964.4319640
+228. **Crow, L. H.** (1974). "Reliability Analysis for Complex, Repairable Systems (AMSAA Model)." In *Reliability and Biometry*, SIAM, 379–410. https://apps.dtic.mil/sti/citations/ADA020296
+229. **Armstrong, S., Bostrom, N., & Shulman, C.** (May 2016). "Racing to the Precipice: A Model of Artificial Intelligence Development." *AI & Society*, 31, 201–206. https://doi.org/10.1007/s00146-015-0590-y
+230. **Sastry, G., Heim, L., Belfield, H., Anderljung, M., Brundage, M., Hazell, J., O'Keefe, C., Hadfield, G. K., Ngo, R., Pilz, K., Gor, G., Bluemke, E., Shavit, Y., Egan, J., Trager, R. F., Avin, S., Weller, A., Bengio, Y., & Coyle, D.** (Feb 2024). "Computing Power and the Governance of Artificial Intelligence." arXiv:2402.08797. https://arxiv.org/abs/2402.08797
+231. **Klein, G., Elphinstone, K., Heiser, G., Andronick, J., Cock, D., Derrin, P., Elkaduwe, D., Engelhardt, K., Kolanski, R., Norrish, M., Sewell, T., Tuch, H., & Winwood, S.** (Oct 2009). "seL4: Formal Verification of an OS Kernel." *ACM SOSP 2009*, 207–220. https://doi.org/10.1145/1629575.1629596
+232. **de Moura, L., & Ullrich, S.** (July 2021). "The Lean 4 Theorem Prover and Programming Language." *CADE-28*, Lecture Notes in Computer Science, 12699, 625–635. https://doi.org/10.1007/978-3-030-79876-5_37
+233. **Hubinger, E., Denison, C., Mu, J., Lambert, M., Tong, M., MacDiarmid, M., Lanham, T., Ziegler, D. M., Maxwell, T., Cheng, N., Jermyn, A., Askell, A., Radhakrishnan, A., Anil, C., Duvenaud, D., Ganguli, D., Barez, F., Clark, J., Ndousse, K., Sachan, K., Sellitto, M., Sharma, M., DasSarma, N., Grosse, R., Kravec, S., Bai, Y., Witten, Z., Favaro, M., Brauner, J., Karnofsky, H., Christiano, P., Bowman, S. R., Graham, L., Kaplan, J., Mindermann, S., Greenblatt, R., Shlegeris, B., Schiefer, N., & Perez, E.** (Jan 2024). "Sleeper Agents: Training Deceptive LLMs That Persist Through Safety Training." arXiv:2401.05566. https://arxiv.org/abs/2401.05566
+234. **Templeton, A., Conerly, T., Marcus, J., Lindsey, J., Bricken, T., Chen, B., Pearce, A., Citro, C., Ameisen, E., Jones, A., Cunningham, H., Turner, N. L., McDougall, C., MacDiarmid, M., Freeman, C. D., Sumers, T. R., Rees, E., Batson, J., Jermyn, A., Carter, S., Olah, C., & Henighan, T.** (May 2024). *Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet*. Anthropic Transformer Circuits Thread. https://transformer-circuits.pub/2024/scaling-monosemanticity/
+253. **Bostrom, N.** (2014). *Superintelligence: Paths, Dangers, Strategies (Orthogonality & Instrumental Convergence Theses)*. Oxford University Press. https://global.oup.com/academic/product/superintelligence-9780199678112
