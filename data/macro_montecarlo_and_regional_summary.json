@@ -1,0 +1,121 @@
+{
+  "trials_per_prior": 50000,
+  "random_seed": 20261211,
+  "hulten_calibrated_monte_carlo": {
+    "empirical_base": {
+      "scenario_posteriors_pct": {
+        "A_Fizzle": 9.31,
+        "B_Verifier_Baumol": 46.72,
+        "C_FastCap_Gridlock": 30.06,
+        "D_Full_AGI_Sweep": 13.91
+      },
+      "incremental_ai_tfp_10yr_pp_yr_p10_p50_p90": [
+        0.148,
+        0.768,
+        1.612
+      ],
+      "junior_hiring_gap_2031_pct_p10_p50_p90": [
+        -36.65,
+        -27.47,
+        -18.55
+      ],
+      "senior_expert_stock_2036_idx_p10_p50_p90": [
+        74.78,
+        80.68,
+        86.84
+      ],
+      "baumol_nominal_gdp_share_2041_pct_p10_p50_p90": [
+        62.12,
+        64.08,
+        66.71
+      ]
+    },
+    "skeptical_stall": {
+      "scenario_posteriors_pct": {
+        "A_Fizzle": 45.43,
+        "B_Verifier_Baumol": 44.84,
+        "C_FastCap_Gridlock": 8.93,
+        "D_Full_AGI_Sweep": 0.8
+      },
+      "incremental_ai_tfp_10yr_pp_yr_p10_p50_p90": [
+        0.052,
+        0.165,
+        0.81
+      ],
+      "junior_hiring_gap_2031_pct_p10_p50_p90": [
+        -33.34,
+        -24.24,
+        -15.78
+      ],
+      "senior_expert_stock_2036_idx_p10_p50_p90": [
+        75.51,
+        80.88,
+        86.56
+      ],
+      "baumol_nominal_gdp_share_2041_pct_p10_p50_p90": [
+        62.24,
+        62.85,
+        65.41
+      ]
+    },
+    "agi_bull": {
+      "scenario_posteriors_pct": {
+        "A_Fizzle": 0.32,
+        "B_Verifier_Baumol": 14.19,
+        "C_FastCap_Gridlock": 10.7,
+        "D_Full_AGI_Sweep": 74.8
+      },
+      "incremental_ai_tfp_10yr_pp_yr_p10_p50_p90": [
+        0.924,
+        2.018,
+        2.719
+      ],
+      "junior_hiring_gap_2031_pct_p10_p50_p90": [
+        -38.44,
+        -29.56,
+        -20.89
+      ],
+      "senior_expert_stock_2036_idx_p10_p50_p90": [
+        74.87,
+        81.16,
+        87.86
+      ],
+      "baumol_nominal_gdp_share_2041_pct_p10_p50_p90": [
+        62.0,
+        62.98,
+        65.71
+      ]
+    }
+  },
+  "regional_demographic_equilibrium_2026_2041": [
+    {
+      "bloc": "United States",
+      "working_age_pop_change_2026_2041_pct": 3.82,
+      "incremental_ai_tfp_pp_yr": 3.171,
+      "gross_task_displacement_pct_2026_hours": 12.76,
+      "net_labor_reallocation_slack_pp": 16.58,
+      "projected_2040_physical_robotics_share_pct": 8.0
+    },
+    {
+      "bloc": "European Union",
+      "working_age_pop_change_2026_2041_pct": -5.12,
+      "incremental_ai_tfp_pp_yr": 2.234,
+      "gross_task_displacement_pct_2026_hours": 7.71,
+      "net_labor_reallocation_slack_pp": 2.59,
+      "projected_2040_physical_robotics_share_pct": 7.0
+    },
+    {
+      "bloc": "East Asia (JP/KR/CN)",
+      "working_age_pop_change_2026_2041_pct": -14.64,
+      "incremental_ai_tfp_pp_yr": 3.701,
+      "gross_task_displacement_pct_2026_hours": 12.49,
+      "net_labor_reallocation_slack_pp": -2.15,
+      "projected_2040_physical_robotics_share_pct": 21.0
+    }
+  ],
+  "kaleckian_demand_and_fertility_closure": {
+    "autonomous_consumption_drag_pct_gdp": -2.43,
+    "required_fiscal_or_capex_offset_pct_gdp": 2.43,
+    "estimated_tfr_fertility_drag_births_per_woman": -0.0578
+  }
+}

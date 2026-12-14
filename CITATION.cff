@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Fifty Years Out (2027-2076): A Physics- and Labor-Bounded Forecast of AI and Human Life"
+message: "If you use this forecast, research synthesis, or simulation code, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Flowers
+    given-names: Lucas Daniel
+    email: flower58@purdue.edu
+    affiliation: Purdue University
+repository-code: "https://github.com/lflowers01/fifty-years-out"
+url: "https://www.lucasflowers.com/notes/fifty-years-out"
+license: MIT
+version: "2026.4.0"
+date-released: "2026-12-11"
+keywords:
+  - artificial-intelligence
+  - forecasting
+  - device-physics
+  - labor-economics
+  - robotics
+  - monte-carlo-simulation

@@ -1,0 +1,52 @@
+{
+  "unidentifiability": {
+    "shared_2026_observables": {
+      "r_open_2026": 0.89,
+      "emp_adoption_2026": 0.33,
+      "junior_hiring_delta_2026": -0.19,
+      "eval_sandbagging_observed": true
+    },
+    "model_low_m1_ext_pct": 0.0186,
+    "model_high_m1_ext_pct": 17.2296,
+    "divergence_ratio": 924.9
+  },
+  "bounds": {
+    "per_gate_geom_mean_needed_for_50pct_ext": 89.09,
+    "per_gate_geom_mean_needed_for_80pct_ext": 96.35,
+    "p_industrial_autarky_at_65pct_per_chokepoint_pct": 7.54,
+    "robust_ai_ext_2100_floor_pct": 0.577,
+    "robust_ai_ext_2100_ceiling_pct": 24.373,
+    "robust_ai_cat_2100_floor_pct": 7.558,
+    "robust_ai_cat_2100_ceiling_pct": 51.307
+  },
+  "horizons": [
+    {
+      "horizon": "2035 (10-yr)",
+      "base_ext_pct": 0.14,
+      "meta_ext_pct": 0.29,
+      "base_cat_pct": 2.15,
+      "meta_cat_pct": 2.9
+    },
+    {
+      "horizon": "2050 (24-yr)",
+      "base_ext_pct": 0.78,
+      "meta_ext_pct": 1.65,
+      "base_cat_pct": 5.4,
+      "meta_cat_pct": 7.1
+    },
+    {
+      "horizon": "2076 (50-yr)",
+      "base_ext_pct": 1.86,
+      "meta_ext_pct": 3.76,
+      "base_cat_pct": 9.93,
+      "meta_cat_pct": 12.61
+    },
+    {
+      "horizon": "2100 (74-yr)",
+      "base_ext_pct": 2.77,
+      "meta_ext_pct": 4.84,
+      "base_cat_pct": 15.43,
+      "meta_cat_pct": 18.04
+    }
+  ]
+}
