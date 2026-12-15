@@ -120,7 +120,7 @@ def main():
     assert bounds["per_gate_geom_mean_needed_for_50pct_ext"] > 89.0
 
     out = {"unidentifiability": unid, "bounds": bounds, "horizons": horizons}
-    PROOF_JSON.parent.mkdir(parents=True, exist_ok=True); PROOF_JSON.write_text(json.dumps(out, indent=2) + chr(10), encoding="utf-8")
+    PROOF_JSON.parent.mkdir(parents=True, exist_ok=True); PROOF_JSON.write_text(json.dumps(out, indent=2) + chr(10), encoding="utf-8", newline="\n")
     print(json.dumps(out, indent=2))
 
 if __name__ == "__main__":

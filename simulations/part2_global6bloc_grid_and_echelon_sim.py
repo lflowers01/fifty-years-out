@@ -886,7 +886,7 @@ def main() -> None:
     }
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    OUT_JSON.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     print("=== V27: SIX-BLOC GLOBAL DEMOGRAPHIC, BPO ARBITRAGE, & ROBOTICS GE (2026-2076) ===")
     cx = v27["offshore_bpo_arbitrage_model"]["crossover_years"]

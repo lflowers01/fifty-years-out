@@ -568,7 +568,7 @@ def update_and_validate() -> dict:
         "unique_urls": len(unique_urls),
         "sources": updated,
     }
-    CATALOG_JSON.write_text(json.dumps(catalog_payload, indent=2), encoding="utf-8")
+    CATALOG_JSON.write_text(json.dumps(catalog_payload, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     by_cat: dict[str, list[dict]] = {}
     for s in updated:
@@ -590,7 +590,7 @@ def update_and_validate() -> dict:
             md_lines.append(f"{item['id']}. {item['citation']}{canon_note}")
         md_lines.append("")
 
-    BIB_MD.write_text("\n".join(md_lines).rstrip() + "\n", encoding="utf-8")
+    BIB_MD.write_text("\n".join(md_lines).rstrip() + "\n", encoding="utf-8", newline="\n")
 
     md_numbered = re.findall(r"^\d+\.\s+", BIB_MD.read_text(encoding="utf-8"), flags=re.MULTILINE)
     assert len(md_numbered) == len(updated), f"MD/JSON count mismatch: {len(md_numbered)} vs {len(updated)}"

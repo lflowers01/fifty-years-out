@@ -141,7 +141,7 @@ def rebuild_manifest() -> None:
         },
         "files": new_entries,
     }
-    MANIFEST_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    MANIFEST_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def check_simulations() -> list[str]:

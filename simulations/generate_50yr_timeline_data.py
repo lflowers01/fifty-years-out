@@ -135,8 +135,8 @@ def main() -> None:
         "agi_r_step_pct", "agi_senior_stock_idx", "agi_baumol_gdp_pct", "agi_robotics_share_pct",
         "stall_r_step_pct", "stall_senior_stock_idx", "stall_baumol_gdp_pct", "stall_robotics_share_pct",
     ]
-    with YEARS_CSV.open("w", encoding="utf-8", newline="\n") as fh:
-        writer = csv.DictWriter(fh, fieldnames=wide_fields)
+    with YEARS_CSV.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=wide_fields, lineterminator="\n")
         writer.writeheader()
         for idx, yrow in enumerate(years):
             c_pt = scenarios["central"]["series"][idx]
@@ -172,8 +172,8 @@ def main() -> None:
         "unverified_20step_survival_pct", "senior_stock_idx_2026_100",
         "baumol_share_gdp_pct", "robotics_share_pct",
     ]
-    with LONG_CSV.open("w", encoding="utf-8", newline="\n") as fh:
-        writer = csv.DictWriter(fh, fieldnames=long_fields)
+    with LONG_CSV.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=long_fields, lineterminator="\n")
         writer.writeheader()
         for skey in ("central", "agi", "stall"):
             post = POSTERIORS_PCT[skey]

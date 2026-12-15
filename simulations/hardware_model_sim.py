@@ -1091,7 +1091,7 @@ def main() -> None:
     }
 
     if len(sys.argv) > 1:
-        with open(sys.argv[1], "w", encoding="utf-8") as f:
+        with open(sys.argv[1], "w", encoding="utf-8", newline="\n") as f:
             json.dump(out_payload, f, indent=2)
 
     # Print concise verification summary tables to stdout

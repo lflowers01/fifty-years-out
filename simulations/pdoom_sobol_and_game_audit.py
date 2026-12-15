@@ -1200,7 +1200,7 @@ def main() -> None:
     }
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    OUT_JSON.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     b_cal = baseline_ref["priors"]["calibrated_base"]
     d_post = v30["duane_amsaa_posteriors_pct"]

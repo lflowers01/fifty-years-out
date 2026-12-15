@@ -503,7 +503,7 @@ def main() -> None:
         "V26_commercial_parity_and_multihop": v26,
     }
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    OUT_JSON.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     print("=== PART I MULTIPHYSICS & COMMERCIAL PARITY AUDIT (V22-V26) ===")
     print(f"[V22 BSPDN Z(f)] Undamped droop={v22['undamped_transient_droop_mv']:.1f} mV @ {v22['undamped_res_freq_mhz']:.1f} MHz -> eDTC-damped={v22['edtc_damped_transient_droop_mv']:.1f} mV (<35 mV)")

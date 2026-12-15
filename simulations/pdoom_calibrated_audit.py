@@ -311,7 +311,7 @@ def main():
     }
 
     payload = {"priors": results, "meta_mixture": meta}
-    OUT_JSON.parent.mkdir(parents=True, exist_ok=True); OUT_JSON.write_text(json.dumps(payload, indent=2) + chr(10), encoding="utf-8")
+    OUT_JSON.parent.mkdir(parents=True, exist_ok=True); OUT_JSON.write_text(json.dumps(payload, indent=2) + chr(10), encoding="utf-8", newline="\n")
 
     print("=== 1. PRIOR FAMILY SWEEP (100,000 TRIALS EACH, COUPLED TO PART I/II BOUNDS) ===")
     for m in modes:
